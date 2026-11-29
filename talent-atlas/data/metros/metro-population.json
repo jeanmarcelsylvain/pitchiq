@@ -1,0 +1,1567 @@
+{
+ "meta": {
+  "id": "census-cbsa-population",
+  "title": "Metropolitan Statistical Area population (2020 base)",
+  "publisher": "U.S. Census Bureau, Population Estimates Program",
+  "years": [
+   2020
+  ],
+  "methodology": "ESTIMATESBASE2020 for rows with LSAD = Metropolitan Statistical Area, July 2023 CBSA delineations.",
+  "limitations": "Uses current (2023) metro delineations for all eras; under-18 metro population not included in this file.",
+  "urls": [
+   "https://www2.census.gov/programs-surveys/popest/datasets/2020-2023/metro/totals/cbsa-est2023-alldata.csv"
+  ],
+  "accessedDate": "2026-11-28",
+  "status": "Verified"
+ },
+ "metros": {
+  "10180": {
+   "name": "Abilene, TX",
+   "population2020": 176562
+  },
+  "10420": {
+   "name": "Akron, OH",
+   "population2020": 702225
+  },
+  "10500": {
+   "name": "Albany, GA",
+   "population2020": 148915
+  },
+  "10540": {
+   "name": "Albany, OR",
+   "population2020": 128611
+  },
+  "10580": {
+   "name": "Albany-Schenectady-Troy, NY",
+   "population2020": 899247
+  },
+  "10740": {
+   "name": "Albuquerque, NM",
+   "population2020": 916545
+  },
+  "10780": {
+   "name": "Alexandria, LA",
+   "population2020": 152184
+  },
+  "10900": {
+   "name": "Allentown-Bethlehem-Easton, PA-NJ",
+   "population2020": 861910
+  },
+  "11020": {
+   "name": "Altoona, PA",
+   "population2020": 122827
+  },
+  "11100": {
+   "name": "Amarillo, TX",
+   "population2020": 268683
+  },
+  "11180": {
+   "name": "Ames, IA",
+   "population2020": 125242
+  },
+  "11200": {
+   "name": "Amherst Town-Northampton, MA",
+   "population2020": 162316
+  },
+  "11260": {
+   "name": "Anchorage, AK",
+   "population2020": 398312
+  },
+  "11460": {
+   "name": "Ann Arbor, MI",
+   "population2020": 372258
+  },
+  "11500": {
+   "name": "Anniston-Oxford, AL",
+   "population2020": 116441
+  },
+  "11540": {
+   "name": "Appleton, WI",
+   "population2020": 243153
+  },
+  "11700": {
+   "name": "Asheville, NC",
+   "population2020": 406933
+  },
+  "12020": {
+   "name": "Athens-Clarke County, GA",
+   "population2020": 215422
+  },
+  "12060": {
+   "name": "Atlanta-Sandy Springs-Roswell, GA",
+   "population2020": 6106847
+  },
+  "12100": {
+   "name": "Atlantic City-Hammonton, NJ",
+   "population2020": 369798
+  },
+  "12220": {
+   "name": "Auburn-Opelika, AL",
+   "population2020": 193774
+  },
+  "12260": {
+   "name": "Augusta-Richmond County, GA-SC",
+   "population2020": 610978
+  },
+  "12420": {
+   "name": "Austin-Round Rock-San Marcos, TX",
+   "population2020": 2283379
+  },
+  "12540": {
+   "name": "Bakersfield-Delano, CA",
+   "population2020": 909229
+  },
+  "12580": {
+   "name": "Baltimore-Columbia-Towson, MD",
+   "population2020": 2844523
+  },
+  "12620": {
+   "name": "Bangor, ME",
+   "population2020": 152187
+  },
+  "12700": {
+   "name": "Barnstable Town, MA",
+   "population2020": 228995
+  },
+  "12940": {
+   "name": "Baton Rouge, LA",
+   "population2020": 870580
+  },
+  "12980": {
+   "name": "Battle Creek, MI",
+   "population2020": 134297
+  },
+  "13020": {
+   "name": "Bay City, MI",
+   "population2020": 103855
+  },
+  "13140": {
+   "name": "Beaumont-Port Arthur, TX",
+   "population2020": 397566
+  },
+  "13220": {
+   "name": "Beckley, WV",
+   "population2020": 115066
+  },
+  "13380": {
+   "name": "Bellingham, WA",
+   "population2020": 226852
+  },
+  "13460": {
+   "name": "Bend, OR",
+   "population2020": 247497
+  },
+  "13740": {
+   "name": "Billings, MT",
+   "population2020": 184166
+  },
+  "13780": {
+   "name": "Binghamton, NY",
+   "population2020": 247135
+  },
+  "13820": {
+   "name": "Birmingham, AL",
+   "population2020": 1180632
+  },
+  "13900": {
+   "name": "Bismarck, ND",
+   "population2020": 133627
+  },
+  "13980": {
+   "name": "Blacksburg-Christiansburg-Radford, VA",
+   "population2020": 181854
+  },
+  "14010": {
+   "name": "Bloomington, IL",
+   "population2020": 170956
+  },
+  "14020": {
+   "name": "Bloomington, IN",
+   "population2020": 161038
+  },
+  "14260": {
+   "name": "Boise City, ID",
+   "population2020": 764714
+  },
+  "14460": {
+   "name": "Boston-Cambridge-Newton, MA-NH",
+   "population2020": 4944611
+  },
+  "14500": {
+   "name": "Boulder, CO",
+   "population2020": 330759
+  },
+  "14540": {
+   "name": "Bowling Green, KY",
+   "population2020": 179639
+  },
+  "14580": {
+   "name": "Bozeman, MT",
+   "population2020": 118958
+  },
+  "14740": {
+   "name": "Bremerton-Silverdale-Port Orchard, WA",
+   "population2020": 275612
+  },
+  "14860": {
+   "name": "Bridgeport-Stamford-Danbury, CT",
+   "population2020": 946293
+  },
+  "15180": {
+   "name": "Brownsville-Harlingen, TX",
+   "population2020": 421020
+  },
+  "15260": {
+   "name": "Brunswick-St. Simons, GA",
+   "population2020": 113494
+  },
+  "15380": {
+   "name": "Buffalo-Cheektowaga, NY",
+   "population2020": 1166897
+  },
+  "15500": {
+   "name": "Burlington, NC",
+   "population2020": 171426
+  },
+  "15540": {
+   "name": "Burlington-South Burlington, VT",
+   "population2020": 225563
+  },
+  "15940": {
+   "name": "Canton-Massillon, OH",
+   "population2020": 401580
+  },
+  "15980": {
+   "name": "Cape Coral-Fort Myers, FL",
+   "population2020": 760814
+  },
+  "16020": {
+   "name": "Cape Girardeau, MO-IL",
+   "population2020": 97523
+  },
+  "16180": {
+   "name": "Carson City, NV",
+   "population2020": 58646
+  },
+  "16220": {
+   "name": "Casper, WY",
+   "population2020": 79966
+  },
+  "16300": {
+   "name": "Cedar Rapids, IA",
+   "population2020": 276524
+  },
+  "16540": {
+   "name": "Chambersburg, PA",
+   "population2020": 155945
+  },
+  "16580": {
+   "name": "Champaign-Urbana, IL",
+   "population2020": 236075
+  },
+  "16620": {
+   "name": "Charleston, WV",
+   "population2020": 210605
+  },
+  "16700": {
+   "name": "Charleston-North Charleston, SC",
+   "population2020": 799636
+  },
+  "16740": {
+   "name": "Charlotte-Concord-Gastonia, NC-SC",
+   "population2020": 2660348
+  },
+  "16820": {
+   "name": "Charlottesville, VA",
+   "population2020": 221526
+  },
+  "16860": {
+   "name": "Chattanooga, TN-GA",
+   "population2020": 562648
+  },
+  "16940": {
+   "name": "Cheyenne, WY",
+   "population2020": 100512
+  },
+  "16980": {
+   "name": "Chicago-Naperville-Elgin, IL-IN",
+   "population2020": 9450304
+  },
+  "17020": {
+   "name": "Chico, CA",
+   "population2020": 211630
+  },
+  "17140": {
+   "name": "Cincinnati, OH-KY-IN",
+   "population2020": 2249781
+  },
+  "17300": {
+   "name": "Clarksville, TN-KY",
+   "population2020": 320518
+  },
+  "17410": {
+   "name": "Cleveland, OH",
+   "population2020": 2185727
+  },
+  "17420": {
+   "name": "Cleveland, TN",
+   "population2020": 126164
+  },
+  "17660": {
+   "name": "Coeur d'Alene, ID",
+   "population2020": 171363
+  },
+  "17780": {
+   "name": "College Station-Bryan, TX",
+   "population2020": 268244
+  },
+  "17820": {
+   "name": "Colorado Springs, CO",
+   "population2020": 755112
+  },
+  "17860": {
+   "name": "Columbia, MO",
+   "population2020": 210862
+  },
+  "17900": {
+   "name": "Columbia, SC",
+   "population2020": 829466
+  },
+  "17980": {
+   "name": "Columbus, GA-AL",
+   "population2020": 328887
+  },
+  "18020": {
+   "name": "Columbus, IN",
+   "population2020": 82211
+  },
+  "18140": {
+   "name": "Columbus, OH",
+   "population2020": 2138941
+  },
+  "18580": {
+   "name": "Corpus Christi, TX",
+   "population2020": 445758
+  },
+  "18700": {
+   "name": "Corvallis, OR",
+   "population2020": 95183
+  },
+  "18880": {
+   "name": "Crestview-Fort Walton Beach-Destin, FL",
+   "population2020": 286973
+  },
+  "19100": {
+   "name": "Dallas-Fort Worth-Arlington, TX",
+   "population2020": 7637398
+  },
+  "19140": {
+   "name": "Dalton, GA",
+   "population2020": 142843
+  },
+  "19300": {
+   "name": "Daphne-Fairhope-Foley, AL",
+   "population2020": 231768
+  },
+  "19340": {
+   "name": "Davenport-Moline-Rock Island, IA-IL",
+   "population2020": 384318
+  },
+  "19430": {
+   "name": "Dayton-Kettering-Beavercreek, OH",
+   "population2020": 814050
+  },
+  "19460": {
+   "name": "Decatur, AL",
+   "population2020": 156498
+  },
+  "19500": {
+   "name": "Decatur, IL",
+   "population2020": 103984
+  },
+  "19660": {
+   "name": "Deltona-Daytona Beach-Ormond Beach, FL",
+   "population2020": 668909
+  },
+  "19740": {
+   "name": "Denver-Aurora-Centennial, CO",
+   "population2020": 2963814
+  },
+  "19780": {
+   "name": "Des Moines-West Des Moines, IA",
+   "population2020": 709512
+  },
+  "19820": {
+   "name": "Detroit-Warren-Dearborn, MI",
+   "population2020": 4392390
+  },
+  "20020": {
+   "name": "Dothan, AL",
+   "population2020": 151001
+  },
+  "20100": {
+   "name": "Dover, DE",
+   "population2020": 181858
+  },
+  "20220": {
+   "name": "Dubuque, IA",
+   "population2020": 99275
+  },
+  "20260": {
+   "name": "Duluth, MN-WI",
+   "population2020": 280719
+  },
+  "20500": {
+   "name": "Durham-Chapel Hill, NC",
+   "population2020": 588911
+  },
+  "20580": {
+   "name": "Eagle Pass, TX",
+   "population2020": 57884
+  },
+  "20740": {
+   "name": "Eau Claire, WI",
+   "population2020": 172013
+  },
+  "20940": {
+   "name": "El Centro, CA",
+   "population2020": 179713
+  },
+  "21060": {
+   "name": "Elizabethtown, KY",
+   "population2020": 125557
+  },
+  "21140": {
+   "name": "Elkhart-Goshen, IN",
+   "population2020": 207046
+  },
+  "21300": {
+   "name": "Elmira, NY",
+   "population2020": 84142
+  },
+  "21340": {
+   "name": "El Paso, TX",
+   "population2020": 868862
+  },
+  "21420": {
+   "name": "Enid, OK",
+   "population2020": 62839
+  },
+  "21500": {
+   "name": "Erie, PA",
+   "population2020": 270892
+  },
+  "21660": {
+   "name": "Eugene-Springfield, OR",
+   "population2020": 382983
+  },
+  "21780": {
+   "name": "Evansville, IN",
+   "population2020": 269238
+  },
+  "21820": {
+   "name": "Fairbanks-College, AK",
+   "population2020": 95660
+  },
+  "22020": {
+   "name": "Fargo, ND-MN",
+   "population2020": 249833
+  },
+  "22140": {
+   "name": "Farmington, NM",
+   "population2020": 121666
+  },
+  "22180": {
+   "name": "Fayetteville, NC",
+   "population2020": 386807
+  },
+  "22220": {
+   "name": "Fayetteville-Springdale-Rogers, AR",
+   "population2020": 546725
+  },
+  "22380": {
+   "name": "Flagstaff, AZ",
+   "population2020": 145104
+  },
+  "22420": {
+   "name": "Flint, MI",
+   "population2020": 406217
+  },
+  "22500": {
+   "name": "Florence, SC",
+   "population2020": 199965
+  },
+  "22520": {
+   "name": "Florence-Muscle Shoals, AL",
+   "population2020": 150794
+  },
+  "22540": {
+   "name": "Fond du Lac, WI",
+   "population2020": 104160
+  },
+  "22660": {
+   "name": "Fort Collins-Loveland, CO",
+   "population2020": 359074
+  },
+  "22900": {
+   "name": "Fort Smith, AR-OK",
+   "population2020": 227205
+  },
+  "23060": {
+   "name": "Fort Wayne, IN",
+   "population2020": 447744
+  },
+  "23420": {
+   "name": "Fresno, CA",
+   "population2020": 1164904
+  },
+  "23460": {
+   "name": "Gadsden, AL",
+   "population2020": 103434
+  },
+  "23540": {
+   "name": "Gainesville, FL",
+   "population2020": 339241
+  },
+  "23580": {
+   "name": "Gainesville, GA",
+   "population2020": 202889
+  },
+  "23900": {
+   "name": "Gettysburg, PA",
+   "population2020": 103838
+  },
+  "24020": {
+   "name": "Glens Falls, NY",
+   "population2020": 127034
+  },
+  "24140": {
+   "name": "Goldsboro, NC",
+   "population2020": 117321
+  },
+  "24220": {
+   "name": "Grand Forks, ND-MN",
+   "population2020": 104366
+  },
+  "24260": {
+   "name": "Grand Island, NE",
+   "population2020": 77028
+  },
+  "24300": {
+   "name": "Grand Junction, CO",
+   "population2020": 155706
+  },
+  "24340": {
+   "name": "Grand Rapids-Wyoming-Kentwood, MI",
+   "population2020": 1149996
+  },
+  "24420": {
+   "name": "Grants Pass, OR",
+   "population2020": 88088
+  },
+  "24500": {
+   "name": "Great Falls, MT",
+   "population2020": 84409
+  },
+  "24540": {
+   "name": "Greeley, CO",
+   "population2020": 328987
+  },
+  "24580": {
+   "name": "Green Bay, WI",
+   "population2020": 328273
+  },
+  "24660": {
+   "name": "Greensboro-High Point, NC",
+   "population2020": 776548
+  },
+  "24780": {
+   "name": "Greenville, NC",
+   "population2020": 170242
+  },
+  "24860": {
+   "name": "Greenville-Anderson-Greer, SC",
+   "population2020": 928212
+  },
+  "25060": {
+   "name": "Gulfport-Biloxi, MS",
+   "population2020": 416249
+  },
+  "25180": {
+   "name": "Hagerstown-Martinsburg, MD-WV",
+   "population2020": 293845
+  },
+  "25220": {
+   "name": "Hammond, LA",
+   "population2020": 133162
+  },
+  "25260": {
+   "name": "Hanford-Corcoran, CA",
+   "population2020": 152486
+  },
+  "25420": {
+   "name": "Harrisburg-Carlisle, PA",
+   "population2020": 591711
+  },
+  "25500": {
+   "name": "Harrisonburg, VA",
+   "population2020": 135573
+  },
+  "25540": {
+   "name": "Hartford-West Hartford-East Hartford, CT",
+   "population2020": 1150500
+  },
+  "25620": {
+   "name": "Hattiesburg, MS",
+   "population2020": 153889
+  },
+  "25740": {
+   "name": "Helena, MT",
+   "population2020": 89827
+  },
+  "25860": {
+   "name": "Hickory-Lenoir-Morganton, NC",
+   "population2020": 365270
+  },
+  "25940": {
+   "name": "Hilton Head Island-Bluffton-Port Royal, SC",
+   "population2020": 215916
+  },
+  "25980": {
+   "name": "Hinesville, GA",
+   "population2020": 81429
+  },
+  "26140": {
+   "name": "Homosassa Springs, FL",
+   "population2020": 153849
+  },
+  "26300": {
+   "name": "Hot Springs, AR",
+   "population2020": 100173
+  },
+  "26380": {
+   "name": "Houma-Bayou Cane-Thibodaux, LA",
+   "population2020": 207142
+  },
+  "26420": {
+   "name": "Houston-Pasadena-The Woodlands, TX",
+   "population2020": 7149604
+  },
+  "26580": {
+   "name": "Huntington-Ashland, WV-KY-OH",
+   "population2020": 376141
+  },
+  "26620": {
+   "name": "Huntsville, AL",
+   "population2020": 491719
+  },
+  "26820": {
+   "name": "Idaho Falls, ID",
+   "population2020": 157430
+  },
+  "26900": {
+   "name": "Indianapolis-Carmel-Greenwood, IN",
+   "population2020": 2089636
+  },
+  "26980": {
+   "name": "Iowa City, IA",
+   "population2020": 175428
+  },
+  "27060": {
+   "name": "Ithaca, NY",
+   "population2020": 105737
+  },
+  "27100": {
+   "name": "Jackson, MI",
+   "population2020": 160370
+  },
+  "27140": {
+   "name": "Jackson, MS",
+   "population2020": 619989
+  },
+  "27180": {
+   "name": "Jackson, TN",
+   "population2020": 180500
+  },
+  "27260": {
+   "name": "Jacksonville, FL",
+   "population2020": 1605844
+  },
+  "27340": {
+   "name": "Jacksonville, NC",
+   "population2020": 204576
+  },
+  "27500": {
+   "name": "Janesville-Beloit, WI",
+   "population2020": 163690
+  },
+  "27620": {
+   "name": "Jefferson City, MO",
+   "population2020": 150316
+  },
+  "27740": {
+   "name": "Johnson City, TN",
+   "population2020": 207276
+  },
+  "27780": {
+   "name": "Johnstown, PA",
+   "population2020": 133478
+  },
+  "27860": {
+   "name": "Jonesboro, AR",
+   "population2020": 134207
+  },
+  "27900": {
+   "name": "Joplin, MO-KS",
+   "population2020": 200784
+  },
+  "27980": {
+   "name": "Kahului-Wailuku, HI",
+   "population2020": 164836
+  },
+  "28020": {
+   "name": "Kalamazoo-Portage, MI",
+   "population2020": 261677
+  },
+  "28100": {
+   "name": "Kankakee, IL",
+   "population2020": 107510
+  },
+  "28140": {
+   "name": "Kansas City, MO-KS",
+   "population2020": 2192065
+  },
+  "28420": {
+   "name": "Kennewick-Richland, WA",
+   "population2020": 303616
+  },
+  "28450": {
+   "name": "Kenosha, WI",
+   "population2020": 169150
+  },
+  "28660": {
+   "name": "Killeen-Temple, TX",
+   "population2020": 475371
+  },
+  "28700": {
+   "name": "Kingsport-Bristol, TN-VA",
+   "population2020": 307610
+  },
+  "28740": {
+   "name": "Kingston, NY",
+   "population2020": 181841
+  },
+  "28880": {
+   "name": "Kiryas Joel-Poughkeepsie-Newburgh, NY",
+   "population2020": 698336
+  },
+  "28940": {
+   "name": "Knoxville, TN",
+   "population2020": 903322
+  },
+  "29020": {
+   "name": "Kokomo, IN",
+   "population2020": 83664
+  },
+  "29100": {
+   "name": "La Crosse-Onalaska, WI-MN",
+   "population2020": 170336
+  },
+  "29180": {
+   "name": "Lafayette, LA",
+   "population2020": 408082
+  },
+  "29200": {
+   "name": "Lafayette-West Lafayette, IN",
+   "population2020": 223714
+  },
+  "29340": {
+   "name": "Lake Charles, LA",
+   "population2020": 254651
+  },
+  "29420": {
+   "name": "Lake Havasu City-Kingman, AZ",
+   "population2020": 213276
+  },
+  "29460": {
+   "name": "Lakeland-Winter Haven, FL",
+   "population2020": 725048
+  },
+  "29540": {
+   "name": "Lancaster, PA",
+   "population2020": 552989
+  },
+  "29620": {
+   "name": "Lansing-East Lansing, MI",
+   "population2020": 473202
+  },
+  "29700": {
+   "name": "Laredo, TX",
+   "population2020": 267113
+  },
+  "29740": {
+   "name": "Las Cruces, NM",
+   "population2020": 219569
+  },
+  "29820": {
+   "name": "Las Vegas-Henderson-North Las Vegas, NV",
+   "population2020": 2265475
+  },
+  "29940": {
+   "name": "Lawrence, KS",
+   "population2020": 118779
+  },
+  "30020": {
+   "name": "Lawton, OK",
+   "population2020": 126651
+  },
+  "30140": {
+   "name": "Lebanon, PA",
+   "population2020": 143253
+  },
+  "30300": {
+   "name": "Lewiston, ID-WA",
+   "population2020": 64377
+  },
+  "30340": {
+   "name": "Lewiston-Auburn, ME",
+   "population2020": 111132
+  },
+  "30460": {
+   "name": "Lexington-Fayette, KY",
+   "population2020": 516820
+  },
+  "30500": {
+   "name": "Lexington Park, MD",
+   "population2020": 206566
+  },
+  "30620": {
+   "name": "Lima, OH",
+   "population2020": 102211
+  },
+  "30700": {
+   "name": "Lincoln, NE",
+   "population2020": 340221
+  },
+  "30780": {
+   "name": "Little Rock-North Little Rock-Conway, AR",
+   "population2020": 748038
+  },
+  "30860": {
+   "name": "Logan, UT-ID",
+   "population2020": 147352
+  },
+  "30980": {
+   "name": "Longview, TX",
+   "population2020": 286179
+  },
+  "31020": {
+   "name": "Longview-Kelso, WA",
+   "population2020": 110728
+  },
+  "31080": {
+   "name": "Los Angeles-Long Beach-Anaheim, CA",
+   "population2020": 13200973
+  },
+  "31140": {
+   "name": "Louisville/Jefferson County, KY-IN",
+   "population2020": 1362145
+  },
+  "31180": {
+   "name": "Lubbock, TX",
+   "population2020": 351261
+  },
+  "31340": {
+   "name": "Lynchburg, VA",
+   "population2020": 261597
+  },
+  "31420": {
+   "name": "Macon-Bibb County, GA",
+   "population2020": 233808
+  },
+  "31540": {
+   "name": "Madison, WI",
+   "population2020": 680805
+  },
+  "31700": {
+   "name": "Manchester-Nashua, NH",
+   "population2020": 422938
+  },
+  "31740": {
+   "name": "Manhattan, KS",
+   "population2020": 134042
+  },
+  "31860": {
+   "name": "Mankato, MN",
+   "population2020": 103563
+  },
+  "31900": {
+   "name": "Mansfield, OH",
+   "population2020": 124927
+  },
+  "32580": {
+   "name": "McAllen-Edinburg-Mission, TX",
+   "population2020": 870787
+  },
+  "32780": {
+   "name": "Medford, OR",
+   "population2020": 223255
+  },
+  "32820": {
+   "name": "Memphis, TN-MS-AR",
+   "population2020": 1345436
+  },
+  "32900": {
+   "name": "Merced, CA",
+   "population2020": 281205
+  },
+  "33100": {
+   "name": "Miami-Fort Lauderdale-West Palm Beach, FL",
+   "population2020": 6138356
+  },
+  "33140": {
+   "name": "Michigan City-La Porte, IN",
+   "population2020": 112404
+  },
+  "33220": {
+   "name": "Midland, MI",
+   "population2020": 83487
+  },
+  "33260": {
+   "name": "Midland, TX",
+   "population2020": 175224
+  },
+  "33340": {
+   "name": "Milwaukee-Waukesha, WI",
+   "population2020": 1574713
+  },
+  "33460": {
+   "name": "Minneapolis-St. Paul-Bloomington, MN-WI",
+   "population2020": 3690271
+  },
+  "33500": {
+   "name": "Minot, ND",
+   "population2020": 77561
+  },
+  "33540": {
+   "name": "Missoula, MT",
+   "population2020": 122458
+  },
+  "33660": {
+   "name": "Mobile, AL",
+   "population2020": 414809
+  },
+  "33700": {
+   "name": "Modesto, CA",
+   "population2020": 552882
+  },
+  "33740": {
+   "name": "Monroe, LA",
+   "population2020": 227154
+  },
+  "33780": {
+   "name": "Monroe, MI",
+   "population2020": 154802
+  },
+  "33860": {
+   "name": "Montgomery, AL",
+   "population2020": 386062
+  },
+  "34060": {
+   "name": "Morgantown, WV",
+   "population2020": 140034
+  },
+  "34100": {
+   "name": "Morristown, TN",
+   "population2020": 119182
+  },
+  "34580": {
+   "name": "Mount Vernon-Anacortes, WA",
+   "population2020": 129524
+  },
+  "34620": {
+   "name": "Muncie, IN",
+   "population2020": 111909
+  },
+  "34740": {
+   "name": "Muskegon-Norton Shores, MI",
+   "population2020": 174736
+  },
+  "34820": {
+   "name": "Myrtle Beach-Conway-North Myrtle Beach, SC",
+   "population2020": 351032
+  },
+  "34900": {
+   "name": "Napa, CA",
+   "population2020": 138013
+  },
+  "34940": {
+   "name": "Naples-Marco Island, FL",
+   "population2020": 375760
+  },
+  "34980": {
+   "name": "Nashville-Davidson--Murfreesboro--Franklin, TN",
+   "population2020": 2014420
+  },
+  "35300": {
+   "name": "New Haven, CT",
+   "population2020": 570455
+  },
+  "35380": {
+   "name": "New Orleans-Metairie, LA",
+   "population2020": 1007286
+  },
+  "35620": {
+   "name": "New York-Newark-Jersey City, NY-NJ",
+   "population2020": 20081990
+  },
+  "35660": {
+   "name": "Niles, MI",
+   "population2020": 154318
+  },
+  "35840": {
+   "name": "North Port-Bradenton-Sarasota, FL",
+   "population2020": 833724
+  },
+  "35980": {
+   "name": "Norwich-New London-Willimantic, CT",
+   "population2020": 280428
+  },
+  "36100": {
+   "name": "Ocala, FL",
+   "population2020": 375904
+  },
+  "36220": {
+   "name": "Odessa, TX",
+   "population2020": 165170
+  },
+  "36260": {
+   "name": "Ogden, UT",
+   "population2020": 637207
+  },
+  "36420": {
+   "name": "Oklahoma City, OK",
+   "population2020": 1425703
+  },
+  "36500": {
+   "name": "Olympia-Lacey-Tumwater, WA",
+   "population2020": 294792
+  },
+  "36540": {
+   "name": "Omaha, NE-IA",
+   "population2020": 967606
+  },
+  "36740": {
+   "name": "Orlando-Kissimmee-Sanford, FL",
+   "population2020": 2673391
+  },
+  "36780": {
+   "name": "Oshkosh-Neenah, WI",
+   "population2020": 171735
+  },
+  "36980": {
+   "name": "Owensboro, KY",
+   "population2020": 112477
+  },
+  "37100": {
+   "name": "Oxnard-Thousand Oaks-Ventura, CA",
+   "population2020": 843840
+  },
+  "37140": {
+   "name": "Paducah, KY-IL",
+   "population2020": 103480
+  },
+  "37340": {
+   "name": "Palm Bay-Melbourne-Titusville, FL",
+   "population2020": 606621
+  },
+  "37460": {
+   "name": "Panama City-Panama City Beach, FL",
+   "population2020": 200531
+  },
+  "37620": {
+   "name": "Parkersburg-Vienna, WV",
+   "population2020": 89489
+  },
+  "37860": {
+   "name": "Pensacola-Ferry Pass-Brent, FL",
+   "population2020": 509899
+  },
+  "37900": {
+   "name": "Peoria, IL",
+   "population2020": 368789
+  },
+  "37980": {
+   "name": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+   "population2020": 6245020
+  },
+  "38060": {
+   "name": "Phoenix-Mesa-Chandler, AZ",
+   "population2020": 4851102
+  },
+  "38240": {
+   "name": "Pinehurst-Southern Pines, NC",
+   "population2020": 99745
+  },
+  "38300": {
+   "name": "Pittsburgh, PA",
+   "population2020": 2457036
+  },
+  "38340": {
+   "name": "Pittsfield, MA",
+   "population2020": 129039
+  },
+  "38540": {
+   "name": "Pocatello, ID",
+   "population2020": 87019
+  },
+  "38860": {
+   "name": "Portland-South Portland, ME",
+   "population2020": 551737
+  },
+  "38900": {
+   "name": "Portland-Vancouver-Hillsboro, OR-WA",
+   "population2020": 2512843
+  },
+  "38940": {
+   "name": "Port St. Lucie, FL",
+   "population2020": 487660
+  },
+  "39150": {
+   "name": "Prescott Valley-Prescott, AZ",
+   "population2020": 236210
+  },
+  "39300": {
+   "name": "Providence-Warwick, RI-MA",
+   "population2020": 1676579
+  },
+  "39340": {
+   "name": "Provo-Orem-Lehi, UT",
+   "population2020": 671172
+  },
+  "39380": {
+   "name": "Pueblo, CO",
+   "population2020": 168165
+  },
+  "39460": {
+   "name": "Punta Gorda, FL",
+   "population2020": 186825
+  },
+  "39540": {
+   "name": "Racine-Mount Pleasant, WI",
+   "population2020": 197735
+  },
+  "39580": {
+   "name": "Raleigh-Cary, NC",
+   "population2020": 1413967
+  },
+  "39660": {
+   "name": "Rapid City, SD",
+   "population2020": 147393
+  },
+  "39740": {
+   "name": "Reading, PA",
+   "population2020": 428851
+  },
+  "39820": {
+   "name": "Redding, CA",
+   "population2020": 182158
+  },
+  "39900": {
+   "name": "Reno, NV",
+   "population2020": 549829
+  },
+  "40060": {
+   "name": "Richmond, VA",
+   "population2020": 1314424
+  },
+  "40140": {
+   "name": "Riverside-San Bernardino-Ontario, CA",
+   "population2020": 4599842
+  },
+  "40220": {
+   "name": "Roanoke, VA",
+   "population2020": 315246
+  },
+  "40340": {
+   "name": "Rochester, MN",
+   "population2020": 226337
+  },
+  "40380": {
+   "name": "Rochester, NY",
+   "population2020": 1065398
+  },
+  "40420": {
+   "name": "Rockford, IL",
+   "population2020": 338788
+  },
+  "40580": {
+   "name": "Rocky Mount, NC",
+   "population2020": 143865
+  },
+  "40660": {
+   "name": "Rome, GA",
+   "population2020": 98582
+  },
+  "40900": {
+   "name": "Sacramento-Roseville-Folsom, CA",
+   "population2020": 2397388
+  },
+  "40980": {
+   "name": "Saginaw, MI",
+   "population2020": 190129
+  },
+  "41060": {
+   "name": "St. Cloud, MN",
+   "population2020": 199672
+  },
+  "41100": {
+   "name": "St. George, UT",
+   "population2020": 180275
+  },
+  "41140": {
+   "name": "St. Joseph, MO-KS",
+   "population2020": 121471
+  },
+  "41180": {
+   "name": "St. Louis, MO-IL",
+   "population2020": 2820285
+  },
+  "41420": {
+   "name": "Salem, OR",
+   "population2020": 433341
+  },
+  "41500": {
+   "name": "Salinas, CA",
+   "population2020": 439035
+  },
+  "41540": {
+   "name": "Salisbury, MD",
+   "population2020": 128203
+  },
+  "41620": {
+   "name": "Salt Lake City-Murray, UT",
+   "population2020": 1257939
+  },
+  "41660": {
+   "name": "San Angelo, TX",
+   "population2020": 121519
+  },
+  "41700": {
+   "name": "San Antonio-New Braunfels, TX",
+   "population2020": 2558115
+  },
+  "41740": {
+   "name": "San Diego-Chula Vista-Carlsbad, CA",
+   "population2020": 3298648
+  },
+  "41780": {
+   "name": "Sandusky, OH",
+   "population2020": 115981
+  },
+  "41860": {
+   "name": "San Francisco-Oakland-Fremont, CA",
+   "population2020": 4748982
+  },
+  "41940": {
+   "name": "San Jose-Sunnyvale-Santa Clara, CA",
+   "population2020": 2000489
+  },
+  "42020": {
+   "name": "San Luis Obispo-Paso Robles, CA",
+   "population2020": 282443
+  },
+  "42100": {
+   "name": "Santa Cruz-Watsonville, CA",
+   "population2020": 270870
+  },
+  "42140": {
+   "name": "Santa Fe, NM",
+   "population2020": 154821
+  },
+  "42200": {
+   "name": "Santa Maria-Santa Barbara, CA",
+   "population2020": 448220
+  },
+  "42220": {
+   "name": "Santa Rosa-Petaluma, CA",
+   "population2020": 488850
+  },
+  "42340": {
+   "name": "Savannah, GA",
+   "population2020": 404803
+  },
+  "42540": {
+   "name": "Scranton--Wilkes-Barre, PA",
+   "population2020": 567603
+  },
+  "42660": {
+   "name": "Seattle-Tacoma-Bellevue, WA",
+   "population2020": 4018797
+  },
+  "42680": {
+   "name": "Sebastian-Vero Beach-West Vero Corridor, FL",
+   "population2020": 159791
+  },
+  "42700": {
+   "name": "Sebring, FL",
+   "population2020": 101239
+  },
+  "43100": {
+   "name": "Sheboygan, WI",
+   "population2020": 118032
+  },
+  "43300": {
+   "name": "Sherman-Denison, TX",
+   "population2020": 135543
+  },
+  "43340": {
+   "name": "Shreveport-Bossier City, LA",
+   "population2020": 393409
+  },
+  "43420": {
+   "name": "Sierra Vista-Douglas, AZ",
+   "population2020": 125445
+  },
+  "43580": {
+   "name": "Sioux City, IA-NE-SD",
+   "population2020": 144344
+  },
+  "43620": {
+   "name": "Sioux Falls, SD-MN",
+   "population2020": 286400
+  },
+  "43640": {
+   "name": "Slidell-Mandeville-Covington, LA",
+   "population2020": 264571
+  },
+  "43780": {
+   "name": "South Bend-Mishawaka, IN-MI",
+   "population2020": 324513
+  },
+  "43900": {
+   "name": "Spartanburg, SC",
+   "population2020": 355232
+  },
+  "44060": {
+   "name": "Spokane-Spokane Valley, WA",
+   "population2020": 585790
+  },
+  "44100": {
+   "name": "Springfield, IL",
+   "population2020": 208636
+  },
+  "44140": {
+   "name": "Springfield, MA",
+   "population2020": 465839
+  },
+  "44180": {
+   "name": "Springfield, MO",
+   "population2020": 475433
+  },
+  "44220": {
+   "name": "Springfield, OH",
+   "population2020": 135971
+  },
+  "44300": {
+   "name": "State College, PA",
+   "population2020": 158163
+  },
+  "44420": {
+   "name": "Staunton-Stuarts Draft, VA",
+   "population2020": 125434
+  },
+  "44700": {
+   "name": "Stockton-Lodi, CA",
+   "population2020": 779230
+  },
+  "44940": {
+   "name": "Sumter, SC",
+   "population2020": 105548
+  },
+  "45060": {
+   "name": "Syracuse, NY",
+   "population2020": 662068
+  },
+  "45220": {
+   "name": "Tallahassee, FL",
+   "population2020": 384301
+  },
+  "45300": {
+   "name": "Tampa-St. Petersburg-Clearwater, FL",
+   "population2020": 3175291
+  },
+  "45460": {
+   "name": "Terre Haute, IN",
+   "population2020": 168874
+  },
+  "45500": {
+   "name": "Texarkana, TX-AR",
+   "population2020": 147524
+  },
+  "45780": {
+   "name": "Toledo, OH",
+   "population2020": 606241
+  },
+  "45820": {
+   "name": "Topeka, KS",
+   "population2020": 233139
+  },
+  "45900": {
+   "name": "Traverse City, MI",
+   "population2020": 153456
+  },
+  "45940": {
+   "name": "Trenton-Princeton, NJ",
+   "population2020": 387328
+  },
+  "46060": {
+   "name": "Tucson, AZ",
+   "population2020": 1043435
+  },
+  "46140": {
+   "name": "Tulsa, OK",
+   "population2020": 1015338
+  },
+  "46220": {
+   "name": "Tuscaloosa, AL",
+   "population2020": 268686
+  },
+  "46300": {
+   "name": "Twin Falls, ID",
+   "population2020": 114291
+  },
+  "46340": {
+   "name": "Tyler, TX",
+   "population2020": 233484
+  },
+  "46520": {
+   "name": "Urban Honolulu, HI",
+   "population2020": 1016507
+  },
+  "46540": {
+   "name": "Utica-Rome, NY",
+   "population2020": 292257
+  },
+  "46660": {
+   "name": "Valdosta, GA",
+   "population2020": 148135
+  },
+  "46700": {
+   "name": "Vallejo, CA",
+   "population2020": 453491
+  },
+  "47020": {
+   "name": "Victoria, TX",
+   "population2020": 98338
+  },
+  "47220": {
+   "name": "Vineland, NJ",
+   "population2020": 154160
+  },
+  "47260": {
+   "name": "Virginia Beach-Chesapeake-Norfolk, VA-NC",
+   "population2020": 1780062
+  },
+  "47300": {
+   "name": "Visalia, CA",
+   "population2020": 473116
+  },
+  "47380": {
+   "name": "Waco, TX",
+   "population2020": 295788
+  },
+  "47460": {
+   "name": "Walla Walla, WA",
+   "population2020": 62585
+  },
+  "47580": {
+   "name": "Warner Robins, GA",
+   "population2020": 191628
+  },
+  "47900": {
+   "name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+   "population2020": 6278594
+  },
+  "47930": {
+   "name": "Waterbury-Shelton, CT",
+   "population2020": 450435
+  },
+  "47940": {
+   "name": "Waterloo-Cedar Falls, IA",
+   "population2020": 168459
+  },
+  "48060": {
+   "name": "Watertown-Fort Drum, NY",
+   "population2020": 116711
+  },
+  "48140": {
+   "name": "Wausau, WI",
+   "population2020": 138026
+  },
+  "48260": {
+   "name": "Weirton-Steubenville, WV-OH",
+   "population2020": 116892
+  },
+  "48300": {
+   "name": "Wenatchee-East Wenatchee, WA",
+   "population2020": 122014
+  },
+  "48540": {
+   "name": "Wheeling, WV-OH",
+   "population2020": 139520
+  },
+  "48620": {
+   "name": "Wichita, KS",
+   "population2020": 647607
+  },
+  "48660": {
+   "name": "Wichita Falls, TX",
+   "population2020": 148136
+  },
+  "48680": {
+   "name": "Wildwood-The Villages, FL",
+   "population2020": 129745
+  },
+  "48700": {
+   "name": "Williamsport, PA",
+   "population2020": 114189
+  },
+  "48900": {
+   "name": "Wilmington, NC",
+   "population2020": 422601
+  },
+  "49020": {
+   "name": "Winchester, VA-WV",
+   "population2020": 142636
+  },
+  "49180": {
+   "name": "Winston-Salem, NC",
+   "population2020": 675986
+  },
+  "49340": {
+   "name": "Worcester, MA",
+   "population2020": 862116
+  },
+  "49420": {
+   "name": "Yakima, WA",
+   "population2020": 256738
+  },
+  "49620": {
+   "name": "York-Hanover, PA",
+   "population2020": 456441
+  },
+  "49660": {
+   "name": "Youngstown-Warren, OH",
+   "population2020": 430676
+  },
+  "49700": {
+   "name": "Yuba City, CA",
+   "population2020": 181214
+  },
+  "49740": {
+   "name": "Yuma, AZ",
+   "population2020": 205002
+  }
+ }
+}

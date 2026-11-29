@@ -1,0 +1,359 @@
+[
+ {
+  "fips": "01",
+  "abbr": "AL",
+  "name": "Alabama",
+  "region": "South",
+  "division": "East South Central"
+ },
+ {
+  "fips": "02",
+  "abbr": "AK",
+  "name": "Alaska",
+  "region": "West",
+  "division": "Pacific"
+ },
+ {
+  "fips": "04",
+  "abbr": "AZ",
+  "name": "Arizona",
+  "region": "West",
+  "division": "Mountain"
+ },
+ {
+  "fips": "05",
+  "abbr": "AR",
+  "name": "Arkansas",
+  "region": "South",
+  "division": "West South Central"
+ },
+ {
+  "fips": "06",
+  "abbr": "CA",
+  "name": "California",
+  "region": "West",
+  "division": "Pacific"
+ },
+ {
+  "fips": "08",
+  "abbr": "CO",
+  "name": "Colorado",
+  "region": "West",
+  "division": "Mountain"
+ },
+ {
+  "fips": "09",
+  "abbr": "CT",
+  "name": "Connecticut",
+  "region": "Northeast",
+  "division": "New England"
+ },
+ {
+  "fips": "10",
+  "abbr": "DE",
+  "name": "Delaware",
+  "region": "South",
+  "division": "South Atlantic"
+ },
+ {
+  "fips": "11",
+  "abbr": "DC",
+  "name": "District of Columbia",
+  "region": "South",
+  "division": "South Atlantic"
+ },
+ {
+  "fips": "12",
+  "abbr": "FL",
+  "name": "Florida",
+  "region": "South",
+  "division": "South Atlantic"
+ },
+ {
+  "fips": "13",
+  "abbr": "GA",
+  "name": "Georgia",
+  "region": "South",
+  "division": "South Atlantic"
+ },
+ {
+  "fips": "15",
+  "abbr": "HI",
+  "name": "Hawaii",
+  "region": "West",
+  "division": "Pacific"
+ },
+ {
+  "fips": "16",
+  "abbr": "ID",
+  "name": "Idaho",
+  "region": "West",
+  "division": "Mountain"
+ },
+ {
+  "fips": "17",
+  "abbr": "IL",
+  "name": "Illinois",
+  "region": "Midwest",
+  "division": "East North Central"
+ },
+ {
+  "fips": "18",
+  "abbr": "IN",
+  "name": "Indiana",
+  "region": "Midwest",
+  "division": "East North Central"
+ },
+ {
+  "fips": "19",
+  "abbr": "IA",
+  "name": "Iowa",
+  "region": "Midwest",
+  "division": "West North Central"
+ },
+ {
+  "fips": "20",
+  "abbr": "KS",
+  "name": "Kansas",
+  "region": "Midwest",
+  "division": "West North Central"
+ },
+ {
+  "fips": "21",
+  "abbr": "KY",
+  "name": "Kentucky",
+  "region": "South",
+  "division": "East South Central"
+ },
+ {
+  "fips": "22",
+  "abbr": "LA",
+  "name": "Louisiana",
+  "region": "South",
+  "division": "West South Central"
+ },
+ {
+  "fips": "23",
+  "abbr": "ME",
+  "name": "Maine",
+  "region": "Northeast",
+  "division": "New England"
+ },
+ {
+  "fips": "24",
+  "abbr": "MD",
+  "name": "Maryland",
+  "region": "South",
+  "division": "South Atlantic"
+ },
+ {
+  "fips": "25",
+  "abbr": "MA",
+  "name": "Massachusetts",
+  "region": "Northeast",
+  "division": "New England"
+ },
+ {
+  "fips": "26",
+  "abbr": "MI",
+  "name": "Michigan",
+  "region": "Midwest",
+  "division": "East North Central"
+ },
+ {
+  "fips": "27",
+  "abbr": "MN",
+  "name": "Minnesota",
+  "region": "Midwest",
+  "division": "West North Central"
+ },
+ {
+  "fips": "28",
+  "abbr": "MS",
+  "name": "Mississippi",
+  "region": "South",
+  "division": "East South Central"
+ },
+ {
+  "fips": "29",
+  "abbr": "MO",
+  "name": "Missouri",
+  "region": "Midwest",
+  "division": "West North Central"
+ },
+ {
+  "fips": "30",
+  "abbr": "MT",
+  "name": "Montana",
+  "region": "West",
+  "division": "Mountain"
+ },
+ {
+  "fips": "31",
+  "abbr": "NE",
+  "name": "Nebraska",
+  "region": "Midwest",
+  "division": "West North Central"
+ },
+ {
+  "fips": "32",
+  "abbr": "NV",
+  "name": "Nevada",
+  "region": "West",
+  "division": "Mountain"
+ },
+ {
+  "fips": "33",
+  "abbr": "NH",
+  "name": "New Hampshire",
+  "region": "Northeast",
+  "division": "New England"
+ },
+ {
+  "fips": "34",
+  "abbr": "NJ",
+  "name": "New Jersey",
+  "region": "Northeast",
+  "division": "Middle Atlantic"
+ },
+ {
+  "fips": "35",
+  "abbr": "NM",
+  "name": "New Mexico",
+  "region": "West",
+  "division": "Mountain"
+ },
+ {
+  "fips": "36",
+  "abbr": "NY",
+  "name": "New York",
+  "region": "Northeast",
+  "division": "Middle Atlantic"
+ },
+ {
+  "fips": "37",
+  "abbr": "NC",
+  "name": "North Carolina",
+  "region": "South",
+  "division": "South Atlantic"
+ },
+ {
+  "fips": "38",
+  "abbr": "ND",
+  "name": "North Dakota",
+  "region": "Midwest",
+  "division": "West North Central"
+ },
+ {
+  "fips": "39",
+  "abbr": "OH",
+  "name": "Ohio",
+  "region": "Midwest",
+  "division": "East North Central"
+ },
+ {
+  "fips": "40",
+  "abbr": "OK",
+  "name": "Oklahoma",
+  "region": "South",
+  "division": "West South Central"
+ },
+ {
+  "fips": "41",
+  "abbr": "OR",
+  "name": "Oregon",
+  "region": "West",
+  "division": "Pacific"
+ },
+ {
+  "fips": "42",
+  "abbr": "PA",
+  "name": "Pennsylvania",
+  "region": "Northeast",
+  "division": "Middle Atlantic"
+ },
+ {
+  "fips": "44",
+  "abbr": "RI",
+  "name": "Rhode Island",
+  "region": "Northeast",
+  "division": "New England"
+ },
+ {
+  "fips": "45",
+  "abbr": "SC",
+  "name": "South Carolina",
+  "region": "South",
+  "division": "South Atlantic"
+ },
+ {
+  "fips": "46",
+  "abbr": "SD",
+  "name": "South Dakota",
+  "region": "Midwest",
+  "division": "West North Central"
+ },
+ {
+  "fips": "47",
+  "abbr": "TN",
+  "name": "Tennessee",
+  "region": "South",
+  "division": "East South Central"
+ },
+ {
+  "fips": "48",
+  "abbr": "TX",
+  "name": "Texas",
+  "region": "South",
+  "division": "West South Central"
+ },
+ {
+  "fips": "49",
+  "abbr": "UT",
+  "name": "Utah",
+  "region": "West",
+  "division": "Mountain"
+ },
+ {
+  "fips": "50",
+  "abbr": "VT",
+  "name": "Vermont",
+  "region": "Northeast",
+  "division": "New England"
+ },
+ {
+  "fips": "51",
+  "abbr": "VA",
+  "name": "Virginia",
+  "region": "South",
+  "division": "South Atlantic"
+ },
+ {
+  "fips": "53",
+  "abbr": "WA",
+  "name": "Washington",
+  "region": "West",
+  "division": "Pacific"
+ },
+ {
+  "fips": "54",
+  "abbr": "WV",
+  "name": "West Virginia",
+  "region": "South",
+  "division": "South Atlantic"
+ },
+ {
+  "fips": "55",
+  "abbr": "WI",
+  "name": "Wisconsin",
+  "region": "Midwest",
+  "division": "East North Central"
+ },
+ {
+  "fips": "56",
+  "abbr": "WY",
+  "name": "Wyoming",
+  "region": "West",
+  "division": "Mountain"
+ }
+]

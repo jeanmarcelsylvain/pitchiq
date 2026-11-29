@@ -1,0 +1,182 @@
+{
+ "furman": {
+  "school": "Furman University",
+  "division": "NCAA D1",
+  "conference": "Southern Conference",
+  "cityId": "greenville-sc"
+ },
+ "saint-louis": {
+  "school": "Saint Louis University",
+  "division": "NCAA D1",
+  "conference": "Atlantic 10",
+  "cityId": "st-louis-mo"
+ },
+ "ucla": {
+  "school": "UCLA",
+  "division": "NCAA D1",
+  "conference": "Big Ten",
+  "cityId": "los-angeles-ca"
+ },
+ "portland": {
+  "school": "University of Portland",
+  "division": "NCAA D1",
+  "conference": "West Coast Conference",
+  "cityId": "portland-or"
+ },
+ "virginia": {
+  "school": "University of Virginia",
+  "division": "NCAA D1",
+  "conference": "ACC",
+  "cityId": "charlottesville-va"
+ },
+ "rutgers": {
+  "school": "Rutgers University",
+  "division": "NCAA D1",
+  "conference": "Big Ten",
+  "cityId": "new-brunswick-nj"
+ },
+ "san-diego-state": {
+  "school": "San Diego State University",
+  "division": "NCAA D1",
+  "conference": null,
+  "cityId": "san-diego-ca"
+ },
+ "nc-state": {
+  "school": "NC State University",
+  "division": "NCAA D1",
+  "conference": "ACC",
+  "cityId": "raleigh-nc"
+ },
+ "akron": {
+  "school": "University of Akron",
+  "division": "NCAA D1",
+  "conference": null,
+  "cityId": "akron-oh"
+ },
+ "fairfield": {
+  "school": "Fairfield University",
+  "division": "NCAA D1",
+  "conference": "MAAC",
+  "cityId": "fairfield-ct"
+ },
+ "maryland": {
+  "school": "University of Maryland",
+  "division": "NCAA D1",
+  "conference": "Big Ten",
+  "cityId": "college-park-md"
+ },
+ "fdu": {
+  "school": "Fairleigh Dickinson University",
+  "division": "NCAA D1",
+  "conference": "Northeast Conference",
+  "cityId": "teaneck-nj"
+ },
+ "boston-college": {
+  "school": "Boston College",
+  "division": "NCAA D1",
+  "conference": "ACC",
+  "cityId": "newton-ma"
+ },
+ "west-virginia": {
+  "school": "West Virginia University",
+  "division": "NCAA D1",
+  "conference": null,
+  "cityId": "morgantown-wv"
+ },
+ "rhode-island": {
+  "school": "University of Rhode Island",
+  "division": "NCAA D1",
+  "conference": "Atlantic 10",
+  "cityId": "kingston-ri"
+ },
+ "syracuse": {
+  "school": "Syracuse University",
+  "division": "NCAA D1",
+  "conference": "ACC",
+  "cityId": "syracuse-ny"
+ },
+ "unc": {
+  "school": "University of North Carolina",
+  "division": "NCAA D1",
+  "conference": "ACC",
+  "cityId": "chapel-hill-nc"
+ },
+ "stanford": {
+  "school": "Stanford University",
+  "division": "NCAA D1",
+  "conference": "ACC",
+  "cityId": "stanford-ca"
+ },
+ "ucf": {
+  "school": "University of Central Florida",
+  "division": "NCAA D1",
+  "conference": "Big 12",
+  "cityId": "orlando-fl"
+ },
+ "cal": {
+  "school": "University of California, Berkeley",
+  "division": "NCAA D1",
+  "conference": "ACC",
+  "cityId": "berkeley-ca"
+ },
+ "santa-clara": {
+  "school": "Santa Clara University",
+  "division": "NCAA D1",
+  "conference": "West Coast Conference",
+  "cityId": "santa-clara-ca"
+ },
+ "umass": {
+  "school": "University of Massachusetts Amherst",
+  "division": "NCAA D1",
+  "conference": null,
+  "cityId": "amherst-ma"
+ },
+ "florida": {
+  "school": "University of Florida",
+  "division": "NCAA D1",
+  "conference": "SEC",
+  "cityId": "gainesville-fl"
+ },
+ "washington": {
+  "school": "University of Washington",
+  "division": "NCAA D1",
+  "conference": "Big Ten",
+  "cityId": "seattle-wa"
+ },
+ "monmouth": {
+  "school": "Monmouth University",
+  "division": "NCAA D1",
+  "conference": null,
+  "cityId": "west-long-branch-nj"
+ },
+ "wisconsin": {
+  "school": "University of Wisconsin",
+  "division": "NCAA D1",
+  "conference": "Big Ten",
+  "cityId": "madison-wi"
+ },
+ "notre-dame": {
+  "school": "University of Notre Dame",
+  "division": "NCAA D1",
+  "conference": "ACC",
+  "cityId": "south-bend-in"
+ },
+ "penn-state": {
+  "school": "Penn State University",
+  "division": "NCAA D1",
+  "conference": "Big Ten",
+  "cityId": "state-college-pa"
+ },
+ "harvard": {
+  "school": "Harvard University",
+  "division": "NCAA D1",
+  "conference": "Ivy League",
+  "cityId": "cambridge-ma"
+ },
+ "byu": {
+  "school": "Brigham Young University",
+  "division": "NCAA D1",
+  "conference": "Big 12",
+  "cityId": "provo-ut"
+ }
+}

@@ -1,0 +1,898 @@
+{
+ "pa-classics": {
+  "name": "PA Classics",
+  "kind": "Youth club",
+  "cityId": "hershey-pa",
+  "country": "United States",
+  "notes": "Club based in central Pennsylvania (Manheim/Hershey area); a U.S. Soccer Development Academy member in the documented years."
+ },
+ "michigan-rush": {
+  "name": "Michigan Rush",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "brackley-town": {
+  "name": "Brackley Town (youth)",
+  "kind": "Youth club",
+  "city": "Brackley",
+  "country": "England",
+  "cityId": null
+ },
+ "dortmund": {
+  "name": "Borussia Dortmund academy",
+  "kind": "Professional academy",
+  "city": "Dortmund",
+  "country": "Germany",
+  "cityId": null
+ },
+ "cal-heat": {
+  "name": "Cal Heat",
+  "kind": "Youth club",
+  "cityId": "rancho-cucamonga-ca",
+  "country": "United States"
+ },
+ "us-u17-residency": {
+  "name": "U.S. Soccer U-17 Residency (IMG Academy)",
+  "kind": "National residency",
+  "cityId": "bradenton-fl",
+  "country": "United States"
+ },
+ "leverkusen": {
+  "name": "Bayer Leverkusen",
+  "kind": "Professional academy",
+  "city": "Leverkusen",
+  "country": "Germany",
+  "cityId": null
+ },
+ "dallas-texans": {
+  "name": "Dallas Texans SC",
+  "kind": "Youth club",
+  "cityId": "dallas-tx",
+  "country": "United States"
+ },
+ "sockers-fc": {
+  "name": "Sockers FC Chicago",
+  "kind": "Youth club",
+  "cityId": "palatine-il",
+  "country": "United States"
+ },
+ "central-jersey-cosmos": {
+  "name": "Central Jersey Cosmos",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "arlington-aces": {
+  "name": "Arlington Aces",
+  "kind": "Youth club",
+  "cityId": "arlington-heights-il",
+  "country": "United States"
+ },
+ "buffalo-grove-hs": {
+  "name": "Buffalo Grove High School",
+  "kind": "High school",
+  "cityId": "buffalo-grove-il",
+  "country": "United States"
+ },
+ "nyrb-academy": {
+  "name": "New York Red Bulls Academy",
+  "kind": "Professional academy",
+  "cityId": "whippany-nj",
+  "country": "United States"
+ },
+ "ketcham-hs": {
+  "name": "Roy C. Ketcham High School",
+  "kind": "High school",
+  "cityId": "wappingers-falls-ny",
+  "country": "United States"
+ },
+ "phonix-otterbach": {
+  "name": "FC Phönix Otterbach",
+  "kind": "Youth club",
+  "city": "Otterbach",
+  "country": "Germany",
+  "cityId": null
+ },
+ "fc-dallas-academy": {
+  "name": "FC Dallas Academy",
+  "kind": "Professional academy",
+  "cityId": "frisco-tx",
+  "country": "United States"
+ },
+ "schalke": {
+  "name": "Schalke 04 academy",
+  "kind": "Professional academy",
+  "city": "Gelsenkirchen",
+  "country": "Germany",
+  "cityId": null
+ },
+ "nycfc-academy": {
+  "name": "New York City FC Academy",
+  "kind": "Professional academy",
+  "cityId": "new-york-ny",
+  "country": "United States"
+ },
+ "almere-city": {
+  "name": "Almere City youth",
+  "kind": "Professional academy",
+  "city": "Almere",
+  "country": "Netherlands",
+  "cityId": null
+ },
+ "ajax": {
+  "name": "Ajax academy",
+  "kind": "Professional academy",
+  "city": "Amsterdam",
+  "country": "Netherlands",
+  "cityId": null
+ },
+ "sv-bonames": {
+  "name": "SV Bonames",
+  "kind": "Youth club",
+  "city": "Frankfurt",
+  "country": "Germany",
+  "cityId": null
+ },
+ "fv-bad-vilbel": {
+  "name": "FV Bad Vilbel",
+  "kind": "Youth club",
+  "city": "Bad Vilbel",
+  "country": "Germany",
+  "cityId": null
+ },
+ "eintracht-frankfurt": {
+  "name": "Eintracht Frankfurt academy",
+  "kind": "Professional academy",
+  "city": "Frankfurt",
+  "country": "Germany",
+  "cityId": null
+ },
+ "sportfreunde-munchen": {
+  "name": "Sportfreunde München",
+  "kind": "Youth club",
+  "city": "Munich",
+  "country": "Germany",
+  "cityId": null
+ },
+ "1860-munich": {
+  "name": "1860 Munich academy",
+  "kind": "Professional academy",
+  "city": "Munich",
+  "country": "Germany",
+  "cityId": null
+ },
+ "giorgione": {
+  "name": "Giorgione Calcio 2000",
+  "kind": "Youth club",
+  "city": "Castelfranco Veneto",
+  "country": "Italy",
+  "cityId": null
+ },
+ "arsenal": {
+  "name": "Arsenal academy",
+  "kind": "Professional academy",
+  "city": "London",
+  "country": "England",
+  "cityId": null
+ },
+ "valencia": {
+  "name": "Valencia academy",
+  "kind": "Professional academy",
+  "city": "Valencia",
+  "country": "Spain",
+  "cityId": null
+ },
+ "west-pines-united": {
+  "name": "West Pines United",
+  "kind": "Youth club",
+  "cityId": "pembroke-pines-fl",
+  "country": "United States"
+ },
+ "bw-gottschee": {
+  "name": "BW Gottschee",
+  "kind": "Youth club",
+  "cityId": "new-york-ny",
+  "country": "United States"
+ },
+ "psg": {
+  "name": "Paris Saint-Germain academy",
+  "kind": "Professional academy",
+  "city": "Paris",
+  "country": "France",
+  "cityId": null
+ },
+ "emerald-city-fc": {
+  "name": "Emerald City FC",
+  "kind": "Youth club",
+  "cityId": "seattle-wa",
+  "country": "United States"
+ },
+ "northwest-nationals": {
+  "name": "Northwest Nationals",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "crossfire-premier": {
+  "name": "Crossfire Premier",
+  "kind": "Youth club",
+  "cityId": "redmond-wa",
+  "country": "United States"
+ },
+ "odea-hs": {
+  "name": "O'Dea High School",
+  "kind": "High school",
+  "cityId": "seattle-wa",
+  "country": "United States"
+ },
+ "sounders-academy": {
+  "name": "Seattle Sounders FC Academy",
+  "kind": "Professional academy",
+  "cityId": "seattle-wa",
+  "country": "United States"
+ },
+ "st-joseph-regional-hs": {
+  "name": "Saint Joseph Regional High School",
+  "kind": "High school",
+  "cityId": "montvale-nj",
+  "country": "United States"
+ },
+ "everton": {
+  "name": "Everton academy",
+  "kind": "Professional academy",
+  "city": "Liverpool",
+  "country": "England",
+  "cityId": null
+ },
+ "boca-juniors-sc": {
+  "name": "Boca Raton Juniors Soccer Club",
+  "kind": "Youth club",
+  "cityId": "boca-raton-fl",
+  "country": "United States"
+ },
+ "bay-hs": {
+  "name": "Bay High School",
+  "kind": "High school",
+  "cityId": "bay-village-oh",
+  "country": "United States"
+ },
+ "north-thurston-hs": {
+  "name": "North Thurston High School",
+  "kind": "High school",
+  "cityId": "lacey-wa",
+  "country": "United States"
+ },
+ "jonathan-dayton-hs": {
+  "name": "Jonathan Dayton High School",
+  "kind": "High school",
+  "cityId": "springfield-nj",
+  "country": "United States"
+ },
+ "st-benedicts-prep": {
+  "name": "Saint Benedict's Preparatory School",
+  "kind": "High school",
+  "cityId": "newark-nj",
+  "country": "United States"
+ },
+ "westlake-ayso": {
+  "name": "AYSO (Westlake Village)",
+  "kind": "Youth club",
+  "cityId": "westlake-village-ca",
+  "country": "United States"
+ },
+ "westlake-hs": {
+  "name": "Westlake High School",
+  "kind": "High school",
+  "cityId": "westlake-village-ca",
+  "country": "United States"
+ },
+ "south-side-hs-fw": {
+  "name": "South Side High School (Fort Wayne)",
+  "kind": "High school",
+  "cityId": "fort-wayne-in",
+  "country": "United States"
+ },
+ "union-vecinal": {
+  "name": "Union Vecinal youth club",
+  "kind": "Youth club",
+  "city": "Montevideo",
+  "country": "Uruguay",
+  "cityId": null
+ },
+ "thistle-fc": {
+  "name": "Thistle FC",
+  "kind": "Youth club",
+  "cityId": "kearny-nj",
+  "country": "United States"
+ },
+ "eintracht-bechhofen": {
+  "name": "TuS Eintracht 1912 Bechhofen",
+  "kind": "Youth club",
+  "city": "Bechhofen",
+  "country": "Germany",
+  "cityId": null
+ },
+ "tus-landstuhl": {
+  "name": "TuS Landstuhl",
+  "kind": "Youth club",
+  "city": "Landstuhl",
+  "country": "Germany",
+  "cityId": null
+ },
+ "udi-19": {
+  "name": "UDI '19",
+  "kind": "Youth club",
+  "city": "Uden",
+  "country": "Netherlands",
+  "cityId": null
+ },
+ "vvv-venlo": {
+  "name": "VVV-Venlo academy",
+  "kind": "Professional academy",
+  "city": "Venlo",
+  "country": "Netherlands",
+  "cityId": null
+ },
+ "aldersbrook": {
+  "name": "Aldersbrook",
+  "kind": "Youth club",
+  "city": "London",
+  "country": "England",
+  "cityId": null
+ },
+ "shawnee-hs": {
+  "name": "Shawnee High School",
+  "kind": "High school",
+  "cityId": "medford-nj",
+  "country": "United States"
+ },
+ "union-academy": {
+  "name": "Philadelphia Union Academy (YSC Academy)",
+  "kind": "Professional academy",
+  "cityId": "wayne-pa",
+  "country": "United States"
+ },
+ "gsa": {
+  "name": "Gwinnett Soccer Association",
+  "kind": "Youth club",
+  "cityId": "lilburn-ga",
+  "country": "United States"
+ },
+ "brookwood-hs": {
+  "name": "Brookwood High School",
+  "kind": "High school",
+  "cityId": "snellville-ga",
+  "country": "United States"
+ },
+ "slsg": {
+  "name": "St. Louis Scott Gallagher",
+  "kind": "Youth club",
+  "cityId": "st-louis-mo",
+  "country": "United States"
+ },
+ "st-dominic-hs": {
+  "name": "St. Dominic High School",
+  "kind": "High school",
+  "cityId": "ofallon-mo",
+  "country": "United States"
+ },
+ "werder-bremen": {
+  "name": "Werder Bremen academy",
+  "kind": "Professional academy",
+  "city": "Bremen",
+  "country": "Germany",
+  "cityId": null
+ },
+ "hoover-sc": {
+  "name": "Hoover SC",
+  "kind": "Youth club",
+  "cityId": "hoover-al",
+  "country": "United States"
+ },
+ "texans-sc-houston": {
+  "name": "Texans SC Houston",
+  "kind": "Youth club",
+  "cityId": "houston-tx",
+  "country": "United States"
+ },
+ "bayern": {
+  "name": "Bayern Munich academy",
+  "kind": "Professional academy",
+  "city": "Munich",
+  "country": "Germany",
+  "cityId": null
+ },
+ "boston-bolts": {
+  "name": "FC Boston Bolts",
+  "kind": "Youth club",
+  "cityId": "newton-ma",
+  "country": "United States"
+ },
+ "west-chester-united": {
+  "name": "West Chester United",
+  "kind": "Youth club",
+  "cityId": "west-chester-pa",
+  "country": "United States"
+ },
+ "fc-delco": {
+  "name": "FC DELCO",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "weston-fury": {
+  "name": "Weston Fury (AYSO)",
+  "kind": "Youth club",
+  "cityId": "weston-fl",
+  "country": "United States"
+ },
+ "futsoc": {
+  "name": "FUTSOC",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "st-thomas-aquinas-hs": {
+  "name": "St. Thomas Aquinas High School",
+  "kind": "High school",
+  "cityId": "fort-lauderdale-fl",
+  "country": "United States"
+ },
+ "bayside-united": {
+  "name": "Bayside United",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "attleboro-hs": {
+  "name": "Attleboro High School",
+  "kind": "High school",
+  "cityId": "attleboro-ma",
+  "country": "United States"
+ },
+ "greuther-furth": {
+  "name": "Greuther Fürth academy",
+  "kind": "Professional academy",
+  "city": "Fürth",
+  "country": "Germany",
+  "cityId": null
+ },
+ "la-galaxy-academy": {
+  "name": "LA Galaxy Academy",
+  "kind": "Professional academy",
+  "cityId": "los-angeles-ca",
+  "country": "United States"
+ },
+ "wichita-falls-youth": {
+  "name": "Youth soccer (Wichita Falls)",
+  "kind": "Youth club",
+  "cityId": "wichita-falls-tx",
+  "country": "United States"
+ },
+ "braddock-road": {
+  "name": "Braddock Road Shooting Stars",
+  "kind": "Youth club",
+  "cityId": "burke-va",
+  "country": "United States"
+ },
+ "lake-braddock-hs": {
+  "name": "Lake Braddock Secondary School",
+  "kind": "High school",
+  "cityId": "burke-va",
+  "country": "United States"
+ },
+ "wilton-hs": {
+  "name": "Wilton High School",
+  "kind": "High school",
+  "cityId": "wilton-ct",
+  "country": "United States"
+ },
+ "mission-viejo-hs": {
+  "name": "Mission Viejo High School",
+  "kind": "High school",
+  "cityId": "mission-viejo-ca",
+  "country": "United States"
+ },
+ "shorecrest-hs": {
+  "name": "Shorecrest High School",
+  "kind": "High school",
+  "cityId": "shoreline-wa",
+  "country": "United States"
+ },
+ "archbishop-mitty-hs": {
+  "name": "Archbishop Mitty High School",
+  "kind": "High school",
+  "cityId": "san-jose-ca",
+  "country": "United States"
+ },
+ "anoka-hs": {
+  "name": "Anoka High School",
+  "kind": "High school",
+  "cityId": "anoka-mn",
+  "country": "United States"
+ },
+ "mercy-hs-rochester": {
+  "name": "Our Lady of Mercy High School",
+  "kind": "High school",
+  "cityId": "rochester-ny",
+  "country": "United States"
+ },
+ "rochester-spirit": {
+  "name": "Rochester Spirit",
+  "kind": "Youth club",
+  "cityId": "rochester-ny",
+  "country": "United States"
+ },
+ "ayso-region-31": {
+  "name": "AYSO Region 31",
+  "kind": "Youth club",
+  "cityId": "diamond-bar-ca",
+  "country": "United States"
+ },
+ "cypress-elite": {
+  "name": "Cypress Elite",
+  "kind": "Youth club",
+  "cityId": "cypress-ca",
+  "country": "United States"
+ },
+ "diamond-bar-hs": {
+  "name": "Diamond Bar High School",
+  "kind": "High school",
+  "cityId": "diamond-bar-ca",
+  "country": "United States"
+ },
+ "elk-grove-pride": {
+  "name": "Elk Grove Pride",
+  "kind": "Youth club",
+  "cityId": "elk-grove-ca",
+  "country": "United States"
+ },
+ "richland-hs": {
+  "name": "Richland High School",
+  "kind": "High school",
+  "cityId": "richland-wa",
+  "country": "United States"
+ },
+ "point-pleasant-hs": {
+  "name": "Point Pleasant Borough High School",
+  "kind": "High school",
+  "cityId": "point-pleasant-nj",
+  "country": "United States"
+ },
+ "ridge-hs": {
+  "name": "Ridge High School",
+  "kind": "High school",
+  "cityId": "basking-ridge-nj",
+  "country": "United States"
+ },
+ "pda": {
+  "name": "PDA Wildcats",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "jb-marine": {
+  "name": "J.B. Marine Soccer Club",
+  "kind": "Youth club",
+  "cityId": "st-louis-mo",
+  "country": "United States"
+ },
+ "ladue-hs": {
+  "name": "Ladue Horton Watkins High School",
+  "kind": "High school",
+  "cityId": "ladue-mo",
+  "country": "United States"
+ },
+ "ayso-region-503": {
+  "name": "AYSO Region 503",
+  "kind": "Youth club",
+  "cityId": "mesa-az",
+  "country": "United States"
+ },
+ "arizona-arsenal": {
+  "name": "Arizona Arsenal Soccer Club",
+  "kind": "Youth club",
+  "cityId": "mesa-az",
+  "country": "United States"
+ },
+ "sereno": {
+  "name": "Sereno Soccer Club",
+  "kind": "Youth club",
+  "cityId": "phoenix-az",
+  "country": "United States"
+ },
+ "colorado-rush": {
+  "name": "Colorado Rush",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "sycamore-united": {
+  "name": "GSSA Sycamore United",
+  "kind": "Youth club",
+  "cityId": "cincinnati-oh",
+  "country": "United States"
+ },
+ "cincinnati-united": {
+  "name": "Cincinnati United Premier",
+  "kind": "Youth club",
+  "cityId": "cincinnati-oh",
+  "country": "United States"
+ },
+ "mount-notre-dame-hs": {
+  "name": "Mount Notre Dame High School",
+  "kind": "High school",
+  "cityId": "cincinnati-oh",
+  "country": "United States"
+ },
+ "socal-blues": {
+  "name": "So Cal Blues",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "arsenal-colorado": {
+  "name": "Arsenal Colorado",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "real-colorado": {
+  "name": "Real Colorado",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "maleda-sc": {
+  "name": "Maleda Soccer Club",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "cv-crossfire": {
+  "name": "Central Valley Crossfire",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "pioneer-hs": {
+  "name": "Pioneer High School",
+  "kind": "High school",
+  "cityId": "san-jose-ca",
+  "country": "United States"
+ },
+ "de-anza-force": {
+  "name": "De Anza Force",
+  "kind": "Youth club",
+  "cityId": "cupertino-ca",
+  "country": "United States"
+ },
+ "south-side-hs-rvc": {
+  "name": "South Side High School (Rockville Centre)",
+  "kind": "High school",
+  "cityId": "rockville-centre-ny",
+  "country": "United States"
+ },
+ "eny-youth-soccer": {
+  "name": "Eastern New York Youth Soccer (ODP)",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "ptc-lazers": {
+  "name": "Peachtree City Lazers",
+  "kind": "Youth club",
+  "cityId": "peachtree-city-ga",
+  "country": "United States"
+ },
+ "lightning-sc": {
+  "name": "Lightning Soccer Club",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "starrs-mill-hs": {
+  "name": "Starr's Mill High School",
+  "kind": "High school",
+  "cityId": "fayetteville-ga",
+  "country": "United States"
+ },
+ "concorde-fire": {
+  "name": "Concorde Fire Soccer Club",
+  "kind": "Youth club",
+  "cityId": "atlanta-ga",
+  "country": "United States"
+ },
+ "slammers-fc": {
+  "name": "Slammers FC",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "chadwick-school": {
+  "name": "Chadwick School",
+  "kind": "High school",
+  "cityId": "palos-verdes-estates-ca",
+  "country": "United States"
+ },
+ "torrance-united": {
+  "name": "Torrance United Waves",
+  "kind": "Youth club",
+  "cityId": "torrance-ca",
+  "country": "United States"
+ },
+ "south-torrance-hs": {
+  "name": "South Torrance High School",
+  "kind": "High school",
+  "cityId": "torrance-ca",
+  "country": "United States"
+ },
+ "east-brunswick-hs": {
+  "name": "East Brunswick High School",
+  "kind": "High school",
+  "cityId": "east-brunswick-nj",
+  "country": "United States"
+ },
+ "ben-davis-hs": {
+  "name": "Ben Davis High School",
+  "kind": "High school",
+  "cityId": "indianapolis-in",
+  "country": "United States"
+ },
+ "christian-heritage": {
+  "name": "Christian Heritage School",
+  "kind": "High school",
+  "cityId": "trumbull-ct",
+  "country": "United States"
+ },
+ "flamengo-sl": {
+  "name": "Flamengo (São Luís) youth",
+  "kind": "Youth club",
+  "city": "São Luís",
+  "country": "Brazil",
+  "cityId": null
+ },
+ "cruzeiro-academy": {
+  "name": "Cruzeiro academy",
+  "kind": "Youth club",
+  "city": "São Luís",
+  "country": "Brazil",
+  "cityId": null
+ },
+ "santos-brasilia": {
+  "name": "Santos academy (Brasília)",
+  "kind": "Youth club",
+  "city": "Brasília",
+  "country": "Brazil",
+  "cityId": null
+ },
+ "sd-surf": {
+  "name": "San Diego Surf",
+  "kind": "Youth club",
+  "cityId": "san-diego-ca",
+  "country": "United States"
+ },
+ "torrey-pines-hs": {
+  "name": "Torrey Pines High School",
+  "kind": "High school",
+  "cityId": "san-diego-ca",
+  "country": "United States"
+ },
+ "coquitlam-wild": {
+  "name": "Coquitlam City Wild",
+  "kind": "Youth club",
+  "city": "Coquitlam",
+  "country": "Canada",
+  "cityId": null
+ },
+ "johnston-heights": {
+  "name": "Johnston Heights Secondary School",
+  "kind": "High school",
+  "city": "Surrey",
+  "country": "Canada",
+  "cityId": null
+ },
+ "nasa": {
+  "name": "North Atlanta Soccer Association (NASA)",
+  "kind": "Youth club",
+  "cityId": "atlanta-ga",
+  "country": "United States"
+ },
+ "good-counsel-hs": {
+  "name": "Our Lady of Good Counsel High School",
+  "kind": "High school",
+  "cityId": "olney-md",
+  "country": "United States"
+ },
+ "fc-dallas-girls": {
+  "name": "FC Dallas (girls youth)",
+  "kind": "Youth club",
+  "cityId": "frisco-tx",
+  "country": "United States"
+ },
+ "solar-sc": {
+  "name": "Solar SC",
+  "kind": "Youth club",
+  "cityId": "dallas-tx",
+  "country": "United States"
+ },
+ "tfa": {
+  "name": "Total Futbol Academy",
+  "kind": "Youth club",
+  "cityId": "los-angeles-ca",
+  "country": "United States"
+ },
+ "real-so-cal": {
+  "name": "Real So Cal",
+  "kind": "Youth club",
+  "cityId": "los-angeles-ca",
+  "country": "United States"
+ },
+ "beach-fc": {
+  "name": "Beach FC",
+  "kind": "Youth club",
+  "cityId": "long-beach-ca",
+  "country": "United States"
+ },
+ "thorns-academy": {
+  "name": "Portland Thorns FC (youth)",
+  "kind": "Professional academy",
+  "cityId": "portland-or",
+  "country": "United States"
+ },
+ "scorpions-sc": {
+  "name": "Scorpions SC",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "whitman-hanson-hs": {
+  "name": "Whitman-Hanson Regional High School",
+  "kind": "High school",
+  "cityId": "hanson-ma",
+  "country": "United States"
+ },
+ "pw-sparklers": {
+  "name": "Prince William Sparklers",
+  "kind": "Youth club",
+  "cityId": "dumfries-va",
+  "country": "United States"
+ },
+ "nerinx-hall-hs": {
+  "name": "Nerinx Hall High School",
+  "kind": "High school",
+  "cityId": "webster-groves-mo",
+  "country": "United States"
+ },
+ "lee-mount-vernon": {
+  "name": "Lee Mount Vernon Sports Club",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "bethesda-sc": {
+  "name": "Bethesda Soccer Club",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "mclean-ys": {
+  "name": "McLean Youth Soccer",
+  "kind": "Youth club",
+  "cityId": null,
+  "country": "United States"
+ },
+ "south-county-hs": {
+  "name": "South County High School",
+  "kind": "High school",
+  "cityId": "lorton-va",
+  "country": "United States"
+ },
+ "pepi-el-paso-club": {
+  "name": "El Paso youth club (coached by his father; later FC Dallas-affiliated)",
+  "kind": "Youth club",
+  "cityId": "el-paso-tx",
+  "country": "United States"
+ }
+}

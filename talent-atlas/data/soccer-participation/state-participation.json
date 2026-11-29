@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "id": "youth-soccer-participation",
+    "title": "Youth soccer participants by state",
+    "status": "Incomplete",
+    "years": [],
+    "publisher": null,
+    "methodology": "Reserved for registered youth players (e.g. U.S. Youth Soccer state-association, AYSO, US Club Soccer registrations) or survey-based participant estimates. A state value is only loaded when its year, source and counting method are documented here.",
+    "limitations": "No public, consistently defined, state-by-state count of youth soccer participants was available to this project at build time. Governing bodies publish national totals and some state associations publish their own membership, but registrations overlap across organizations (one child can be registered with several) and are not comparable across states. Rather than fabricate state values (for example by multiplying a national participation rate by state youth population, which would simply reproduce the youth-population metric), the app shows this metric as 'No verified denominator' until real state data is added.",
+    "urls": [],
+    "accessedDate": null
+  },
+  "states": {}
+}

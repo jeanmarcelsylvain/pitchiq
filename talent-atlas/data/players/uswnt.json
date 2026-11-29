@@ -1,0 +1,5784 @@
+[
+ {
+  "id": "mia-hamm",
+  "name": "Mia Hamm",
+  "nationalTeam": "USWNT",
+  "position": "Forward, midfielder",
+  "positionGroup": "FW",
+  "birthDate": "1972-03-17",
+  "birthCityId": "selma-al",
+  "birthPlaceText": "Selma, Alabama, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 276,
+  "seniorGoals": 158,
+  "capsAsOf": "2026-11-27",
+  "firstSeniorCapYear": 1987,
+  "lastSeniorCapYear": 2004,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "wichita-falls-tx",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1978,
+    "endYear": 1987,
+    "basis": "inferred",
+    "note": "Joined her first team in Wichita Falls, TX at age 5; Air Force family"
+   },
+   {
+    "country": "United States",
+    "startYear": 1988,
+    "endYear": 1989,
+    "basis": "documented",
+    "note": "Burke, VA: Braddock Road Shooting Stars, Lake Braddock"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Youth soccer (Wichita Falls)",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 1977,
+    "endYear": null,
+    "clubId": "wichita-falls-youth",
+    "cityId": "wichita-falls-tx",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Braddock Road Shooting Stars",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 1988,
+    "endYear": 1988,
+    "clubId": "braddock-road",
+    "cityId": "burke-va",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Lake Braddock Secondary School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 1989,
+    "endYear": 1989,
+    "clubId": "lake-braddock-hs",
+    "cityId": "burke-va",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of North Carolina",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1989,
+    "endYear": 1993,
+    "collegeId": "unc",
+    "cityId": "chapel-hill-nc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Washington Freedom",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2001,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1987,
+    "endYear": 2004,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "First played soccer as a toddler in Italy; organized youth soccer from age 5 in Texas and later Virginia, then North Carolina.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Article notes a childhood on U.S. Air Force bases 'around the world'; residence for each year between Wichita Falls (from age 5) and Virginia (1988) is not documented.",
+   "Some formative seasons are attributed by continuity (born in the U.S., all documented stops in the U.S., no residence abroad documented)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mia Hamm (revision 1388307548)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Mia_Hamm&oldid=1388307548",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.cnn.com/CNN/Programs/people/shows/hamm/profile.html",
+    "publisher": "cnn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/classic/s/add_hamm_mia.html",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.connectionnewspapers.com/article.asp?article=308753&paper=69&cat=105",
+    "publisher": "connectionnewspapers.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/espnw/news-commentary/story/_/id/7208411/mia-hamm-weighs-north-carolina-recent-losses",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://grfx.cstv.com/photos/schools/acc/sports/w-soccer/auto_pdf/2012-13/misc_non_event/12-13WSOCrecords.pdf",
+    "publisher": "grfx.cstv.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.wral.com/news/local/story/104512/",
+    "publisher": "wral.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "kristine-lilly",
+  "name": "Kristine Lilly",
+  "nationalTeam": "USWNT",
+  "position": "Forward, midfielder",
+  "positionGroup": "FW",
+  "birthDate": "1971-07-22",
+  "birthCityId": null,
+  "birthPlaceText": "New York City, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 354,
+  "seniorGoals": 130,
+  "capsAsOf": "2026-11-06",
+  "firstSeniorCapYear": 1987,
+  "lastSeniorCapYear": 2010,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "wilton-ct",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1977,
+    "endYear": 1989,
+    "basis": "inferred",
+    "note": "Born in New York City; attended Wilton High School (CT); no residence abroad documented"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Wilton High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 1989,
+    "clubId": "wilton-hs",
+    "cityId": "wilton-ct",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of North Carolina",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1989,
+    "endYear": 1992,
+    "collegeId": "unc",
+    "cityId": "chapel-hill-nc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Tyresö FF",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1994,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1987,
+    "endYear": 2010,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Connecticut high-school product who joined the senior team as a teenager and then North Carolina.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Some formative seasons are attributed by continuity (born in the U.S., all documented stops in the U.S., no residence abroad documented)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kristine Lilly (revision 1384026707)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Kristine_Lilly&oldid=1384026707",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://goheels.com/news/2009/12/22/205465093.aspx",
+    "publisher": "goheels.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.teamusa.com/hall-of-fame/hall-of-fame-members/kristine-lilly",
+    "publisher": "teamusa.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.soccertimes.com/usteams/roster/women/lilly.htm",
+    "publisher": "soccertimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "julie-foudy",
+  "name": "Julie Foudy",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1971-01-23",
+  "birthCityId": null,
+  "birthPlaceText": "San Diego, California, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 274,
+  "seniorGoals": 45,
+  "capsAsOf": "2026-11-26",
+  "firstSeniorCapYear": 1988,
+  "lastSeniorCapYear": 2004,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "mission-viejo-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1977,
+    "endYear": 1989,
+    "basis": "documented",
+    "note": "Raised in Mission Viejo, CA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Mission Viejo High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 1989,
+    "clubId": "mission-viejo-hs",
+    "cityId": "mission-viejo-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Stanford University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1989,
+    "endYear": 1992,
+    "collegeId": "stanford",
+    "cityId": "stanford-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Sacramento Storm",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1993,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1988,
+    "endYear": 2004,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Orange County high-school star (Mission Viejo) who developed at Stanford.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Julie Foudy (revision 1388140069)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Julie_Foudy&oldid=1388140069",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.latimes.com/sports/newsletter/2022-06-14/landon-donovan-cobi-jones-soccer",
+    "publisher": "latimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.wusa.com/team/?id=36&zone=players&player_id=1151",
+    "publisher": "wusa.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://soccertimes.com/usteams/roster/women/foudy.htm",
+    "publisher": "soccertimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "michelle-akers",
+  "name": "Michelle Akers",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder, forward",
+  "positionGroup": "MF",
+  "birthDate": "1966-02-01",
+  "birthCityId": null,
+  "birthPlaceText": "Santa Clara, California, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 155,
+  "seniorGoals": 107,
+  "capsAsOf": "2026-11-07",
+  "firstSeniorCapYear": 1985,
+  "lastSeniorCapYear": 2000,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "shoreline-wa",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1972,
+    "endYear": 1984,
+    "basis": "documented",
+    "note": "Grew up in Shoreline, WA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Shorecrest High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "shorecrest-hs",
+    "cityId": "shoreline-wa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Central Florida",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1985,
+    "endYear": 1989,
+    "collegeId": "ucf",
+    "cityId": "orlando-fl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Tyresö FF",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1990,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1985,
+    "endYear": 2000,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Seattle-suburb high-school product who developed at UCF.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Michelle Akers (revision 1384214938)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Michelle_Akers&oldid=1384214938",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://ucfknights.com/sports/2018/7/26/211736290.aspx",
+    "publisher": "ucfknights.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   }
+  ]
+ },
+ {
+  "id": "brandi-chastain",
+  "name": "Brandi Chastain",
+  "nationalTeam": "USWNT",
+  "position": "Defender, midfielder, forward",
+  "positionGroup": "DF",
+  "birthDate": "1968-07-21",
+  "birthCityId": "san-jose-ca",
+  "birthPlaceText": "San Jose, California, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 192,
+  "seniorGoals": 30,
+  "capsAsOf": "2026-11-25",
+  "firstSeniorCapYear": 1988,
+  "lastSeniorCapYear": 2004,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "san-jose-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1974,
+    "endYear": 1986,
+    "basis": "documented",
+    "note": "Born and raised in San Jose"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Archbishop Mitty High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "archbishop-mitty-hs",
+    "cityId": "san-jose-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of California, Berkeley",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1986,
+    "endYear": 1986,
+    "collegeId": "cal",
+    "cityId": "berkeley-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Santa Clara University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1989,
+    "endYear": 1990,
+    "collegeId": "santa-clara",
+    "cityId": "santa-clara-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Shiroki FC Serena",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1993,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1988,
+    "endYear": 2004,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "San Jose youth and Archbishop Mitty product who played at Cal and Santa Clara.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Brandi Chastain (revision 1387689964)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Brandi_Chastain&oldid=1387689964",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.chicagotribune.com/2003/05/11/after-losing-her-mother-and-father-to-unexpected-deaths-over-the-last-seven-months-us-star-brandi-chastain-seeks-new-sources-of-strength/",
+    "publisher": "chicagotribune.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.bcp.org/news/article/index.aspx?LinkId=15584&ModuleId=152",
+    "publisher": "bcp.org",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.santaclarabroncos.com/sports/w-soccer/coaches/Chastain_Brandi",
+    "publisher": "santaclarabroncos.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://gozags.com/sports/2018/6/12/genrel-030610aaa-html.aspx",
+    "publisher": "gozags.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.collegiatewomensportsawards.com/archives/soccer",
+    "publisher": "collegiatewomensportsawards.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://santaclarabroncos.com/sports/womens-soccer/roster/coaches/brandi-chastain/189",
+    "publisher": "santaclarabroncos.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "briana-scurry",
+  "name": "Briana Scurry",
+  "nationalTeam": "USWNT",
+  "position": "Goalkeeper",
+  "positionGroup": "GK",
+  "birthDate": "1971-09-07",
+  "birthCityId": "minneapolis-mn",
+  "birthPlaceText": "Minneapolis, Minnesota, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 175,
+  "seniorGoals": 0,
+  "capsAsOf": "2026-11-17",
+  "firstSeniorCapYear": 1994,
+  "lastSeniorCapYear": 2008,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "anoka-mn",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1977,
+    "endYear": 1989,
+    "basis": "inferred",
+    "note": "Born in Minneapolis; Anoka High School 1986–89; no residence abroad documented"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Anoka High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 1986,
+    "endYear": 1989,
+    "clubId": "anoka-hs",
+    "cityId": "anoka-mn",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Massachusetts Amherst",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1989,
+    "endYear": 1993,
+    "collegeId": "umass",
+    "cityId": "amherst-ma",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Atlanta Beat",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2001,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1994,
+    "endYear": 2008,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Twin Cities high-school goalkeeper (Anoka) who developed at UMass.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Some formative seasons are attributed by continuity (born in the U.S., all documented stops in the U.S., no residence abroad documented)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Briana Scurry (revision 1386224816)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Briana_Scurry&oldid=1386224816",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://archive.today/20130131153203/http://pqasb.pqarchiver.com/washingtonpost/access/42816313.html?dids=42816313:42816313&FMT=ABS&FMTS=ABS:FT&type=current&date=Jun+30,+1999&author=Amy+Shipley&pub=The+Washington+Post&desc=For+U.S.+Women,+Scurry+Bares+Her+Soul+in+Goal;+In+Quarterfinals,+It's+Do+or+Die+in+the+Net&pqatl=google",
+    "publisher": "archive.today",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.chicagotribune.com/1999/06/21/that-scurry-shes-a-real-keeper/",
+    "publisher": "chicagotribune.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.anoka.k12.mn.us/education/components/scrapbook/default.php?sectiondetailid=299972&",
+    "publisher": "anoka.k12.mn.us",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.startribune.com/local/129276683.html",
+    "publisher": "startribune.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "abby-wambach",
+  "name": "Abby Wambach",
+  "nationalTeam": "USWNT",
+  "position": "Forward",
+  "positionGroup": "FW",
+  "birthDate": "1980-06-02",
+  "birthCityId": "rochester-ny",
+  "birthPlaceText": "Rochester, New York, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 255,
+  "seniorGoals": 184,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2001,
+  "lastSeniorCapYear": 2015,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "pittsford-ny",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1986,
+    "endYear": 1998,
+    "basis": "documented",
+    "note": "Raised in Pittsford (Rochester), NY"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Rochester Spirit",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 1995,
+    "endYear": 1997,
+    "clubId": "rochester-spirit",
+    "cityId": "rochester-ny",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Our Lady of Mercy High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 1994,
+    "endYear": 1998,
+    "clubId": "mercy-hs-rochester",
+    "cityId": "rochester-ny",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Florida",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1998,
+    "endYear": 2001,
+    "collegeId": "florida",
+    "cityId": "gainesville-fl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Washington Freedom",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2002,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2001,
+    "endYear": 2015,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Rochester-area club and high-school product who developed at Florida.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Abby Wambach (revision 1388583833)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Abby_Wambach&oldid=1388583833",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.gatorzone.com/soccer/bios.php?year=2001&bio=wambach.html",
+    "publisher": "gatorzone.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://espn.go.com/espnw/inthegame/8104504/in-game-abby-wambach",
+    "publisher": "espn.go.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.independent.co.uk/news/world/europe/the-stars-of-germany-2011-thats-the-womens-world-cup-2302555.html",
+    "publisher": "independent.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://news.yahoo.com/usa-wambach-bred-moment-185800901--sow.html",
+    "publisher": "news.yahoo.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nytimes.com/2011/07/17/sports/soccer/womens-world-cup-abby-wambach-stands-tall-for-us.html?pagewanted=all",
+    "publisher": "nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nytimes.com/2003/09/19/sports/soccer-us-has-mass-of-woman-in-front-line-for-world-cup.html",
+    "publisher": "nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "carli-lloyd",
+  "name": "Carli Lloyd",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder, forward",
+  "positionGroup": "MF",
+  "birthDate": "1982-07-16",
+  "birthCityId": "delran-nj",
+  "birthPlaceText": "Delran Township, New Jersey, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 316,
+  "seniorGoals": 134,
+  "capsAsOf": "2026-11-23",
+  "firstSeniorCapYear": 2005,
+  "lastSeniorCapYear": 2021,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "delran-nj",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1988,
+    "endYear": 2000,
+    "basis": "documented",
+    "note": "Raised in Delran Township, NJ; began playing at five"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "College",
+    "name": "Rutgers University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2001,
+    "endYear": 2004,
+    "collegeId": "rutgers",
+    "cityId": "new-brunswick-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Central Jersey Splash",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1999,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2005,
+    "endYear": 2021,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Raised and developed in South Jersey before four seasons at Rutgers.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "No youth club documented in gathered sources."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Carli Lloyd (revision 1387246574)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Carli_Lloyd&oldid=1387246574",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.fifa.com/womensworldcup/news/when-giants-stadium-baptism-sparked-lloyd-s-dreams",
+    "publisher": "fifa.com",
+    "accessedDate": "2026-11-28",
+    "tier": 5
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nytimes.com/2007/03/15/sports/15sportsbriefs.html",
+    "publisher": "nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.sjol.com/articles/?articleID=17172",
+    "publisher": "sjol.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.womenssoccerunited.com/page/carli-lloyd-interview",
+    "publisher": "womenssoccerunited.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.oursportscentral.com/services/releases/?id=4341552",
+    "publisher": "oursportscentral.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.olsasoccer.com/pyramid/index_E.html",
+    "publisher": "olsasoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "alex-morgan",
+  "name": "Alex Morgan",
+  "nationalTeam": "USWNT",
+  "position": "Striker",
+  "positionGroup": "FW",
+  "birthDate": "1989-07-02",
+  "birthCityId": "san-dimas-ca",
+  "birthPlaceText": "San Dimas, California, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 224,
+  "seniorGoals": 123,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2010,
+  "lastSeniorCapYear": 2024,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "diamond-bar-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1995,
+    "endYear": 2007,
+    "basis": "documented",
+    "note": "Raised in Diamond Bar, CA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "AYSO Region 31",
+    "country": "United States",
+    "system": "AYSO",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "ayso-region-31",
+    "cityId": "diamond-bar-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Cypress Elite",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2003,
+    "endYear": null,
+    "clubId": "cypress-elite",
+    "cityId": "cypress-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Diamond Bar High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 2007,
+    "clubId": "diamond-bar-hs",
+    "cityId": "diamond-bar-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of California, Berkeley",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2007,
+    "endYear": 2010,
+    "collegeId": "cal",
+    "cityId": "berkeley-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "West Coast FC",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2008,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2010,
+    "endYear": 2024,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "AYSO starter who began club soccer at 14 (Cypress Elite) and developed at Cal.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Alex Morgan (revision 1388460957)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Alex_Morgan&oldid=1388460957",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.timbers.com/news/alex-morgan-christine-sinclair-among-first-seven-players-added-portland-thorns-f",
+    "publisher": "timbers.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.orlandocitysc.com/post/2015/10/26/orlando-pride-acquires-alex-morgan-kaylyn-kyle-and-sarah-hagen",
+    "publisher": "orlandocitysc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.biography.com/people/alex-morgan-20837393",
+    "publisher": "biography.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nytimes.com/2012/07/23/sports/olympics/alex-morgan-rising-as-fast-as-her-feet-will-take-her.html",
+    "publisher": "nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://vimeo.com/180336355",
+    "publisher": "vimeo.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.socceramerica.com/article/44474/becoming-alex-morgan-rising-star-reflects-on-yout.html",
+    "publisher": "socceramerica.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "megan-rapinoe",
+  "name": "Megan Rapinoe",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder, winger",
+  "positionGroup": "MF",
+  "birthDate": "1985-07-05",
+  "birthCityId": "redding-ca",
+  "birthPlaceText": "Redding, California, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 203,
+  "seniorGoals": 63,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2006,
+  "lastSeniorCapYear": 2023,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "redding-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1991,
+    "endYear": 2003,
+    "basis": "documented",
+    "note": "Grew up in Redding, CA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Elk Grove Pride",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2002,
+    "endYear": 2005,
+    "clubId": "elk-grove-pride",
+    "cityId": "elk-grove-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Portland",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2005,
+    "endYear": 2008,
+    "collegeId": "portland",
+    "cityId": "portland-or",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Chicago Red Stars",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2009,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2006,
+    "endYear": 2023,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Northern California club product (Elk Grove Pride) who developed at the University of Portland.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Megan Rapinoe (revision 1388473972)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Megan_Rapinoe&oldid=1388473972",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ussoccer.com/stories/2015/06/pinoes-biggest-fan",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/sportsperson/2019/12/09/megan-rapinoe-2019-sportsperson-of-the-year",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/soccer/story/_/id/37573606",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.sacbee.com/2012/07/09/4617563/redding-native-megan-rapinoes.html",
+    "publisher": "sacbee.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://redding.com/news/2012/aug/04/talented-traveler/",
+    "publisher": "redding.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.up.edu/championship/game.htm",
+    "publisher": "up.edu",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "hope-solo",
+  "name": "Hope Solo",
+  "nationalTeam": "USWNT",
+  "position": "Goalkeeper",
+  "positionGroup": "GK",
+  "birthDate": "1981-07-30",
+  "birthCityId": "richland-wa",
+  "birthPlaceText": "Richland, Washington, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 202,
+  "seniorGoals": 0,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2000,
+  "lastSeniorCapYear": 2016,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "richland-wa",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1987,
+    "endYear": 1999,
+    "basis": "documented",
+    "note": "Born in Richland, WA; Richland High School 1996–2000"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Richland High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 1996,
+    "endYear": 2000,
+    "clubId": "richland-hs",
+    "cityId": "richland-wa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Washington",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1999,
+    "endYear": 2002,
+    "collegeId": "washington",
+    "cityId": "seattle-wa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Philadelphia Charge",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2003,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2000,
+    "endYear": 2016,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Eastern Washington high-school product who developed at the University of Washington.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Hope Solo (revision 1388470957)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Hope_Solo&oldid=1388470957",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.fifa.com/womensworldcup/players/player=621/index.html",
+    "publisher": "fifa.com",
+    "accessedDate": "2026-11-28",
+    "tier": 5
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.biography.com/athlete/hope-solo",
+    "publisher": "biography.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://seattletimes.nwsource.com/html/worldcup/2015626623_seattleworldcup16.html",
+    "publisher": "seattletimes.nwsource.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.today.com/id/48649992/ns/today-today_books/t/soccer-star-shares-story-solo-memoir-hope/",
+    "publisher": "today.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://shine.yahoo.com/team-mom/highs-lows-olympic-soccer-star-hope-solo-195600913.html",
+    "publisher": "shine.yahoo.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://blog.seattlepi.com/seattlesports/2012/07/24/hope-solo-tells-her-compelling-story-in-upcoming-autobiography/#6489101=0",
+    "publisher": "blog.seattlepi.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "christie-pearce",
+  "name": "Christie Pearce (Rampone)",
+  "nationalTeam": "USWNT",
+  "position": "Center back",
+  "positionGroup": "DF",
+  "birthDate": "1975-06-24",
+  "birthCityId": null,
+  "birthPlaceText": "Fort Lauderdale, Florida, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 311,
+  "seniorGoals": 4,
+  "capsAsOf": "2026-11-27",
+  "firstSeniorCapYear": 1997,
+  "lastSeniorCapYear": 2015,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "point-pleasant-nj",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1981,
+    "endYear": 1993,
+    "basis": "documented",
+    "note": "Grew up in Point Pleasant, NJ"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Point Pleasant Borough High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 1993,
+    "clubId": "point-pleasant-hs",
+    "cityId": "point-pleasant-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Monmouth University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1993,
+    "endYear": 1996,
+    "collegeId": "monmouth",
+    "cityId": "west-long-branch-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Central Jersey Splash",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1997,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1997,
+    "endYear": 2015,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Multi-sport Jersey Shore high-school athlete who developed at Monmouth.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Christie Pearce (revision 1388336995)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Christie_Pearce&oldid=1388336995",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.gomuhawks.com/ViewArticle.dbml?DB_OEM_ID=14300&ATCLID=1590648",
+    "publisher": "gomuhawks.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://soccer.teamusa.org/athlete/athlete/804",
+    "publisher": "soccer.teamusa.org",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.axiomsport.com/clients/christierampone.htm",
+    "publisher": "axiomsport.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "tobin-heath",
+  "name": "Tobin Heath",
+  "nationalTeam": "USWNT",
+  "position": "Winger / Forward",
+  "positionGroup": "FW",
+  "birthDate": "1988-05-29",
+  "birthCityId": "morristown-nj",
+  "birthPlaceText": "Morristown, New Jersey, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 181,
+  "seniorGoals": 36,
+  "capsAsOf": "2026-11-19",
+  "firstSeniorCapYear": 2008,
+  "lastSeniorCapYear": 2021,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "basking-ridge-nj",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1994,
+    "endYear": 2006,
+    "basis": "documented",
+    "note": "Grew up in Basking Ridge, NJ"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "PDA Wildcats",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2003,
+    "endYear": 2003,
+    "clubId": "pda",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Ridge High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 2006,
+    "clubId": "ridge-hs",
+    "cityId": "basking-ridge-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of North Carolina",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2006,
+    "endYear": null,
+    "collegeId": "unc",
+    "cityId": "chapel-hill-nc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "New Jersey Wildcats",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2004,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2008,
+    "endYear": 2021,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "North Jersey club (PDA) and Ridge High School product who developed at North Carolina.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "College stop taken from article text and the cited UNC roster bio; the infobox has no college row. End year not recorded."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tobin Heath (revision 1386563210)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Tobin_Heath&oldid=1386563210",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://tarheelblue.cstv.com/sports/w-soccer/mtt/heath_tobin00.html",
+    "publisher": "tarheelblue.cstv.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.usyouthsoccer.org/news/interview__north_carolina%E2%80%99s_tobin_heath/",
+    "publisher": "usyouthsoccer.org",
+    "accessedDate": "2026-11-28",
+    "tier": 9
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.nbcolympics.com/news/who-tobin-heath",
+    "publisher": "nbcolympics.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.bpnews.net/38347",
+    "publisher": "bpnews.net",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://patch.com/new-jersey/baskingridge/ridge-native-tobin-heath-as-part-of-us-womens-soccer-e031ae9152",
+    "publisher": "patch.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://girlssoccernetwork.com/profiles/wcw-tobin-heath/",
+    "publisher": "girlssoccernetwork.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "becky-sauerbrunn",
+  "name": "Becky Sauerbrunn",
+  "nationalTeam": "USWNT",
+  "position": "Center back",
+  "positionGroup": "DF",
+  "birthDate": "1985-06-06",
+  "birthCityId": "st-louis-mo",
+  "birthPlaceText": "St. Louis, Missouri, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 219,
+  "seniorGoals": 0,
+  "capsAsOf": "2026-11-18",
+  "firstSeniorCapYear": 2008,
+  "lastSeniorCapYear": 2024,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "ladue-mo",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1991,
+    "endYear": 2003,
+    "basis": "documented",
+    "note": "Raised in St. Louis; JB Marine from age 12; Ladue HS"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "J.B. Marine Soccer Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 1997,
+    "endYear": null,
+    "clubId": "jb-marine",
+    "cityId": "st-louis-mo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Ladue Horton Watkins High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "ladue-hs",
+    "cityId": "ladue-mo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Virginia",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2003,
+    "endYear": 2007,
+    "collegeId": "virginia",
+    "cityId": "charlottesville-va",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Boston Renegades",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2005,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2008,
+    "endYear": 2024,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "St. Louis club (JB Marine) and Ladue High School product who developed at Virginia.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Becky Sauerbrunn (revision 1386509921)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Becky_Sauerbrunn&oldid=1386509921",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.ussoccer.com/players/2014/03/15/05/06/becky-sauerbrunn#tab-1",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.virginiasports.com/sports/w-soccer/mtt/sauerbrunn_becky00.html",
+    "publisher": "virginiasports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.virginiasports.com/sports/w-soccer/stats/2003-2004/071404aaa.html",
+    "publisher": "virginiasports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.virginiasports.com/sports/w-soccer/spec-rel/all-time-results.html#2000s",
+    "publisher": "virginiasports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://highposthoops.com/2019/06/11/before-becky-sauerbrunn-was-a-world-cup-soccer-champion-high-school-basketball-standout/",
+    "publisher": "highposthoops.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.laduenews.com/diversions/sports/q-a-with-becky-sauerbrunn/article_2118a6bc-00d5-11e1-8d77-001a4bcf6878.html?mode=story",
+    "publisher": "laduenews.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "julie-ertz",
+  "name": "Julie Ertz",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder, defender",
+  "positionGroup": "MF",
+  "birthDate": "1992-04-06",
+  "birthCityId": "mesa-az",
+  "birthPlaceText": "Mesa, Arizona, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 123,
+  "seniorGoals": 20,
+  "capsAsOf": "2026-10-29",
+  "firstSeniorCapYear": 2013,
+  "lastSeniorCapYear": 2023,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "mesa-az",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1998,
+    "endYear": 2010,
+    "basis": "documented",
+    "note": "Born and raised in Mesa, AZ"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "AYSO Region 503",
+    "country": "United States",
+    "system": "AYSO",
+    "startYear": null,
+    "endYear": 2000,
+    "clubId": "ayso-region-503",
+    "cityId": "mesa-az",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Arizona Arsenal Soccer Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2000,
+    "endYear": 2004,
+    "clubId": "arizona-arsenal",
+    "cityId": "mesa-az",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Sereno Soccer Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2004,
+    "endYear": 2010,
+    "clubId": "sereno",
+    "cityId": "phoenix-az",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Santa Clara University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2010,
+    "endYear": 2013,
+    "collegeId": "santa-clara",
+    "cityId": "santa-clara-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Chicago Red Stars",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2014,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2013,
+    "endYear": 2023,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Phoenix-area AYSO and club (Sereno) product who developed at Santa Clara.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Julie Ertz (revision 1382584964)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Julie_Ertz&oldid=1382584964",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ussoccer.com/players/2014/03/15/02/34/julie-johnston",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.azcentral.com/story/sports/soccer/2025/02/20/state-farm-stadium-uswnt-us-soccer-olympics-arizona/79144714007/",
+    "publisher": "azcentral.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://cronkitenews.azpbs.org/2025/04/11/julie-ertz-world-cup-champion-arizona-hall-of-fame/",
+    "publisher": "cronkitenews.azpbs.org",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.azcentral.com/story/sports/2015/06/05/former-sereno-soccer-players-headed-womens-world-cup/28520699/",
+    "publisher": "azcentral.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://serenosoccer.com/home/883438.html",
+    "publisher": "serenosoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.foxsports.com/arizona/story/julie-johnston-s-world-cup-journey-began-in-mesa-063015",
+    "publisher": "foxsports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "lindsey-heaps",
+  "name": "Lindsey Heaps (Horan)",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1994-05-26",
+  "birthCityId": null,
+  "birthPlaceText": "Golden, Colorado, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 181,
+  "seniorGoals": 40,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2013,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "golden-co",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2000,
+    "endYear": 2011,
+    "basis": "documented",
+    "note": "Grew up in Golden, CO; Colorado Rush 2005–12"
+   },
+   {
+    "country": "France",
+    "startYear": 2012,
+    "endYear": 2012,
+    "basis": "documented",
+    "note": "Signed with Paris Saint-Germain in 2012 instead of attending UNC"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Colorado Rush",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2005,
+    "endYear": 2012,
+    "clubId": "colorado-rush",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2013,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Colorado club product who skipped college to turn professional with PSG at 18.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Lindsey Heaps (revision 1388517928)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Lindsey_Heaps&oldid=1388517928",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.parade.com/news/all-america/2010/meet-parades-all-america-high-school-soccer-team.html",
+    "publisher": "parade.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.denverpost.com/sports/ci_15314214#ixzz2LZtCv8fk",
+    "publisher": "denverpost.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/high-school/girls-soccer/honors/story/_/id/7133745/class-2012",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.topdrawersoccer.com/college-soccer-articles/horan-bypasses-college-soccer-for-paris-psg_aid24647",
+    "publisher": "topdrawersoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "rose-lavelle",
+  "name": "Rose Lavelle",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1995-05-14",
+  "birthCityId": "cincinnati-oh",
+  "birthPlaceText": "Cincinnati, Ohio, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 124,
+  "seniorGoals": 29,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2017,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "cincinnati-oh",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2001,
+    "endYear": 2013,
+    "basis": "documented",
+    "note": "Born and raised in Cincinnati"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "GSSA Sycamore United",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "sycamore-united",
+    "cityId": "cincinnati-oh",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Cincinnati United Premier",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "cincinnati-united",
+    "cityId": "cincinnati-oh",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Mount Notre Dame High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 2013,
+    "clubId": "mount-notre-dame-hs",
+    "cityId": "cincinnati-oh",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Wisconsin",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2013,
+    "endYear": 2016,
+    "collegeId": "wisconsin",
+    "cityId": "madison-wi",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Dayton Dutch Lions",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2014,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2017,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Cincinnati club and high-school product who developed at Wisconsin.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Rose Lavelle (revision 1388400578)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Rose_Lavelle&oldid=1388400578",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.ussoccer.com/players/2014/04/04/11/43/rose-lavelle#tab-5",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.uwbadgers.com/roster.aspx?rp_id=2981&path=wsoc",
+    "publisher": "uwbadgers.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://uwbadgers.com/news/2014/11/9/Ring_em_up_Badgers_win_Big_Ten_tourney_title_in_thriller.aspx",
+    "publisher": "uwbadgers.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.washingtonpost.com/sports/2019/07/09/before-world-cup-triumph-rose-lavelle-dressed-mia-hamm-third-grade-book-project/",
+    "publisher": "washingtonpost.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://badgerherald.com/sports/2013/11/05/wisconsins-lavelle-top-class/",
+    "publisher": "badgerherald.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://thesportsdaily.com/2016/10/28/badgers-rose-lavelle-named-big-ten-midfielder-of-the-year/",
+    "publisher": "thesportsdaily.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "trinity-rodman",
+  "name": "Trinity Rodman",
+  "nationalTeam": "USWNT",
+  "position": "Forward",
+  "positionGroup": "FW",
+  "birthDate": "2002-05-20",
+  "birthCityId": "newport-beach-ca",
+  "birthPlaceText": "Newport Beach, California, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 59,
+  "seniorGoals": 13,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2022,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": "CA",
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2008,
+    "endYear": 2020,
+    "basis": "documented",
+    "note": "Raised in southern California"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "So Cal Blues",
+    "country": "United States",
+    "system": "Unknown",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "socal-blues",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Washington Spirit",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2021,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2022,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Southern California club product (So Cal Blues) who turned professional without playing college soccer.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Primary development city not documented; counted at state level (California) only.",
+   "Enrolled at Washington State in 2020 but made 0 appearances before turning professional; counted as no college soccer."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Trinity Rodman (revision 1388400134)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Trinity_Rodman&oldid=1388400134",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ebony.com/trinity-rodman-dennis-rodmans-daughter-becomes-the-highest-paid-player-in-the-national-womens-soccer-league/",
+    "publisher": "ebony.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.theguardian.com/football/2021/apr/06/trinity-rodman-interview-washington-spirit-soccer-uswnt",
+    "publisher": "theguardian.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.theguardian.com/football/2021/jan/14/dennis-rodman-daughter-soccer-nwsl-draft",
+    "publisher": "theguardian.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.bbc.co.uk/sport/football/55661112",
+    "publisher": "bbc.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.goal.com/en/news/washington-spirit-draft-pick-trinity-rodman-doesnt-want-to/1s8bssz1p83851hutn65pibh6w",
+    "publisher": "goal.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.gq.com/story/dennis-rodman-style-icon-of-the-year-2021",
+    "publisher": "gq.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "sophia-wilson",
+  "name": "Sophia Wilson (Smith)",
+  "nationalTeam": "USWNT",
+  "position": "Forward",
+  "positionGroup": "FW",
+  "birthDate": "2000-08-10",
+  "birthCityId": null,
+  "birthPlaceText": "Windsor, Colorado, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 66,
+  "seniorGoals": 26,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2020,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "windsor-co",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2006,
+    "endYear": 2018,
+    "basis": "documented",
+    "note": "Raised in Windsor, CO"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Arsenal Colorado",
+    "country": "United States",
+    "system": "Unknown",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "arsenal-colorado",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Real Colorado",
+    "country": "United States",
+    "system": "Unknown",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "real-colorado",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Stanford University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2018,
+    "endYear": 2019,
+    "collegeId": "stanford",
+    "cityId": "stanford-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Portland Thorns",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2020,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2020,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Northern Colorado club product (Arsenal Colorado, Real Colorado) who played two seasons at Stanford.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Sophia Wilson (revision 1388515806)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Sophia_Wilson&oldid=1388515806",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ussoccer.com/players/2014/10/20/12/13/sophia-smith#tab-1",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://gostanford.com/sports/womens-soccer/roster/sophia-smith/16292",
+    "publisher": "gostanford.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.denverpost.com/2022/06/24/sophia-smith-us-womens-national-team-colorado-native/",
+    "publisher": "denverpost.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://sports.yahoo.com/sophia-smith-ve-never-seen-012633363.html",
+    "publisher": "sports.yahoo.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://time.com/6296833/sophia-smith-world-cup-debut-extra-time/",
+    "publisher": "time.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://justwomenssports.com/reads/nwsl-uswnt-sophia-smith-long-journey/",
+    "publisher": "justwomenssports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "mallory-swanson",
+  "name": "Mallory Swanson (Pugh)",
+  "nationalTeam": "USWNT",
+  "position": "Forward",
+  "positionGroup": "FW",
+  "birthDate": "1998-04-29",
+  "birthCityId": "littleton-co",
+  "birthPlaceText": "Littleton, Colorado, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 106,
+  "seniorGoals": 40,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2016,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "highlands-ranch-co",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2004,
+    "endYear": 2016,
+    "basis": "documented",
+    "note": "Raised in Highlands Ranch, CO; Real Colorado (ECNL) U-11–U-18"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Real Colorado",
+    "country": "United States",
+    "system": "ECNL",
+    "startYear": 2011,
+    "endYear": 2016,
+    "clubId": "real-colorado",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Washington Spirit",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2017,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2016,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Denver-area ECNL product (Real Colorado) who turned professional without playing a college match.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Enrolled at UCLA in 2017 but made 0 appearances; counted as no college soccer."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mallory Swanson (revision 1388516214)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Mallory_Swanson&oldid=1388516214",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.empireboobookitty.com/2016/07/mallory-pugh-parents.html",
+    "publisher": "empireboobookitty.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.sikids.com/si-kids/2016/02/22/teenager-mallory-pugh-future-womens-soccer",
+    "publisher": "sikids.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.socceramerica.com/article/68353/mallory-pugh-the-teen-stars-amazing-rise-and-how.html",
+    "publisher": "socceramerica.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.denverpost.com/2016/07/22/mallory-pugh-us-womens-soccer-colorado/",
+    "publisher": "denverpost.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.soccerwire.com/news/college/college-women/sources-u-s-soccer-has-allocated-17-year-old-talent-mallory-pugh-will-be-allocated-to-portland-thorns/",
+    "publisher": "soccerwire.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://equalizersoccer.com/2016/01/20/mallory-pugh-changes-mind-nwsl-portland-thorns-will-attend-ucla-dad-says/",
+    "publisher": "equalizersoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "naomi-girma",
+  "name": "Naomi Girma",
+  "nationalTeam": "USWNT",
+  "position": "Center back",
+  "positionGroup": "DF",
+  "birthDate": "2000-06-14",
+  "birthCityId": "san-jose-ca",
+  "birthPlaceText": "San Jose, California, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 54,
+  "seniorGoals": 3,
+  "capsAsOf": "2026-11-13",
+  "firstSeniorCapYear": 2022,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "san-jose-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2006,
+    "endYear": 2018,
+    "basis": "documented",
+    "note": "San Jose, CA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Maleda Soccer Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "maleda-sc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Central Valley Crossfire",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2010,
+    "endYear": 2017,
+    "clubId": "cv-crossfire",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Pioneer High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 2015,
+    "endYear": 2018,
+    "clubId": "pioneer-hs",
+    "cityId": "san-jose-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "De Anza Force",
+    "country": "United States",
+    "system": "Unknown",
+    "startYear": 2016,
+    "endYear": 2018,
+    "clubId": "de-anza-force",
+    "cityId": "cupertino-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Stanford University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2018,
+    "endYear": 2021,
+    "collegeId": "stanford",
+    "cityId": "stanford-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "San Diego Wave",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2022,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2022,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "San Jose youth clubs and high school, then Stanford.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Naomi Girma (revision 1385431912)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Naomi_Girma&oldid=1385431912",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://issuu.com/pioneerponyexpress/docs/pony_express_january_2015__online_",
+    "publisher": "issuu.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://palyvoice.com/138439/sports/girls-soccer-to-face-pioneer-in-ccs-open-division/",
+    "publisher": "palyvoice.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.myscience.org/news/wire/stanford_soccer_captain_naomi_girma_is_a_product_of_her_ethiopian_roots-2020-stanford",
+    "publisher": "myscience.org",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/soccer/2022/06/29/naomi-girma-san-diego-wave-uswnt-daily-cover",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.socceramerica.com/publications/article/85750/rising-us-star-naomi-girma-on-prepping-for-postp.html",
+    "publisher": "socceramerica.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.usatoday.com/story/sports/columnist/nancy-armour/2024/07/25/naomi-girma-uswnt-paris-olympics/74498047007/",
+    "publisher": "usatoday.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "crystal-dunn",
+  "name": "Crystal Dunn",
+  "nationalTeam": "USWNT",
+  "position": "Forward, attacking midfielder, left back, central midfielder",
+  "positionGroup": "FW",
+  "birthDate": "1992-07-03",
+  "birthCityId": "new-hyde-park-ny",
+  "birthPlaceText": "New Hyde Park, New York, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 160,
+  "seniorGoals": 25,
+  "capsAsOf": "2026-11-18",
+  "firstSeniorCapYear": 2013,
+  "lastSeniorCapYear": 2025,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "rockville-centre-ny",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1998,
+    "endYear": 2010,
+    "basis": "documented",
+    "note": "Raised in Rockville Centre, NY"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "South Side High School (Rockville Centre)",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 2006,
+    "endYear": 2009,
+    "clubId": "south-side-hs-rvc",
+    "cityId": "rockville-centre-ny",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Eastern New York Youth Soccer (ODP)",
+    "country": "United States",
+    "system": "US Youth Soccer",
+    "startYear": 2006,
+    "endYear": 2009,
+    "clubId": "eny-youth-soccer",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of North Carolina",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2010,
+    "endYear": 2013,
+    "collegeId": "unc",
+    "cityId": "chapel-hill-nc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Washington Spirit",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2014,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2013,
+    "endYear": 2025,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Long Island high-school and Eastern New York Youth Soccer product who developed at North Carolina.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Crystal Dunn (revision 1386515048)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Crystal_Dunn&oldid=1386515048",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://goheels.com/sports/womens-soccer/roster/crystal-dunn/8808",
+    "publisher": "goheels.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.liherald.com/stories/on-and-off-the-field-crystal-dunn-turning-heads,104786",
+    "publisher": "liherald.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/top/story/_/id/4895689",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.theguardian.com/football/2019/jun/08/crystal-dunn-uswnt-black-players-world-cup",
+    "publisher": "theguardian.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/soccer/2020/10/08/crystal-dunn-uswnt-courage-the-unrelenting",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.socceramerica.com/publications/article/32747/parade-all-american-awards.html",
+    "publisher": "socceramerica.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "kelley-o-hara",
+  "name": "Kelley O'Hara",
+  "nationalTeam": "USWNT",
+  "position": "Wingback, winger",
+  "positionGroup": "DF",
+  "birthDate": "1988-08-04",
+  "birthCityId": null,
+  "birthPlaceText": "Peachtree City, Georgia, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 160,
+  "seniorGoals": 3,
+  "capsAsOf": "2026-11-18",
+  "firstSeniorCapYear": 2010,
+  "lastSeniorCapYear": 2023,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "peachtree-city-ga",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1994,
+    "endYear": 2006,
+    "basis": "documented",
+    "note": "Grew up in Peachtree City, GA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Peachtree City Lazers",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 1997,
+    "endYear": 1999,
+    "clubId": "ptc-lazers",
+    "cityId": "peachtree-city-ga",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Lightning Soccer Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2000,
+    "endYear": 2001,
+    "clubId": "lightning-sc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Starr's Mill High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 2002,
+    "endYear": 2006,
+    "clubId": "starrs-mill-hs",
+    "cityId": "fayetteville-ga",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Concorde Fire Soccer Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2007,
+    "endYear": 2008,
+    "clubId": "concorde-fire",
+    "cityId": "atlanta-ga",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Stanford University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2006,
+    "endYear": 2009,
+    "collegeId": "stanford",
+    "cityId": "stanford-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Pali Blues",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2009,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2010,
+    "endYear": 2023,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Metro Atlanta club and high-school product who developed at Stanford.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Kelley O'Hara (revision 1386384676)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Kelley_O'Hara&oldid=1386384676",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.ussoccer.com/Teams/WNT/O/Kelley-Ohara.aspx",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.gostanford.com/sports/w-soccer/mtt/ohara_kelley00.html",
+    "publisher": "gostanford.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.post-gazette.com/stories/sports/high-school-football/thursday-night-lights-to-turn-on-again-647604/",
+    "publisher": "post-gazette.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.irishcentral.com/sports/kelley-ohara-world-cup",
+    "publisher": "irishcentral.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.skybluefc.com/player/kelley-ohara/",
+    "publisher": "skybluefc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.ajc.com/news/sports/fayettevilles-ohara-in-town-for-all-star-game/nQhDs/",
+    "publisher": "ajc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "christen-press",
+  "name": "Christen Press",
+  "nationalTeam": "USWNT",
+  "position": "Forward",
+  "positionGroup": "FW",
+  "birthDate": "1988-12-29",
+  "birthCityId": "los-angeles-ca",
+  "birthPlaceText": "Los Angeles, California, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 155,
+  "seniorGoals": 64,
+  "capsAsOf": "2026-11-18",
+  "firstSeniorCapYear": 2013,
+  "lastSeniorCapYear": 2021,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "palos-verdes-estates-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1994,
+    "endYear": 2006,
+    "basis": "documented",
+    "note": "Raised in Palos Verdes Estates, CA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Slammers FC",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "slammers-fc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Chadwick School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 2003,
+    "endYear": 2007,
+    "clubId": "chadwick-school",
+    "cityId": "palos-verdes-estates-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Stanford University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2007,
+    "endYear": 2010,
+    "collegeId": "stanford",
+    "cityId": "stanford-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Pali Blues",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2009,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2013,
+    "endYear": 2021,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "South Bay Los Angeles club and high-school product who developed at Stanford.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Christen Press (revision 1386379180)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Christen_Press&oldid=1386379180",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://news.stanford.edu/thedish/?p=18159",
+    "publisher": "news.stanford.edu",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/planet-futbol/2015/06/05/christen-press-usa-womens-world-cup-uswnt",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.athletesquarterly.com/striking-presence-christen-press/",
+    "publisher": "athletesquarterly.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.bluessoccerclub.com/NEWS/503050.html",
+    "publisher": "bluessoccerclub.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://vimeo.com/192058962",
+    "publisher": "vimeo.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.espn.com/blog/los-angeles/soccer/post/_/id/4885",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "shannon-boxx",
+  "name": "Shannon Boxx",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1977-06-29",
+  "birthCityId": "fontana-ca",
+  "birthPlaceText": "Fontana, California, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 195,
+  "seniorGoals": 27,
+  "capsAsOf": "2026-11-08",
+  "firstSeniorCapYear": 2003,
+  "lastSeniorCapYear": 2015,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "torrance-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1983,
+    "endYear": 1995,
+    "basis": "documented",
+    "note": "Raised in Southern California; Torrance United U-12 to U-18"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Torrance United Waves",
+    "country": "United States",
+    "system": "US Youth Soccer",
+    "startYear": 1989,
+    "endYear": 1995,
+    "clubId": "torrance-united",
+    "cityId": "torrance-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "South Torrance High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 1991,
+    "endYear": 1995,
+    "clubId": "south-torrance-hs",
+    "cityId": "torrance-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Notre Dame",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1995,
+    "endYear": 1998,
+    "collegeId": "notre-dame",
+    "cityId": "south-bend-in",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Ajax of Los Angeles",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1994,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2003,
+    "endYear": 2015,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "South Bay club (Torrance United, US Youth Soccer national finalist) and high-school product who developed at Notre Dame.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Shannon Boxx (revision 1384543388)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Shannon_Boxx&oldid=1384543388",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://ussoccer.com/bio/index.jsp_9852.html",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.womensprosoccer.com/news/spotlight/080130-the-starting-eleven-shannon-boxx",
+    "publisher": "womensprosoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://soccer.teamusa.org/athlete/athlete/781",
+    "publisher": "soccer.teamusa.org",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.region1.com/NatlChamp/archives/Nationals/1994.pdf",
+    "publisher": "region1.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.region1.com/NatlChamp/archives/Nationals/1993.pdf",
+    "publisher": "region1.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "heather-o-reilly",
+  "name": "Heather O'Reilly",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder/winger",
+  "positionGroup": "MF",
+  "birthDate": "1985-01-02",
+  "birthCityId": "east-brunswick-nj",
+  "birthPlaceText": "East Brunswick, New Jersey, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 231,
+  "seniorGoals": 47,
+  "capsAsOf": "2026-11-27",
+  "firstSeniorCapYear": 2002,
+  "lastSeniorCapYear": 2016,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "east-brunswick-nj",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1991,
+    "endYear": 2002,
+    "basis": "documented",
+    "note": "Grew up in East Brunswick, NJ"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "East Brunswick High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "east-brunswick-hs",
+    "cityId": "east-brunswick-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of North Carolina",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2003,
+    "endYear": 2006,
+    "collegeId": "unc",
+    "cityId": "chapel-hill-nc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "New Jersey Wildcats",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2004,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2002,
+    "endYear": 2016,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Central Jersey high-school product who joined the senior team at 17 and developed at North Carolina.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Heather O'Reilly (revision 1388347609)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Heather_O'Reilly&oldid=1388347609",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ussoccer.com/players/2014/03/15/05/06/heather-oreilly",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.goheels.com/ViewArticle.dbml?DB_OEM_ID=3350&ATCLID=205672509",
+    "publisher": "goheels.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://goheels.com/news/2008/3/24/205493371.aspx",
+    "publisher": "goheels.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.theacc.com/sports/w-soccer/spec-rel/122006aac.html",
+    "publisher": "theacc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.tarheeltimes.com/article7671.aspx",
+    "publisher": "tarheeltimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "lauren-holiday",
+  "name": "Lauren Holiday (Cheney)",
+  "nationalTeam": "USWNT",
+  "position": "Forward, midfielder",
+  "positionGroup": "FW",
+  "birthDate": "1987-09-30",
+  "birthCityId": "indianapolis-in",
+  "birthPlaceText": "Indianapolis, Indiana, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 133,
+  "seniorGoals": 24,
+  "capsAsOf": "2026-11-25",
+  "firstSeniorCapYear": 2007,
+  "lastSeniorCapYear": 2015,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "indianapolis-in",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1993,
+    "endYear": 2005,
+    "basis": "inferred",
+    "note": "Born in Indianapolis; Ben Davis High School; no residence abroad documented"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Ben Davis High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "ben-davis-hs",
+    "cityId": "indianapolis-in",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "UCLA",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2006,
+    "endYear": 2009,
+    "collegeId": "ucla",
+    "cityId": "los-angeles-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Pali Blues",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2009,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2007,
+    "endYear": 2015,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Indianapolis high-school product (played on boys' teams until 12) who developed at UCLA.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Some formative seasons are attributed by continuity (born in the U.S., all documented stops in the U.S., no residence abroad documented)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Lauren Holiday (revision 1387904469)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Lauren_Holiday&oldid=1387904469",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.ussoccer.com/news/u-20-wnt/2006/02/u-s-youth-national-team-forward-lauren-cheney-named-gatorade-national-high-school-girls-player-of-th.aspx",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.ussoccer.com/news/u-20-wnt/2006/01/lauren-cheney-leads-the-u-20-wnt-through-concacaf-qualifying-with-big-game-and-bigger-heart.aspx",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/espnw/news/story/_/id/6773137/women-world-cup-lauren-cheney-made-play-midfield",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://blog.beliefnet.com/inspiringathletes/2012/07/a-conversation-with-u-s-olympian-lauren-cheney.html",
+    "publisher": "blog.beliefnet.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.wayne.k12.in.us/bdgirlssoccer/individual_honors.asp",
+    "publisher": "wayne.k12.in.us",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.uclabruins.com/ViewArticle.dbml?&DB_OEM_ID=30500&ATCLID=207911111",
+    "publisher": "uclabruins.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "alyssa-naeher",
+  "name": "Alyssa Naeher",
+  "nationalTeam": "USWNT",
+  "position": "Goalkeeper",
+  "positionGroup": "GK",
+  "birthDate": "1988-04-20",
+  "birthCityId": "bridgeport-ct",
+  "birthPlaceText": "Bridgeport, Connecticut, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 115,
+  "seniorGoals": 0,
+  "capsAsOf": "2026-11-25",
+  "firstSeniorCapYear": 2014,
+  "lastSeniorCapYear": 2024,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "trumbull-ct",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1994,
+    "endYear": 2006,
+    "basis": "documented",
+    "note": "Grew up in Connecticut; Christian Heritage School"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Christian Heritage School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 2006,
+    "clubId": "christian-heritage",
+    "cityId": "trumbull-ct",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Penn State University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2006,
+    "endYear": 2009,
+    "collegeId": "penn-state",
+    "cityId": "state-college-pa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Western Mass Lady Pioneers",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2006,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2014,
+    "endYear": 2024,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Connecticut high-school goalkeeper who developed at Penn State.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Article says only that she grew up in Connecticut; primary location set to her school (Christian Heritage School, Trumbull)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Alyssa Naeher (revision 1387664710)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Alyssa_Naeher&oldid=1387664710",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://soccerhistoryusa.org/asha/year/2006.html",
+    "publisher": "soccerhistoryusa.org",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://gopsusports.com/roster.aspx?rp_id=6623",
+    "publisher": "gopsusports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "catarina-macario",
+  "name": "Catarina Macario",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder, striker",
+  "positionGroup": "MF",
+  "birthDate": "1999-10-04",
+  "birthCityId": null,
+  "birthPlaceText": "São Luís, Maranhão, Brazil",
+  "birthCountry": "Brazil",
+  "seniorCaps": 29,
+  "seniorGoals": 16,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2021,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "san-diego-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "Brazil",
+    "startYear": 2005,
+    "endYear": 2011,
+    "basis": "documented",
+    "note": "São Luís then Brasília (Santos academy) until December 2011"
+   },
+   {
+    "country": "United States",
+    "startYear": 2012,
+    "endYear": 2017,
+    "basis": "documented",
+    "note": "San Diego (San Diego Surf 2012–17, Torrey Pines HS)"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Flamengo (São Luís) youth",
+    "country": "Brazil",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "flamengo-sl",
+    "city": "São Luís",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Cruzeiro academy",
+    "country": "Brazil",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": 2007,
+    "clubId": "cruzeiro-academy",
+    "city": "São Luís",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Santos academy (Brasília)",
+    "country": "Brazil",
+    "system": "Local/Regional",
+    "startYear": 2007,
+    "endYear": 2011,
+    "clubId": "santos-brasilia",
+    "city": "Brasília",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "San Diego Surf",
+    "country": "United States",
+    "system": "Unknown",
+    "startYear": 2012,
+    "endYear": 2017,
+    "clubId": "sd-surf",
+    "cityId": "san-diego-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Torrey Pines High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 2014,
+    "endYear": 2014,
+    "clubId": "torrey-pines-hs",
+    "cityId": "san-diego-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Stanford University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2017,
+    "endYear": 2020,
+    "collegeId": "stanford",
+    "cityId": "stanford-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Lyon",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2021,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2021,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Played in Brazilian youth academies until 12, then San Diego club soccer and Stanford — formative years split between Brazil and the U.S.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Mixed by the formula (U.S. share 56%). Brazilian years were academy-based (Cruzeiro, Santos); flagged for manual review."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Catarina Macario (revision 1388389210)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Catarina_Macario&oldid=1388389210",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.fifa.com/fifaplus/en/articles/catarina-macario-interview-barcelona-lyon-uefa-womens-champions-league-final",
+    "publisher": "fifa.com",
+    "accessedDate": "2026-11-28",
+    "tier": 5
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www1.folha.uol.com.br/folhinha/825662-craque-no-futebol-catarina-joga-com-meninos-e-sonha-em-entrar-na-selecao.shtml",
+    "publisher": "www1.folha.uol.com.br",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.espn.com/espnw/sports/article/21588003/stanford-cardinal-catarina-macario-named-espnw-soccer-player-year",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.espn.com/espnw/sports/article/21350837/stanford-women-soccer-freshman-catarina-macario-cardinal-poised-shot-ncaa-title",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://globoplay.globo.com/v/7071081/",
+    "publisher": "globoplay.globo.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://pac-12.com/article/2018/12/11/roundup-stanfords-catarina-macario-named-topdrawersoccer-player-year",
+    "publisher": "pac-12.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "sydney-leroux",
+  "name": "Sydney Leroux",
+  "nationalTeam": "USWNT",
+  "position": "Forward",
+  "positionGroup": "FW",
+  "birthDate": "1990-05-07",
+  "birthCityId": null,
+  "birthPlaceText": "Surrey, British Columbia, Canada",
+  "birthCountry": "Canada",
+  "seniorCaps": 77,
+  "seniorGoals": 35,
+  "capsAsOf": "2026-11-24",
+  "firstSeniorCapYear": 2011,
+  "lastSeniorCapYear": 2017,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": {
+   "city": "Surrey",
+   "country": "Canada"
+  },
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "Canada",
+    "startYear": 1996,
+    "endYear": 2004,
+    "basis": "documented",
+    "note": "Surrey, BC: Coquitlam City Wild, Johnston Heights Secondary"
+   },
+   {
+    "country": "United States",
+    "startYear": 2005,
+    "endYear": 2008,
+    "basis": "documented",
+    "note": "Arizona (Sereno FC) before UCLA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Coquitlam City Wild",
+    "country": "Canada",
+    "system": "Local/Regional",
+    "startYear": 2002,
+    "endYear": 2004,
+    "clubId": "coquitlam-wild",
+    "city": "Coquitlam",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Johnston Heights Secondary School",
+    "country": "Canada",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "johnston-heights",
+    "city": "Surrey",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Sereno Soccer Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2004,
+    "endYear": 2008,
+    "clubId": "sereno",
+    "cityId": "phoenix-az",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "UCLA",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2008,
+    "endYear": 2011,
+    "collegeId": "ucla",
+    "cityId": "los-angeles-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Vancouver Whitecaps",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2005,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2011,
+    "endYear": 2017,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Developed in British Columbia through 14–15 (including Canada youth national teams), then Arizona club soccer and UCLA.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Sources conflict on the move to Arizona: infobox lists Sereno FC from 2004; text implies she was still in Surrey (Coquitlam City Wild provincial titles) in 2005."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Sydney Leroux (revision 1387551519)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Sydney_Leroux&oldid=1387551519",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://news.yahoo.com/sydney-leroux-says-she-object-racial-abuse-212619350.html",
+    "publisher": "news.yahoo.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://sportsillustrated.cnn.com/2012/olympics/2012/writers/grant_wahl/08/05/united-states-canada-soccer-preview/index.html",
+    "publisher": "sportsillustrated.cnn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://london2012.visionbox.com/team-usa/athlete-roster/soccer.aspx?id=34&did=22&aid=69&show=True",
+    "publisher": "london2012.visionbox.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.azcentral.com/sports/azetc/articles/2011/11/09/20111109us-women-soccer-team-sydney-leroux-sereno.html",
+    "publisher": "azcentral.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://msn.foxsports.com/foxsoccer/video/?vid=de2edc93-d594-4f2a-be79-10da9521a0ee",
+    "publisher": "msn.foxsports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.socceramerica.com/article/27216/leroux-leaves-baseball-and-canada-behind.html",
+    "publisher": "socceramerica.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "tierna-davidson",
+  "name": "Tierna Davidson",
+  "nationalTeam": "USWNT",
+  "position": "Center back, left back",
+  "positionGroup": "DF",
+  "birthDate": "1998-09-19",
+  "birthCityId": "menlo-park-ca",
+  "birthPlaceText": "Menlo Park, California, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 73,
+  "seniorGoals": 4,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2018,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [],
+  "timeline": [
+   {
+    "stage": "College",
+    "name": "Stanford University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2016,
+    "endYear": 2018,
+    "collegeId": "stanford",
+    "cityId": "stanford-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Chicago Red Stars",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2019,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2018,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Born in Menlo Park, California. The gathered sources document no youth club or high-school stop, so the formative pathway is not classified.",
+  "classificationOverride": null,
+  "confidence": "Low",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Tierna Davidson (revision 1388516342)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Tierna_Davidson&oldid=1388516342",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://gostanford.com/roster.aspx?rp_id=12036",
+    "publisher": "gostanford.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://chicago.suntimes.com/news/2019/5/4/18619056/from-astronaut-to-uswnt-red-stars-tierna-davidson-has-always-dreamed-big",
+    "publisher": "chicago.suntimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://equalizersoccer.com/2018/09/18/tierna-davidson-to-miss-world-cup-qualifying-10-12-fractured-ankle/",
+    "publisher": "equalizersoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://equalizersoccer.com/2019/01/09/tierna-davidson-declares-nwsl-college-draft-skip-stanford-senior-season-uswnt/",
+    "publisher": "equalizersoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "emily-sonnett",
+  "name": "Emily Sonnett",
+  "nationalTeam": "USWNT",
+  "position": "Center back, full back, defensive midfielder",
+  "positionGroup": "DF",
+  "birthDate": "1993-11-25",
+  "birthCityId": "marietta-ga",
+  "birthPlaceText": "Marietta, Georgia, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 118,
+  "seniorGoals": 2,
+  "capsAsOf": "2026-11-18",
+  "firstSeniorCapYear": 2015,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "marietta-ga",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1999,
+    "endYear": 2011,
+    "basis": "documented",
+    "note": "Born in Marietta, GA; NASA 2003–13"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "North Atlanta Soccer Association (NASA)",
+    "country": "United States",
+    "system": "US Youth Soccer",
+    "startYear": 2003,
+    "endYear": 2013,
+    "clubId": "nasa",
+    "cityId": "atlanta-ga",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Virginia",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2012,
+    "endYear": 2015,
+    "collegeId": "virginia",
+    "cityId": "charlottesville-va",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Portland Thorns FC",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2016,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2015,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Metro Atlanta club product (North Atlanta Soccer Association, US Youth Soccer national championships) who developed at Virginia.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Emily Sonnett (revision 1386425334)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Emily_Sonnett&oldid=1386425334",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://tournaments.usyouthsoccer.org/events/2011-National-Championships/Schedule/17U-Girls/Division-1/",
+    "publisher": "tournaments.usyouthsoccer.org",
+    "accessedDate": "2026-11-28",
+    "tier": 9
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://championships.usyouthsoccer.org/nationals/2011_National_Championships_Best_11/",
+    "publisher": "championships.usyouthsoccer.org",
+    "accessedDate": "2026-11-28",
+    "tier": 9
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://tournaments.usyouthsoccer.org/events/2011-Region-III-Championships/Team/4809/NASA12EliteIIGA/",
+    "publisher": "tournaments.usyouthsoccer.org",
+    "accessedDate": "2026-11-28",
+    "tier": 9
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.mdjonline.com/sports/marietta-s-sonnett-helped-lead-virginia-to-ncaa-title-game/article_eb7b8a08-f0fc-55e7-a701-e0d15b88d283.html",
+    "publisher": "mdjonline.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://patch.com/georgia/roswell/fellowship-trio-earns-soccer-scholarships",
+    "publisher": "patch.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.mdjonline.com/sports/regional-tourney-rousing-success-for-nasa-squad/article_a5baaf87-c55e-5426-9517-d5f2b9f80af5.html",
+    "publisher": "mdjonline.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "midge-purce",
+  "name": "Midge Purce",
+  "nationalTeam": "USWNT",
+  "position": "Winger, right back",
+  "positionGroup": "FW",
+  "birthDate": "1995-09-18",
+  "birthCityId": "silver-spring-md",
+  "birthPlaceText": "Silver Spring, Maryland, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 30,
+  "seniorGoals": 4,
+  "capsAsOf": "2026-11-22",
+  "firstSeniorCapYear": 2019,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "silver-spring-md",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2001,
+    "endYear": 2013,
+    "basis": "documented",
+    "note": "Hometown Silver Spring, MD; Good Counsel HS"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Our Lady of Good Counsel High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 2013,
+    "clubId": "good-counsel-hs",
+    "cityId": "olney-md",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Harvard University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2013,
+    "endYear": 2016,
+    "collegeId": "harvard",
+    "cityId": "cambridge-ma",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Boston Breakers",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2017,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2019,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Washington-area high-school product who developed at Harvard.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Midge Purce (revision 1387013731)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Midge_Purce&oldid=1387013731",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ussoccer.com/stories/2020/08/campaigning-for-change-midge-purce-danielle-slaton",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.oregonlive.com/portland-thorns/2019/07/portland-thorns-leading-goal-scorer-midge-purce-craves-even-greater-heights.html",
+    "publisher": "oregonlive.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.gocrimson.com/sports/wsoc/2016-17/bios/purce_margaret_piiu",
+    "publisher": "gocrimson.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "jaedyn-shaw",
+  "name": "Jaedyn Shaw",
+  "nationalTeam": "USWNT",
+  "position": "Forward, attacking midfielder",
+  "positionGroup": "FW",
+  "birthDate": "2004-11-20",
+  "birthCityId": "frisco-tx",
+  "birthPlaceText": "Frisco, Texas, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 38,
+  "seniorGoals": 10,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2023,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "frisco-tx",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2010,
+    "endYear": 2022,
+    "basis": "documented",
+    "note": "Born and raised in Frisco, TX"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "FC Dallas (girls youth)",
+    "country": "United States",
+    "system": "Unknown",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "fc-dallas-girls",
+    "cityId": "frisco-tx",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Solar SC",
+    "country": "United States",
+    "system": "Unknown",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "solar-sc",
+    "cityId": "dallas-tx",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "San Diego Wave",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2022,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2023,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "North Texas club product (FC Dallas, Solar SC) who turned professional at 18 without college.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Jaedyn Shaw (revision 1388518275)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Jaedyn_Shaw&oldid=1388518275",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/olympics/paris-games-are-just-thebeginning-uswnt-star-jaedyn-shaw",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.goal.com/en-us/news/jaedyn-shaw-inside-rise-nwsl-teenage-star-uswnt-honors/blt1aea5492c9f55a59",
+    "publisher": "goal.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.news10.com/sports/ap-teenager-jaedyn-shaw-helps-the-us-women-to-a-2-1-victory-over-china-in-year-ending-exhibition-match/",
+    "publisher": "news10.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://sandiegomagazine.com/features/young-athletes-leading-the-san-diego-sports-scene/",
+    "publisher": "sandiegomagazine.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nbcdfw.com/paris-2024-summer-olympics/jaedyn-shaw-texas-soccer-2024-olympics/3525534/",
+    "publisher": "nbcdfw.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/soccer/story/_/id/38667083/how-family-futsal-took-jaedyn-shaw-san-diego-uswnt",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "alyssa-thompson",
+  "name": "Alyssa Thompson",
+  "nationalTeam": "USWNT",
+  "position": "Forward",
+  "positionGroup": "FW",
+  "birthDate": "2004-11-07",
+  "birthCityId": "los-angeles-ca",
+  "birthPlaceText": "Los Angeles, California, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 35,
+  "seniorGoals": 4,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2022,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "los-angeles-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2010,
+    "endYear": 2022,
+    "basis": "documented",
+    "note": "Raised in Studio City, Los Angeles"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Total Futbol Academy",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2013,
+    "endYear": 2015,
+    "clubId": "tfa",
+    "cityId": "los-angeles-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Real So Cal",
+    "country": "United States",
+    "system": "ECNL",
+    "startYear": 2015,
+    "endYear": 2020,
+    "clubId": "real-so-cal",
+    "cityId": "los-angeles-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Total Futbol Academy",
+    "country": "United States",
+    "system": "MLS NEXT",
+    "startYear": 2020,
+    "endYear": 2023,
+    "clubId": "tfa",
+    "cityId": "los-angeles-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Angel City",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2023,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2022,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Los Angeles ECNL (Real So Cal) and MLS NEXT (Total Futbol Academy, on boys' teams) product drafted straight from high school.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Alyssa Thompson (revision 1388417469)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Alyssa_Thompson&oldid=1388417469",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ussoccer.com/players/t/alyssa-thompson",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.mlssoccer.com/mlsnext/news/alyssa-and-gisele-thompson-s-unconventional-path-to-uswnt-success-via-mls-next",
+    "publisher": "mlssoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 4
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.latimes.com/sports/soccer/story/2023-07-18/alyssa-thompson-world-cup-teenage-star-uswnt",
+    "publisher": "latimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/soccer/2023/03/22/alyssa-thompson-nwsl-angel-city-fc-daily-cover",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.goal.com/en-gb/news/alyssa-thompson-uswnt-prospect-fuel-olympic-dream/blt5a9779ffd5828402",
+    "publisher": "goal.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.latimes.com/sports/highschool/story/2021-05-18/alyssa-thompson-of-harvard-westlake-scores-six-goals",
+    "publisher": "latimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "olivia-moultrie",
+  "name": "Olivia Moultrie",
+  "nationalTeam": "USWNT",
+  "position": "Attacking midfielder",
+  "positionGroup": "MF",
+  "birthDate": "2005-09-17",
+  "birthCityId": "santa-clarita-ca",
+  "birthPlaceText": "Santa Clarita, California",
+  "birthCountry": "United States",
+  "seniorCaps": 18,
+  "seniorGoals": 5,
+  "capsAsOf": "2026-11-18",
+  "firstSeniorCapYear": 2023,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "santa-clarita-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2011,
+    "endYear": 2023,
+    "basis": "documented",
+    "note": "Raised in Canyon Country, Santa Clarita, CA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Total Futbol Academy",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2017,
+    "endYear": 2017,
+    "clubId": "tfa",
+    "cityId": "los-angeles-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Beach FC",
+    "country": "United States",
+    "system": "U.S. Soccer Development Academy",
+    "startYear": 2017,
+    "endYear": 2019,
+    "clubId": "beach-fc",
+    "cityId": "long-beach-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Portland Thorns FC (youth)",
+    "country": "United States",
+    "system": "Professional Academy",
+    "startYear": 2019,
+    "endYear": 2021,
+    "clubId": "thorns-academy",
+    "cityId": "portland-or",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Portland Thorns FC",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2021,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2023,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "First girl on a boys' Development Academy team (Beach FC); turned professional at 13 and trained with the Portland Thorns.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Olivia Moultrie (revision 1386387098)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Olivia_Moultrie&oldid=1386387098",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.sportico.com/law/analysis/2021/olivia-moultrie-portland-thorns-can-now-profit-from-her-talents-1234633326/",
+    "publisher": "sportico.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/soccer/2019/05/29/olivia-moultrie-pro-us-soccer-nwsl-portland-thorns-nike",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.soccerbible.com/interviews/2024/02/olivia-moultrie-on-her-rapid-rise-signing-with-nike-measuring-success/",
+    "publisher": "soccerbible.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://newsroom.churchofjesuschrist.org/article/latter-day-saint-soccer-pro-olivia-moultrie-featured-in-espn-article",
+    "publisher": "newsroom.churchofjesuschrist.org",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nytimes.com/2019/02/25/sports/olivia-moultrie-us-soccer.html",
+    "publisher": "nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.oregonlive.com/portland-thorns/2019/02/13-year-old-phenom-olivia-moultrie-to-move-to-portland-to-join-thorns-developmental-academy.html",
+    "publisher": "oregonlive.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "sam-mewis",
+  "name": "Sam Mewis",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1992-10-09",
+  "birthCityId": "weymouth-ma",
+  "birthPlaceText": "Weymouth, Massachusetts, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 83,
+  "seniorGoals": 24,
+  "capsAsOf": "2026-11-19",
+  "firstSeniorCapYear": 2014,
+  "lastSeniorCapYear": 2021,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "hanson-ma",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1998,
+    "endYear": 2010,
+    "basis": "documented",
+    "note": "Grew up in Hanson, MA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Scorpions SC",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2005,
+    "endYear": 2010,
+    "clubId": "scorpions-sc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Whitman-Hanson Regional High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 2007,
+    "endYear": 2010,
+    "clubId": "whitman-hanson-hs",
+    "cityId": "hanson-ma",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "UCLA",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2011,
+    "endYear": 2014,
+    "collegeId": "ucla",
+    "cityId": "los-angeles-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2014,
+    "endYear": 2021,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "South Shore Massachusetts club and high-school product who developed at UCLA.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Sam Mewis (revision 1386558532)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Sam_Mewis&oldid=1386558532",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.bostonglobe.com/metro/regionals/south/2013/08/28/hanson-samantha-mewis-stepping-forward-for-ucla-women-soccer/7SysDquT3Td9xd9AaBSDaN/story.html",
+    "publisher": "bostonglobe.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/college-sports/story/_/id/7113281/ncaa-women-soccer-ucla-freshman-samantha-mewis-boston-college-junior-kristen-mewis-form-talented-sister-act",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://archive.boston.com/sports/soccer/articles/2012/08/12/samantha_and_kristie_mewis_ready_to_break_out_as_next_us_soccer_stars/",
+    "publisher": "archive.boston.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.enterprisenews.com/article/20140124/SPORTS/140127464/2000/NEWS",
+    "publisher": "enterprisenews.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://usatoday30.usatoday.com/sports/college/soccer/2011-08-18-kristen-samantha-mewis-boston-college-ucla_n.htm",
+    "publisher": "usatoday30.usatoday.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/blog/boston/high-school/post/_/id/4812/w-hs-mewis-is-gatorade-player-of-the-year",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "ali-krieger",
+  "name": "Ali Krieger",
+  "nationalTeam": "USWNT",
+  "position": "Right back, center back",
+  "positionGroup": "DF",
+  "birthDate": "1984-07-28",
+  "birthCityId": null,
+  "birthPlaceText": "Dumfries, Virginia, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 108,
+  "seniorGoals": 1,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2008,
+  "lastSeniorCapYear": 2021,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "dumfries-va",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1990,
+    "endYear": 2002,
+    "basis": "documented",
+    "note": "Raised in Dumfries, VA; Prince William Sparklers 1991–2003"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Prince William Sparklers",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 1991,
+    "endYear": 2003,
+    "clubId": "pw-sparklers",
+    "cityId": "dumfries-va",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Penn State University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2003,
+    "endYear": 2006,
+    "collegeId": "penn-state",
+    "cityId": "state-college-pa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Northern Virginia Majestics",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2005,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2008,
+    "endYear": 2021,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Northern Virginia club product (12 years with the Prince William Sparklers) who developed at Penn State.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Ali Krieger (revision 1388446374)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Ali_Krieger&oldid=1388446374",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.ussoccer.com/players/2014/03/15/05/09/ali-krieger#tab-1",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ncaa.org/about/resources/media-center/world-s-stage",
+    "publisher": "ncaa.org",
+    "accessedDate": "2026-11-28",
+    "tier": 6
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.alikrieger.com/bio/",
+    "publisher": "alikrieger.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/blog/high-school/player-of-the-year/post/_/id/8085/andrews-gets-a-kick-out-of-gatorade-trophy",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.gopsusports.com/sports/w-soccer/stats/2003-2004/teamcume.html",
+    "publisher": "gopsusports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.bigten.org/sports/w-soccer/spec-rel/073104aad.html",
+    "publisher": "bigten.org",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "lori-chalupny",
+  "name": "Lori Chalupny",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1984-01-29",
+  "birthCityId": "st-louis-mo",
+  "birthPlaceText": "St. Louis, Missouri, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 106,
+  "seniorGoals": 10,
+  "capsAsOf": "2026-10-29",
+  "firstSeniorCapYear": 2001,
+  "lastSeniorCapYear": 2015,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "st-louis-mo",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1990,
+    "endYear": 2002,
+    "basis": "documented",
+    "note": "Born and raised in St. Louis"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "J.B. Marine Soccer Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "jb-marine",
+    "cityId": "st-louis-mo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Nerinx Hall High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 2002,
+    "clubId": "nerinx-hall-hs",
+    "cityId": "webster-groves-mo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of North Carolina",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2002,
+    "endYear": 2005,
+    "collegeId": "unc",
+    "cityId": "chapel-hill-nc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "River Cities Futbol Club",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2006,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2001,
+    "endYear": 2015,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "St. Louis club (J.B. Marine) and high-school product who developed at North Carolina.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Lori Chalupny (revision 1382702883)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Lori_Chalupny&oldid=1382702883",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ussoccer.com/teams/wnt/c/lori-chalupny.aspx",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.cbsnews.com/pictures/meet-the-2015-u-s-womens-soccer-team/18/",
+    "publisher": "cbsnews.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.lorichalupny.com/bio.htm",
+    "publisher": "lorichalupny.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nytimes.com/2006/12/20/sports/soccer/20soccer.html?pagewanted=print&_r=0",
+    "publisher": "nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "lily-yohannes",
+  "name": "Lily Yohannes",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "2007-06-12",
+  "birthCityId": "springfield-va",
+  "birthPlaceText": "Springfield, Virginia, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 23,
+  "seniorGoals": 1,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2024,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": {
+   "city": "Amsterdam",
+   "country": "Netherlands"
+  },
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2013,
+    "endYear": 2016,
+    "basis": "documented",
+    "note": "Born and lived in Springfield, VA until age ten"
+   },
+   {
+    "country": "Netherlands",
+    "startYear": 2017,
+    "endYear": 2025,
+    "basis": "documented",
+    "note": "Moved to the Netherlands at ten; trained with Ajax from 13"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Professional academy",
+    "name": "Ajax academy",
+    "country": "Netherlands",
+    "system": "Foreign Academy",
+    "startYear": 2020,
+    "endYear": null,
+    "clubId": "ajax",
+    "city": "Amsterdam",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Ajax",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2023,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2024,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Born in Virginia but moved to the Netherlands at ten and developed in Ajax's academy — a U.S.-born, foreign-developed player.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Lily Yohannes (revision 1388417361)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Lily_Yohannes&oldid=1388417361",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://sports.yahoo.com/lily-yohannes-a-16-year-old-american-is-playing-in-the-champions-league-is-us-soccer-watching-204000510.html",
+    "publisher": "sports.yahoo.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "andi-sullivan",
+  "name": "Andi Sullivan",
+  "nationalTeam": "USWNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1995-12-20",
+  "birthCityId": null,
+  "birthPlaceText": "Honolulu, Hawaii, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 52,
+  "seniorGoals": 3,
+  "capsAsOf": "2026-11-15",
+  "firstSeniorCapYear": 2016,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "lorton-va",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2001,
+    "endYear": 2013,
+    "basis": "documented",
+    "note": "Raised in Lorton, VA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Lee Mount Vernon Sports Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "lee-mount-vernon",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Bethesda Soccer Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "bethesda-sc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "McLean Youth Soccer",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "mclean-ys",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "South County High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 2013,
+    "clubId": "south-county-hs",
+    "cityId": "lorton-va",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Stanford University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2014,
+    "endYear": 2017,
+    "collegeId": "stanford",
+    "cityId": "stanford-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Washington Spirit Reserves",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2012,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2016,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Washington-area club and high-school product who developed at Stanford.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Andi Sullivan (revision 1385786749)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Andi_Sullivan&oldid=1385786749",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://gostanford.com/roster.aspx?rp_id=12048",
+    "publisher": "gostanford.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://wapo.st/3K5APZK",
+    "publisher": "wapo.st",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "ashley-hatch",
+  "name": "Ashley Hatch",
+  "nationalTeam": "USWNT",
+  "position": "Forward",
+  "positionGroup": "FW",
+  "birthDate": "1995-05-25",
+  "birthCityId": null,
+  "birthPlaceText": "San Dimas, California, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 23,
+  "seniorGoals": 5,
+  "capsAsOf": "2026-11-15",
+  "firstSeniorCapYear": 2016,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "mesa-az",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2001,
+    "endYear": 2013,
+    "basis": "documented",
+    "note": "Grew up in Utah and Arizona"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Arizona Arsenal Soccer Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "arizona-arsenal",
+    "cityId": "mesa-az",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Brigham Young University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2013,
+    "endYear": 2016,
+    "collegeId": "byu",
+    "cityId": "provo-ut",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "North Carolina Courage",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2017,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USWNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2016,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Arizona club product (Arizona Arsenal) who developed at BYU.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Article says she grew up in Utah and Arizona without years; primary location set to her documented club (Arizona Arsenal, Mesa)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ashley Hatch (revision 1385786120)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Ashley_Hatch&oldid=1385786120",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://byucougars.com/athlete/w-soccer/ashley-hatch/",
+    "publisher": "byucougars.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.espn.com/espnw/news-commentary/article/11700903/byu-ashley-hatch",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.topdrawersoccer.com/college-soccer/college-conference-top-20/women/2016#anc21",
+    "publisher": "topdrawersoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.espn.com/espnw/sports/article/17439219/byu-cougars-star-ashley-hatch-named-espnw-ncaa-soccer-player-week",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ncaa.com/news/soccer-men/article/2016-11-29/di-soccer-mac-hermann-trophy-semifinalists-named",
+    "publisher": "ncaa.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ }
+]

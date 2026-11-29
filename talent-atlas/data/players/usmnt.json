@@ -1,0 +1,5435 @@
+[
+ {
+  "id": "christian-pulisic",
+  "name": "Christian Pulisic",
+  "nationalTeam": "USMNT",
+  "position": "Winger, attacking midfielder, forward",
+  "positionGroup": "MF",
+  "birthDate": "1998-09-18",
+  "birthCityId": "hershey-pa",
+  "birthPlaceText": "Hershey, Pennsylvania, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 92,
+  "seniorGoals": 36,
+  "capsAsOf": "2026-11-26",
+  "firstSeniorCapYear": 2016,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "hershey-pa",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2004,
+    "endYear": 2004,
+    "basis": "documented",
+    "note": "Born and raised in Hershey, PA"
+   },
+   {
+    "country": "England",
+    "startYear": 2005,
+    "endYear": 2005,
+    "basis": "documented",
+    "note": "A year in Tackley, Oxfordshire (Brackley Town youth, 2005–06)"
+   },
+   {
+    "country": "United States",
+    "startYear": 2006,
+    "endYear": 2014,
+    "basis": "documented",
+    "note": "Michigan (Michigan Rush 2006–07), then PA Classics 2008–15"
+   },
+   {
+    "country": "Germany",
+    "startYear": 2015,
+    "endYear": 2016,
+    "basis": "documented",
+    "note": "Borussia Dortmund academy 2015–16"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Brackley Town (youth)",
+    "country": "England",
+    "system": "Local/Regional",
+    "startYear": 2005,
+    "endYear": 2006,
+    "clubId": "brackley-town",
+    "city": "Brackley",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Michigan Rush",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2006,
+    "endYear": 2007,
+    "clubId": "michigan-rush",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "PA Classics",
+    "country": "United States",
+    "system": "U.S. Soccer Development Academy",
+    "startYear": 2008,
+    "endYear": 2015,
+    "clubId": "pa-classics",
+    "cityId": "hershey-pa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Borussia Dortmund academy",
+    "country": "Germany",
+    "system": "Foreign Academy",
+    "startYear": 2015,
+    "endYear": 2016,
+    "clubId": "dortmund",
+    "city": "Dortmund",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Borussia Dortmund",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2016,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2016,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Spent most formative seasons in U.S. clubs (Michigan Rush, then PA Classics in the Development Academy) with one childhood year in England before finishing at Borussia Dortmund's academy from age 16.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Christian Pulisic (revision 1388139699)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Christian_Pulisic&oldid=1388139699",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ussoccer.com/players/p/christian-pulisic",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://ussda.demosphere.com/teams/60852305/47187156-60852392/46194345.html",
+    "publisher": "ussda.demosphere.com",
+    "accessedDate": "2026-11-28",
+    "tier": 9
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.theguardian.com/football/blog/2016/may/31/christian-pulisic-usa-soccer-copa-america-2016",
+    "publisher": "theguardian.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://rushcanada.com/rush-alumni-christian-pulisic-makes-bundesliga-debut-borussia-dortmund/",
+    "publisher": "rushcanada.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.croatia.org/crown/articles/10920/1/Christian-Pulisic-rising-USA-soccer-star-in-Germany-has-Croatian-roots.html",
+    "publisher": "croatia.org",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/soccer/story/_/id/38006000/after-chelsea-pulisic-embraces-ac-milan-italian-roots",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "landon-donovan",
+  "name": "Landon Donovan",
+  "nationalTeam": "USMNT",
+  "position": "Winger, forward",
+  "positionGroup": "FW",
+  "birthDate": "1982-03-04",
+  "birthCityId": "ontario-ca",
+  "birthPlaceText": "Ontario, California, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 157,
+  "seniorGoals": 57,
+  "capsAsOf": "2026-11-28",
+  "firstSeniorCapYear": 2000,
+  "lastSeniorCapYear": 2014,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "redlands-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1988,
+    "endYear": 1998,
+    "basis": "documented",
+    "note": "Raised in Redlands, CA; Cal Heat; ODP 1997"
+   },
+   {
+    "country": "Germany",
+    "startYear": 1999,
+    "endYear": 2000,
+    "basis": "documented",
+    "note": "Signed with Bayer Leverkusen in 1999"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Cal Heat",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "cal-heat",
+    "cityId": "rancho-cucamonga-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "National residency",
+    "name": "U.S. Soccer U-17 Residency (IMG Academy)",
+    "country": "United States",
+    "system": "U.S. Soccer U-17 Residency",
+    "startYear": 1999,
+    "endYear": 1999,
+    "clubId": "us-u17-residency",
+    "cityId": "bradenton-fl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Bayer Leverkusen",
+    "country": "Germany",
+    "system": "Foreign Academy",
+    "startYear": 1999,
+    "endYear": 2000,
+    "clubId": "leverkusen",
+    "city": "Leverkusen",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Bayer Leverkusen II",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1999,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2000,
+    "endYear": 2014,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Developed in Southern California club soccer (Cal Heat) and the inaugural U-17 residency class before signing with Bayer Leverkusen at 17.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Landon Donovan (revision 1388427575)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Landon_Donovan&oldid=1388427575",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.ussoccer.com/Teams/Youth/US-Under17-Men/Residency.aspx",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.lagalaxy.com/post/2014/08/07/la-galaxy-forward-landon-donovan-retire-following-2014-season",
+    "publisher": "lagalaxy.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.fifadata.com/document/fwc/2010/PDF_BackUp_2010_06_13/FWC_2010_SquadLists.pdf",
+    "publisher": "fifadata.com",
+    "accessedDate": "2026-11-28",
+    "tier": 5
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.jockbio.com/Bios/Donovan_Landon/Donovan_bio.html",
+    "publisher": "jockbio.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://soccernet.espn.go.com/players/profile?id=19107&cc=5901",
+    "publisher": "soccernet.espn.go.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://g.sports.yahoo.com/soccer/world-cup/news/the-day-donovan-s-career-almost-ended--fbintl_ro-donovan062110.html",
+    "publisher": "g.sports.yahoo.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "clint-dempsey",
+  "name": "Clint Dempsey",
+  "nationalTeam": "USMNT",
+  "position": "Forward, midfielder",
+  "positionGroup": "FW",
+  "birthDate": "1983-03-09",
+  "birthCityId": "nacogdoches-tx",
+  "birthPlaceText": "Nacogdoches, Texas, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 141,
+  "seniorGoals": 57,
+  "capsAsOf": "2026-11-27",
+  "firstSeniorCapYear": 2004,
+  "lastSeniorCapYear": 2017,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "nacogdoches-tx",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1989,
+    "endYear": 2001,
+    "basis": "documented",
+    "note": "Grew up in Nacogdoches, TX; Dallas Texans 1998–2001"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Dallas Texans SC",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 1998,
+    "endYear": 2001,
+    "clubId": "dallas-texans",
+    "cityId": "dallas-tx",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Furman University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2001,
+    "endYear": 2003,
+    "collegeId": "furman",
+    "cityId": "greenville-sc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "New England Revolution",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2004,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2004,
+    "endYear": 2017,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Entire documented pathway in Texas youth soccer (Dallas Texans) and NCAA soccer at Furman.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Clint Dempsey (revision 1388337413)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Clint_Dempsey&oldid=1388337413",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/more-sports/2010/06/09/dempsey",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/planet-futbol/2014/11/11/usmnt-street-soccer-jurgen-klinsmann-ussf-youth-clint-dempsey-usa",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.dallasnews.com/sharedcontent/dws/spt/soccer/worldcup/stories/060806dnspocuplede.1cd47fa2.html",
+    "publisher": "dallasnews.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://soccernet.espn.go.com/columns/story?id=370300",
+    "publisher": "soccernet.espn.go.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.huffpost.com/entry/clint-dempsey-jesus_n_5526311",
+    "publisher": "huffpost.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://soccernet.espn.go.com/columns/story?id=324350",
+    "publisher": "soccernet.espn.go.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "michael-bradley",
+  "name": "Michael Bradley",
+  "nationalTeam": "USMNT",
+  "position": "Central midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1987-07-31",
+  "birthCityId": "princeton-nj",
+  "birthPlaceText": "Princeton, New Jersey, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 151,
+  "seniorGoals": 17,
+  "capsAsOf": "2026-11-24",
+  "firstSeniorCapYear": 2006,
+  "lastSeniorCapYear": 2019,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "palatine-il",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1993,
+    "endYear": 2004,
+    "basis": "documented",
+    "note": "Pennington, NJ; teenage years in Palatine, IL; U-17 Residency"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Sockers FC Chicago",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "sockers-fc",
+    "cityId": "palatine-il",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "National residency",
+    "name": "U.S. Soccer U-17 Residency (IMG Academy)",
+    "country": "United States",
+    "system": "U.S. Soccer U-17 Residency",
+    "startYear": 2002,
+    "endYear": 2004,
+    "clubId": "us-u17-residency",
+    "cityId": "bradenton-fl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "MetroStars",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2004,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2006,
+    "endYear": 2019,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Grew up in New Jersey and suburban Chicago (Sockers FC) and finished in the U.S. U-17 residency program before turning pro with the MetroStars.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Michael Bradley (soccer) (revision 1387540812)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Michael_Bradley_(soccer)&oldid=1387540812",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://pqasb.pqarchiver.com/dailyrecord/access/1728312591.html?FMT=ABS&FMTS=ABS:FT&type=current&date=Jun+24%2C+2007&author=JANE+HAVSY&pub=Daily+Record&desc=U.S.+Under-20+team+holds+off+Chile&pqatl=google",
+    "publisher": "pqasb.pqarchiver.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "tim-howard",
+  "name": "Tim Howard",
+  "nationalTeam": "USMNT",
+  "position": "Goalkeeper",
+  "positionGroup": "GK",
+  "birthDate": "1979-03-06",
+  "birthCityId": "north-brunswick-nj",
+  "birthPlaceText": "North Brunswick, New Jersey, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 121,
+  "seniorGoals": 0,
+  "capsAsOf": "2026-11-27",
+  "firstSeniorCapYear": 2002,
+  "lastSeniorCapYear": 2017,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "north-brunswick-nj",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1985,
+    "endYear": 1990,
+    "basis": "inferred",
+    "note": "Born in North Brunswick, NJ; raised by his mother; no residence abroad documented"
+   },
+   {
+    "country": "United States",
+    "startYear": 1991,
+    "endYear": 1997,
+    "basis": "documented",
+    "note": "Coached from 1991 by Tim Mulqueen; Central Jersey Cosmos 1995–97"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Central Jersey Cosmos",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 1995,
+    "endYear": 1997,
+    "clubId": "central-jersey-cosmos",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "North Jersey Imperials",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1997,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2002,
+    "endYear": 2017,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "New Jersey youth goalkeeper (Central Jersey Cosmos) who turned professional with the MetroStars.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Some formative seasons are attributed by continuity (born in the U.S., all documented stops in the U.S., no residence abroad documented)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tim Howard (revision 1388382945)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Tim_Howard&oldid=1388382945",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.co.uk/football/player/_/id/34158/tim-howard",
+    "publisher": "espn.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.nemzetisport.hu/angol_labdarugas/20050512/tim_howard/",
+    "publisher": "nemzetisport.hu",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/newyork/news/story?id=5300243",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.tsa-usa.org/news/TimHowardPSA.htm",
+    "publisher": "tsa-usa.org",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.portsmouth.co.uk/sport/football/portsmouth-fc/peter-mellor-the-big-interview-1-7087805",
+    "publisher": "portsmouth.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.oursportscentral.com/services/releases/distinguished-us-national-team-mls-coach-peter-mellor-joins-usl/n-3967492",
+    "publisher": "oursportscentral.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "brian-mcbride",
+  "name": "Brian McBride",
+  "nationalTeam": "USMNT",
+  "position": "Forward",
+  "positionGroup": "FW",
+  "birthDate": "1972-06-19",
+  "birthCityId": "arlington-heights-il",
+  "birthPlaceText": "Arlington Heights, Illinois, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 96,
+  "seniorGoals": 30,
+  "capsAsOf": "2026-11-24",
+  "firstSeniorCapYear": 1993,
+  "lastSeniorCapYear": 2006,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "arlington-heights-il",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1978,
+    "endYear": 1990,
+    "basis": "documented",
+    "note": "Arlington Heights, IL: Arlington Aces youth soccer and Buffalo Grove High School"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Arlington Aces",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "arlington-aces",
+    "cityId": "arlington-heights-il",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Buffalo Grove High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "buffalo-grove-hs",
+    "cityId": "buffalo-grove-il",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Saint Louis University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1990,
+    "endYear": 1993,
+    "collegeId": "saint-louis",
+    "cityId": "st-louis-mo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Milwaukee Rampage",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1994,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1993,
+    "endYear": 2006,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Chicago-suburb youth club and high-school product who developed further at Saint Louis University.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Brian McBride (revision 1387631713)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Brian_McBride&oldid=1387631713",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.ussoccer.com/bio/index.jsp_78450.html",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://fs.ncaa.org/Docs/stats/m_soccer_RB/2018/D1.pdf",
+    "publisher": "fs.ncaa.org",
+    "accessedDate": "2026-11-28",
+    "tier": 6
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.chicagotribune.com/2008/11/23/the-life-of-brian/",
+    "publisher": "chicagotribune.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.nscaa.com/awards-detail.php?it=I&yr=1992",
+    "publisher": "nscaa.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.nscaa.com/awards-detail.php?it=I&yr=1993",
+    "publisher": "nscaa.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.espnfc.us/video/espn-fc-tv/86/video/2486316/ask-the-ref-sporting-kcs-penalty",
+    "publisher": "espnfc.us",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "tyler-adams",
+  "name": "Tyler Adams",
+  "nationalTeam": "USMNT",
+  "position": "Defensive midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1999-02-14",
+  "birthCityId": "wappingers-falls-ny",
+  "birthPlaceText": "Wappingers Falls, New York, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 64,
+  "seniorGoals": 2,
+  "capsAsOf": "2026-11-22",
+  "firstSeniorCapYear": 2017,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "wappingers-falls-ny",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2005,
+    "endYear": 2017,
+    "basis": "documented",
+    "note": "Dutchess County, NY; New York Red Bulls Academy 2012–15"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Roy C. Ketcham High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "ketcham-hs",
+    "cityId": "wappingers-falls-ny",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "New York Red Bulls Academy",
+    "country": "United States",
+    "system": "Professional Academy",
+    "startYear": 2012,
+    "endYear": 2015,
+    "clubId": "nyrb-academy",
+    "cityId": "whippany-nj",
+    "alsoSystems": [
+     "U.S. Soccer Development Academy"
+    ],
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "New York Red Bulls II",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2015,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2017,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Development Academy-era product of the New York Red Bulls academy, commuting from the Hudson Valley.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Tyler Adams (revision 1387009712)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Tyler_Adams&oldid=1387009712",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://goredfoxes.com/sports/mens-soccer/roster/coaches/darryl-sullivan/162",
+    "publisher": "goredfoxes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nytimes.com/athletic/3900490/2022/11/16/tyler-adams-usmnt-world-cup/",
+    "publisher": "nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.poughkeepsiejournal.com/story/sports/2022/11/21/tyler-adams-in-world-cup-sparks-dutchess-ted-lasso-support/69661912007",
+    "publisher": "poughkeepsiejournal.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "weston-mckennie",
+  "name": "Weston McKennie",
+  "nationalTeam": "USMNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1998-08-28",
+  "birthCityId": "fort-lewis-wa",
+  "birthPlaceText": "Fort Lewis, Washington, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 73,
+  "seniorGoals": 13,
+  "capsAsOf": "2026-11-26",
+  "firstSeniorCapYear": 2017,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "little-elm-tx",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "Germany",
+    "startYear": 2004,
+    "endYear": 2008,
+    "basis": "documented",
+    "note": "Kaiserslautern area (father stationed at Ramstein); FC Phönix Otterbach"
+   },
+   {
+    "country": "United States",
+    "startYear": 2009,
+    "endYear": 2015,
+    "basis": "documented",
+    "note": "Little Elm, TX; FC Dallas academy 2009–16"
+   },
+   {
+    "country": "Germany",
+    "startYear": 2016,
+    "endYear": 2016,
+    "basis": "documented",
+    "note": "Schalke 04 academy from 2016"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "FC Phönix Otterbach",
+    "country": "Germany",
+    "system": "Local/Regional",
+    "startYear": 2004,
+    "endYear": 2009,
+    "clubId": "phonix-otterbach",
+    "city": "Otterbach",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "FC Dallas Academy",
+    "country": "United States",
+    "system": "Professional Academy",
+    "startYear": 2009,
+    "endYear": 2016,
+    "clubId": "fc-dallas-academy",
+    "cityId": "frisco-tx",
+    "alsoSystems": [
+     "U.S. Soccer Development Academy"
+    ],
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Schalke 04 academy",
+    "country": "Germany",
+    "system": "Foreign Academy",
+    "startYear": 2016,
+    "endYear": 2017,
+    "clubId": "schalke",
+    "city": "Gelsenkirchen",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Schalke 04",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2017,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2017,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Split pathway: began organized soccer in Germany as a child, spent seven years in the FC Dallas academy, then finished at Schalke from 18.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Sources conflict on years in Germany: infobox lists FC Phönix Otterbach 2004–2009; article text says he lived in Germany from age six to nine. Periods follow the infobox club years (weighted U.S. share 59%); with the text's dates it would be 66%, still just under the 2/3 threshold, so the result is Mixed either way."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Weston McKennie (revision 1388167562)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Weston_McKennie&oldid=1388167562",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ussoccer.com/players/m/weston-mckennie",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.bundesliga.com/en/news/Bundesliga/weston-mckennie-10-things-on-schalke-s-usa-starlet-pulisic-usmnt-463874.jsp",
+    "publisher": "bundesliga.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.virginiasports.com/sports/m-soccer/spec-rel/022516aad.html",
+    "publisher": "virginiasports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.mlssoccer.com/post/2016/09/23/how-fc-dallas-became-home-best-academy-united-states",
+    "publisher": "mlssoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 4
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/soccer/club/schalke-04/133/blog/post/3090864",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/soccer/2017/11/10/weston-mckennie-schalke-usa-world-cup-2018-pulisic",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "gio-reyna",
+  "name": "Gio Reyna",
+  "nationalTeam": "USMNT",
+  "position": "Attacking midfielder",
+  "positionGroup": "MF",
+  "birthDate": "2002-11-13",
+  "birthCityId": null,
+  "birthPlaceText": "Sunderland, England",
+  "birthCountry": "England",
+  "seniorCaps": 47,
+  "seniorGoals": 10,
+  "capsAsOf": "2026-11-18",
+  "firstSeniorCapYear": 2020,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "bedford-ny",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "England",
+    "startYear": 2002,
+    "endYear": 2006,
+    "basis": "documented",
+    "note": "Born in Sunderland while his father played there"
+   },
+   {
+    "country": "United States",
+    "startYear": 2007,
+    "endYear": 2018,
+    "basis": "documented",
+    "note": "Bedford, NY from 2007; NYCFC academy 2015–19"
+   },
+   {
+    "country": "Germany",
+    "startYear": 2019,
+    "endYear": 2020,
+    "basis": "documented",
+    "note": "Borussia Dortmund academy 2019–20"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Professional academy",
+    "name": "New York City FC Academy",
+    "country": "United States",
+    "system": "Professional Academy",
+    "startYear": 2015,
+    "endYear": 2019,
+    "clubId": "nycfc-academy",
+    "cityId": "new-york-ny",
+    "alsoSystems": [
+     "U.S. Soccer Development Academy"
+    ],
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Borussia Dortmund academy",
+    "country": "Germany",
+    "system": "Foreign Academy",
+    "startYear": 2019,
+    "endYear": 2020,
+    "clubId": "dortmund",
+    "city": "Dortmund",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2020,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Born in England but moved to New York at five; formative years in the NYCFC academy before joining Dortmund at 16.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Gio Reyna (revision 1386434921)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Gio_Reyna&oldid=1386434921",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://jr10corp.com/pages/about-jr10-corp",
+    "publisher": "jr10corp.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/soccer/soccer-transfers/story/3890386/dortmund-sign-us-youth-gio-reyna-from-nycfc",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "sergino-dest",
+  "name": "Sergiño Dest",
+  "nationalTeam": "USMNT",
+  "position": "Full-back",
+  "positionGroup": "DF",
+  "birthDate": "2000-11-03",
+  "birthCityId": null,
+  "birthPlaceText": "Almere, Netherlands",
+  "birthCountry": "Netherlands",
+  "seniorCaps": 46,
+  "seniorGoals": 3,
+  "capsAsOf": "2026-11-21",
+  "firstSeniorCapYear": 2019,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": {
+   "city": "Amsterdam",
+   "country": "Netherlands"
+  },
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "Netherlands",
+    "startYear": 2009,
+    "endYear": 2018,
+    "basis": "documented",
+    "note": "Almere City youth 2009–12; Ajax academy 2012–18"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Almere City youth",
+    "country": "Netherlands",
+    "system": "Foreign Academy",
+    "startYear": 2009,
+    "endYear": 2012,
+    "clubId": "almere-city",
+    "city": "Almere",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Ajax academy",
+    "country": "Netherlands",
+    "system": "Foreign Academy",
+    "startYear": 2012,
+    "endYear": 2018,
+    "clubId": "ajax",
+    "city": "Amsterdam",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Jong Ajax",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2018,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2019,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Born and developed in the Netherlands (Almere City, then Ajax); eligible for the U.S. through his father.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Sergiño Dest (revision 1386850751)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Sergi%C3%B1o_Dest&oldid=1386850751",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nytimes.com/athletic/3837418/2022/11/14/sergino-dest-usmnt-world-cup/",
+    "publisher": "nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.essentiallysports.com/us-sports-soccer-who-are-sergino-dests-parents-meet-his-father-and-mother/",
+    "publisher": "essentiallysports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "jermaine-jones",
+  "name": "Jermaine Jones",
+  "nationalTeam": "USMNT",
+  "position": "Defensive midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1981-11-03",
+  "birthCityId": null,
+  "birthPlaceText": "Frankfurt, West Germany",
+  "birthCountry": "Germany",
+  "seniorCaps": 69,
+  "seniorGoals": 4,
+  "capsAsOf": "2026-11-21",
+  "firstSeniorCapYear": 2010,
+  "lastSeniorCapYear": 2017,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": {
+   "city": "Frankfurt",
+   "country": "Germany"
+  },
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "Germany",
+    "startYear": 1988,
+    "endYear": 1999,
+    "basis": "documented",
+    "note": "Frankfurt-Bonames; SV Bonames from 1988, Eintracht Frankfurt 1995–99"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "SV Bonames",
+    "country": "Germany",
+    "system": "Local/Regional",
+    "startYear": 1988,
+    "endYear": 1994,
+    "clubId": "sv-bonames",
+    "city": "Frankfurt",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "FV Bad Vilbel",
+    "country": "Germany",
+    "system": "Local/Regional",
+    "startYear": 1994,
+    "endYear": 1995,
+    "clubId": "fv-bad-vilbel",
+    "city": "Bad Vilbel",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Eintracht Frankfurt academy",
+    "country": "Germany",
+    "system": "Foreign Academy",
+    "startYear": 1995,
+    "endYear": 1999,
+    "clubId": "eintracht-frankfurt",
+    "city": "Frankfurt",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Eintracht Frankfurt II",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1999,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2010,
+    "endYear": 2017,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Developed in Frankfurt youth soccer and Eintracht Frankfurt's academy; early-childhood U.S. residence predates organized youth soccer.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Lived in Chicago and Greenwood, Mississippi as a young child (ages not stated) before returning to Germany."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jermaine Jones (revision 1386955283)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Jermaine_Jones&oldid=1386955283",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://goal.blogs.nytimes.com/2009/06/14/jermaine-jones-comes-looking-for-america/",
+    "publisher": "goal.blogs.nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "fabian-johnson",
+  "name": "Fabian Johnson",
+  "nationalTeam": "USMNT",
+  "position": "Full-back, wide midfielder",
+  "positionGroup": "DF",
+  "birthDate": "1987-12-11",
+  "birthCityId": null,
+  "birthPlaceText": "Munich, West Germany",
+  "birthCountry": "Germany",
+  "seniorCaps": 57,
+  "seniorGoals": 2,
+  "capsAsOf": "2026-11-20",
+  "firstSeniorCapYear": 2011,
+  "lastSeniorCapYear": 2017,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": {
+   "city": "Munich",
+   "country": "Germany"
+  },
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "Germany",
+    "startYear": 1991,
+    "endYear": 2006,
+    "basis": "documented",
+    "note": "Sportfreunde München 1991–96; 1860 Munich academy 1996–2006"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Sportfreunde München",
+    "country": "Germany",
+    "system": "Local/Regional",
+    "startYear": 1991,
+    "endYear": 1996,
+    "clubId": "sportfreunde-munchen",
+    "city": "Munich",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "1860 Munich academy",
+    "country": "Germany",
+    "system": "Foreign Academy",
+    "startYear": 1996,
+    "endYear": 2006,
+    "clubId": "1860-munich",
+    "city": "Munich",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "1860 Munich II",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2004,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2011,
+    "endYear": 2017,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Munich-born and developed entirely in German youth soccer, chiefly the 1860 Munich academy.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Fabian Johnson (revision 1386839128)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Fabian_Johnson&oldid=1386839128",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   }
+  ]
+ },
+ {
+  "id": "yunus-musah",
+  "name": "Yunus Musah",
+  "nationalTeam": "USMNT",
+  "position": "Midfielder, wing-back",
+  "positionGroup": "MF",
+  "birthDate": "2002-11-29",
+  "birthCityId": null,
+  "birthPlaceText": "The Bronx, New York, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 50,
+  "seniorGoals": 1,
+  "capsAsOf": "2026-11-26",
+  "firstSeniorCapYear": 2020,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": {
+   "city": "London",
+   "country": "England"
+  },
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "Italy",
+    "startYear": 2008,
+    "endYear": 2011,
+    "basis": "documented",
+    "note": "Castelfranco Veneto (Giorgione)"
+   },
+   {
+    "country": "England",
+    "startYear": 2012,
+    "endYear": 2018,
+    "basis": "documented",
+    "note": "Moved to London at nine; Arsenal academy 2012–19"
+   },
+   {
+    "country": "Spain",
+    "startYear": 2019,
+    "endYear": 2020,
+    "basis": "documented",
+    "note": "Valencia academy 2019"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Giorgione Calcio 2000",
+    "country": "Italy",
+    "system": "Local/Regional",
+    "startYear": 2008,
+    "endYear": 2012,
+    "clubId": "giorgione",
+    "city": "Castelfranco Veneto",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Arsenal academy",
+    "country": "England",
+    "system": "Foreign Academy",
+    "startYear": 2012,
+    "endYear": 2019,
+    "clubId": "arsenal",
+    "city": "London",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Valencia academy",
+    "country": "Spain",
+    "system": "Foreign Academy",
+    "startYear": 2019,
+    "endYear": 2019,
+    "clubId": "valencia",
+    "city": "Valencia",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Valencia B",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2019,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2020,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Born in New York during a family visit but raised in Italy and England; developed in Arsenal's academy.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Yunus Musah (revision 1388140981)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Yunus_Musah&oldid=1388140981",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/soccer/2020/11/04/yunus-musah-usmnt-camp-valencia-england-ghana-italy-berhalter",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://storiedieccellenza.it/yunus-una-bella-favola-che-diviene-realta-dal-giorgione-al-valencia-passando-per-arsenal-e-nazionale-inglese/",
+    "publisher": "storiedieccellenza.it",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://breakingthelines.com/player-analysis/player-analysis-yunus-musah/",
+    "publisher": "breakingthelines.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://eastbury.bardaglea.org.uk/News/Copa-America-Yunus-Musah/",
+    "publisher": "eastbury.bardaglea.org.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.lasprovincias.es/valenciacf/talento-ingles-enamoro-20200830184754-nt.html",
+    "publisher": "lasprovincias.es",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.bbc.co.uk/sounds/play/p0djj611",
+    "publisher": "bbc.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "timothy-weah",
+  "name": "Timothy Weah",
+  "nationalTeam": "USMNT",
+  "position": "Winger, right-back, right wing-back",
+  "positionGroup": "FW",
+  "birthDate": "2000-02-22",
+  "birthCityId": null,
+  "birthPlaceText": "Brooklyn, New York, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 53,
+  "seniorGoals": 7,
+  "capsAsOf": "2026-11-23",
+  "firstSeniorCapYear": 2018,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "new-york-ny",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2006,
+    "endYear": 2009,
+    "basis": "inferred",
+    "note": "Florida (West Pines United; start year not stated)"
+   },
+   {
+    "country": "United States",
+    "startYear": 2010,
+    "endYear": 2013,
+    "basis": "documented",
+    "note": "Queens, NY: BW Gottschee 2010–13, New York Red Bulls Academy 2013–14"
+   },
+   {
+    "country": "France",
+    "startYear": 2014,
+    "endYear": 2018,
+    "basis": "documented",
+    "note": "Paris Saint-Germain academy from 2014"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "West Pines United",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": 2010,
+    "clubId": "west-pines-united",
+    "cityId": "pembroke-pines-fl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "BW Gottschee",
+    "country": "United States",
+    "system": "U.S. Soccer Development Academy",
+    "startYear": 2010,
+    "endYear": 2013,
+    "clubId": "bw-gottschee",
+    "cityId": "new-york-ny",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "New York Red Bulls Academy",
+    "country": "United States",
+    "system": "Professional Academy",
+    "startYear": 2013,
+    "endYear": 2014,
+    "clubId": "nyrb-academy",
+    "cityId": "whippany-nj",
+    "alsoSystems": [
+     "U.S. Soccer Development Academy"
+    ],
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Paris Saint-Germain academy",
+    "country": "France",
+    "system": "Foreign Academy",
+    "startYear": 2014,
+    "endYear": 2017,
+    "clubId": "psg",
+    "city": "Paris",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Paris Saint-Germain B",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2017,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2018,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "U.S. youth soccer in Florida and New York (Development Academy) through 13, then five formative years in Paris Saint-Germain's academy.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Some formative seasons are attributed by continuity (born in the U.S., all documented stops in the U.S., no residence abroad documented)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Timothy Weah (revision 1387213374)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Timothy_Weah&oldid=1387213374",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.socceramerica.com/publications/article/63306/george-weahs-son-progresses-in-us-national-team.html",
+    "publisher": "socceramerica.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://en.espn.co.uk/football/sport/story/199844.html",
+    "publisher": "en.espn.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.espn.com/soccer/paris-saint-germain/story/3152626/psg-sign-timothy-weahson-of-former-ballon-dor-winnerto-first-pro-contract",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.uefa.com/uefayouthleague/news/0253-0d04680ba70e-34fa1b8e2006-1000--hat-trick-for-weah-as-paris-score-eight/",
+    "publisher": "uefa.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.si.com/planet-futbol/2017/07/03/timothy-weah-george-psg-contract",
+    "publisher": "si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.espn.com/soccer/club/paris-saint-germain/160/blog/post/3152694/big-things-expected-of-timothy-weah-at-psg-and-by-the-united-states",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "deandre-yedlin",
+  "name": "DeAndre Yedlin",
+  "nationalTeam": "USMNT",
+  "position": "Right-back",
+  "positionGroup": "DF",
+  "birthDate": "1993-07-09",
+  "birthCityId": "seattle-wa",
+  "birthPlaceText": "Seattle, Washington, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 81,
+  "seniorGoals": 0,
+  "capsAsOf": "2026-11-25",
+  "firstSeniorCapYear": 2014,
+  "lastSeniorCapYear": 2023,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "seattle-wa",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1999,
+    "endYear": 2011,
+    "basis": "documented",
+    "note": "Born and raised in Seattle"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Emerald City FC",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2004,
+    "endYear": 2006,
+    "clubId": "emerald-city-fc",
+    "cityId": "seattle-wa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Northwest Nationals",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2006,
+    "endYear": 2008,
+    "clubId": "northwest-nationals",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Crossfire Premier",
+    "country": "United States",
+    "system": "U.S. Soccer Development Academy",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "crossfire-premier",
+    "cityId": "redmond-wa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "O'Dea High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 2007,
+    "endYear": 2011,
+    "clubId": "odea-hs",
+    "cityId": "seattle-wa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Seattle Sounders FC Academy",
+    "country": "United States",
+    "system": "Professional Academy",
+    "startYear": 2010,
+    "endYear": 2011,
+    "clubId": "sounders-academy",
+    "cityId": "seattle-wa",
+    "alsoSystems": [
+     "U.S. Soccer Development Academy"
+    ],
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Akron",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2011,
+    "endYear": 2012,
+    "collegeId": "akron",
+    "cityId": "akron-oh",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Seattle Sounders FC U-23",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2012,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2014,
+    "endYear": 2023,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Seattle-area club, Development Academy and Sounders academy product who played two NCAA seasons at Akron.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Infobox youth rows are internally inconsistent (Crossfire Premier listed 2004–2006 and an unlabeled 'New York' row 2008–2010); Crossfire years left blank pending review."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: DeAndre Yedlin (revision 1387853322)",
+    "url": "https://en.wikipedia.org/w/index.php?title=DeAndre_Yedlin&oldid=1387853322",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.gozips.com/sports/msoc/2011-12/releases/205087402_1",
+    "publisher": "gozips.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.gozips.com/sports/msoc/2011-12/releases/20110928rccqbi",
+    "publisher": "gozips.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.washingtonyouthsoccer.org/washington_youth_soccer_alum_deandre_yedlin_signs_pro_contract_with_sounders_fc/",
+    "publisher": "washingtonyouthsoccer.org",
+    "accessedDate": "2026-11-28",
+    "tier": 9
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://jweekly.com/2014/09/05/celebrity-jews-09-05-14/",
+    "publisher": "jweekly.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.soundersu23.com/home/636607.html",
+    "publisher": "soundersu23.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.soundersfc.com/news/articles/2013/01-january/yedlin-press-release.aspx",
+    "publisher": "soundersfc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "matt-turner",
+  "name": "Matt Turner",
+  "nationalTeam": "USMNT",
+  "position": "Goalkeeper",
+  "positionGroup": "GK",
+  "birthDate": "1994-06-24",
+  "birthCityId": "park-ridge-nj",
+  "birthPlaceText": "Park Ridge, New Jersey, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 55,
+  "seniorGoals": 0,
+  "capsAsOf": "2026-11-21",
+  "firstSeniorCapYear": 2021,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "park-ridge-nj",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2000,
+    "endYear": 2012,
+    "basis": "documented",
+    "note": "Native of Park Ridge, NJ; did not play soccer until 14"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Saint Joseph Regional High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "st-joseph-regional-hs",
+    "cityId": "montvale-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Fairfield University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2012,
+    "endYear": 2015,
+    "collegeId": "fairfield",
+    "cityId": "fairfield-ct",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Jersey Express",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2014,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2021,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Late starter (14) who developed through New Jersey high-school soccer and four NCAA seasons at Fairfield.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Matt Turner (soccer) (revision 1386987238)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Matt_Turner_(soccer)&oldid=1386987238",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.fairfieldstags.com/ViewArticle.dbml?SPSID=810598&SPID=137707&DB_LANG=C&DB_OEM_ID=32500&ATCLID=210772220",
+    "publisher": "fairfieldstags.com",
+    "accessedDate": "2026-11-28",
+    "tier": 3
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.northjersey.com/story/sports/soccer/2016/03/05/soccer-former-st-joseph-star-matt-turner-signs-with-mls-team/94532368/",
+    "publisher": "northjersey.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nytimes.com/athletic/3342477/2022/05/31/matt-turner-usmnt-arsenal/",
+    "publisher": "nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.uslleaguetwo.com/news_article/show/1248356",
+    "publisher": "uslleaguetwo.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "antonee-robinson",
+  "name": "Antonee Robinson",
+  "nationalTeam": "USMNT",
+  "position": "Left-back",
+  "positionGroup": "DF",
+  "birthDate": "1997-08-08",
+  "birthCityId": null,
+  "birthPlaceText": "Milton Keynes, England",
+  "birthCountry": "England",
+  "seniorCaps": 64,
+  "seniorGoals": 5,
+  "capsAsOf": "2026-11-18",
+  "firstSeniorCapYear": 2018,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": {
+   "city": "Liverpool",
+   "country": "England"
+  },
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "England",
+    "startYear": 2003,
+    "endYear": 2015,
+    "basis": "documented",
+    "note": "Raised in Liverpool; Everton academy 2008–15"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Professional academy",
+    "name": "Everton academy",
+    "country": "England",
+    "system": "Foreign Academy",
+    "startYear": 2008,
+    "endYear": 2015,
+    "clubId": "everton",
+    "city": "Liverpool",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Everton",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2015,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2018,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Born in England and raised in Liverpool; developed in Everton's academy. Eligible through his U.S.-citizen father.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Antonee Robinson (revision 1386355495)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Antonee_Robinson&oldid=1386355495",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://ussoccer.com/players/r/antonee-robinson",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://ussoccer.com/stories/2018/03/get-to-know-mnt-defender-antonee-robinson",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://soka54.com/players/antonee-robinson/",
+    "publisher": "soka54.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://onefootball.com/en/news/fulham-fullback-antonee-robinson-why-i-committed-to-usa-32669323",
+    "publisher": "onefootball.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c4gx1xxg7x1o",
+    "publisher": "bbc.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "jozy-altidore",
+  "name": "Jozy Altidore",
+  "nationalTeam": "USMNT",
+  "position": "Striker",
+  "positionGroup": "FW",
+  "birthDate": "1989-11-06",
+  "birthCityId": "livingston-nj",
+  "birthPlaceText": "Livingston, New Jersey, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 115,
+  "seniorGoals": 42,
+  "capsAsOf": "2026-11-21",
+  "firstSeniorCapYear": 2007,
+  "lastSeniorCapYear": 2019,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "boca-raton-fl",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1995,
+    "endYear": 2006,
+    "basis": "documented",
+    "note": "Raised predominantly in Boca Raton, FL"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Boca Raton Juniors Soccer Club",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "boca-juniors-sc",
+    "cityId": "boca-raton-fl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "National residency",
+    "name": "U.S. Soccer U-17 Residency (IMG Academy)",
+    "country": "United States",
+    "system": "U.S. Soccer U-17 Residency",
+    "startYear": 2004,
+    "endYear": 2006,
+    "clubId": "us-u17-residency",
+    "cityId": "bradenton-fl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "New York Red Bulls",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2006,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2007,
+    "endYear": 2019,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "South Florida youth clubs and the U-17 residency at IMG before signing with the MetroStars.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Jozy Altidore (revision 1386962163)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Jozy_Altidore&oldid=1386962163",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.goal.com/en-us/news/588/gold-cup/2015/07/12/13532182/altidore-affirms-love-for-usa-as-he-explains-controversialz",
+    "publisher": "goal.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.starsandstripesfc.com/2015/7/13/8947927/jozy-altidore-reveals-cover-heart-national-anthem",
+    "publisher": "starsandstripesfc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.parade.com/articles/editions/2006/edition_05-28-2006/Soccer",
+    "publisher": "parade.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "brad-friedel",
+  "name": "Brad Friedel",
+  "nationalTeam": "USMNT",
+  "position": "Goalkeeper",
+  "positionGroup": "GK",
+  "birthDate": "1971-05-18",
+  "birthCityId": "lakewood-oh",
+  "birthPlaceText": "Lakewood, Ohio, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 82,
+  "seniorGoals": 0,
+  "capsAsOf": "2026-11-20",
+  "firstSeniorCapYear": 1992,
+  "lastSeniorCapYear": 2004,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "bay-village-oh",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1977,
+    "endYear": 1989,
+    "basis": "documented",
+    "note": "Grew up in Bay Village, OH; Bay High School (graduated 1989)"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Bay High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 1989,
+    "clubId": "bay-hs",
+    "cityId": "bay-village-oh",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "UCLA",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1990,
+    "endYear": 1993,
+    "collegeId": "ucla",
+    "cityId": "los-angeles-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Brøndby",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1995,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1992,
+    "endYear": 2004,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Ohio high-school multi-sport athlete who developed as a goalkeeper at UCLA.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Brad Friedel (revision 1386696790)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Brad_Friedel&oldid=1386696790",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.soccertimes.com/usteams/roster/men/friedel.htm",
+    "publisher": "soccertimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://bayhighathletichof.com/baypdfs/HOFFriedel.pdf",
+    "publisher": "bayhighathletichof.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "kasey-keller",
+  "name": "Kasey Keller",
+  "nationalTeam": "USMNT",
+  "position": "Goalkeeper",
+  "positionGroup": "GK",
+  "birthDate": "1969-11-29",
+  "birthCityId": "olympia-wa",
+  "birthPlaceText": "Olympia, Washington, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 102,
+  "seniorGoals": 0,
+  "capsAsOf": "2026-11-14",
+  "firstSeniorCapYear": 1990,
+  "lastSeniorCapYear": 2007,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "lacey-wa",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1975,
+    "endYear": 1987,
+    "basis": "inferred",
+    "note": "Born in Olympia, WA; high school at North Thurston (Lacey); no residence abroad documented"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "North Thurston High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "north-thurston-hs",
+    "cityId": "lacey-wa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Portland",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1988,
+    "endYear": 1991,
+    "collegeId": "portland",
+    "cityId": "portland-or",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Portland Timbers",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1989,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1990,
+    "endYear": 2007,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "South Puget Sound high-school goalkeeper who developed at the University of Portland.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Some formative seasons are attributed by continuity (born in the U.S., all documented stops in the U.S., no residence abroad documented)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Kasey Keller (revision 1385577207)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Kasey_Keller&oldid=1385577207",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.theolympian.com/sports/high-school/article25291837.html",
+    "publisher": "theolympian.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.seattletimes.com/pacific-nw-magazine/was-kasey-keller-played-a-key-role-in-soccers-american-popularity-today/",
+    "publisher": "seattletimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://vault.si.com/vault/1998/05/18/in-good-hands-toughened-by-his-seven-years-as-goalkeeper-in-england-unflappable-kasey-keller-holds-the-fate-of-the-us-soccer-team",
+    "publisher": "vault.si.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://news.bbc.co.uk/sport2/hi/football/teams/t/tottenham_hotspur/1488809.stm",
+    "publisher": "news.bbc.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://news.bbc.co.uk/sport2/hi/football/teams/s/southampton/4006615.stm",
+    "publisher": "news.bbc.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.hausdonk.de",
+    "publisher": "hausdonk.de",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "claudio-reyna",
+  "name": "Claudio Reyna",
+  "nationalTeam": "USMNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1973-07-20",
+  "birthCityId": "livingston-nj",
+  "birthPlaceText": "Livingston, New Jersey, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 112,
+  "seniorGoals": 8,
+  "capsAsOf": "2026-10-22",
+  "firstSeniorCapYear": 1994,
+  "lastSeniorCapYear": 2006,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "springfield-nj",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1979,
+    "endYear": 1991,
+    "basis": "documented",
+    "note": "Family settled in Springfield Township, NJ; Jonathan Dayton HS, St. Benedict's Prep"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Jonathan Dayton High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 1987,
+    "endYear": 1987,
+    "clubId": "jonathan-dayton-hs",
+    "cityId": "springfield-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Saint Benedict's Preparatory School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 1988,
+    "endYear": 1991,
+    "clubId": "st-benedicts-prep",
+    "cityId": "newark-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Virginia",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1991,
+    "endYear": 1993,
+    "collegeId": "virginia",
+    "cityId": "charlottesville-va",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Bayer 04 Leverkusen",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1994,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1994,
+    "endYear": 2006,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Northern New Jersey high-school product (St. Benedict's) who developed at Virginia.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Claudio Reyna (revision 1381390725)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Claudio_Reyna&oldid=1381390725",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://pqasb.pqarchiver.com/newsday/access/101696128.html?dids=101696128:101696128&FMT=ABS&FMTS=ABS:FT&type=current&date=Jan+16%2C+1994&author=By+Jerry+Trecker.+SPECIAL+TO+NEWSDAY&pub=Newsday+(Combined+editions)&desc=WORLD+CUP+%2794+Making+A+Quick+Point+Newcomers%2C+one+local%2C+help+USA+over+Norway&pqatl=google",
+    "publisher": "pqasb.pqarchiver.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "alexi-lalas",
+  "name": "Alexi Lalas",
+  "nationalTeam": "USMNT",
+  "position": "Center-back",
+  "positionGroup": "DF",
+  "birthDate": "1970-06-01",
+  "birthCityId": "birmingham-mi",
+  "birthPlaceText": "Birmingham, Michigan, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 96,
+  "seniorGoals": 10,
+  "capsAsOf": "2026-11-01",
+  "firstSeniorCapYear": 1991,
+  "lastSeniorCapYear": 1998,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [],
+  "timeline": [
+   {
+    "stage": "College",
+    "name": "Rutgers University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1988,
+    "endYear": 1991,
+    "collegeId": "rutgers",
+    "cityId": "new-brunswick-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Padova",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1994,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1991,
+    "endYear": 1998,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Born in Birmingham, Michigan. The gathered sources document no youth club or high-school stop before Rutgers, so the formative pathway cannot be reconstructed.",
+  "classificationOverride": null,
+  "confidence": "Low",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Alexi Lalas (revision 1383155280)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Alexi_Lalas&oldid=1383155280",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://scarletknights.com/soccer-men/history/history.asp",
+    "publisher": "scarletknights.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.soccertimes.com/usteams/roster/men/lalas.htm",
+    "publisher": "soccertimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.nj.com/rutgers/index.ssf/2014/05/alexi_lalas_returns_to_rutgers_for_unfinished_business_his_college_degree_politi.html",
+    "publisher": "nj.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.arsenal.com/usa/news/features/lalas-in-london",
+    "publisher": "arsenal.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://90soccer.com/the-marquee-players-of-the-1996-mls-season/",
+    "publisher": "90soccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://newengland-mp7static.mlsdigital.net/elfinderimages/media/ClubHistory_CoachandPlayerRegistry.pdf",
+    "publisher": "newengland-mp7static.mlsdigital.net",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "eric-wynalda",
+  "name": "Eric Wynalda",
+  "nationalTeam": "USMNT",
+  "position": "Forward",
+  "positionGroup": "FW",
+  "birthDate": "1969-06-09",
+  "birthCityId": "fullerton-ca",
+  "birthPlaceText": "Fullerton, California, US",
+  "birthCountry": "United States",
+  "seniorCaps": 106,
+  "seniorGoals": 34,
+  "capsAsOf": "2026-11-19",
+  "firstSeniorCapYear": 1990,
+  "lastSeniorCapYear": 2000,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "westlake-village-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1975,
+    "endYear": 1987,
+    "basis": "documented",
+    "note": "Grew up in Westlake Village, CA (AYSO Westlake Wolves, Westlake HS)"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "AYSO (Westlake Village)",
+    "country": "United States",
+    "system": "AYSO",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "westlake-ayso",
+    "cityId": "westlake-village-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Westlake High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "westlake-hs",
+    "cityId": "westlake-village-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "San Diego State University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1987,
+    "endYear": 1989,
+    "collegeId": "san-diego-state",
+    "cityId": "san-diego-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "San Diego Nomads",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1988,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1990,
+    "endYear": 2000,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "AYSO and Westlake High School product who developed further at San Diego State.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Eric Wynalda (revision 1386522059)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Eric_Wynalda&oldid=1386522059",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://a-leaguearchive.tripod.com/",
+    "publisher": "a-leaguearchive.tripod.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "cobi-jones",
+  "name": "Cobi Jones",
+  "nationalTeam": "USMNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1970-06-16",
+  "birthCityId": "detroit-mi",
+  "birthPlaceText": "Detroit, Michigan, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 164,
+  "seniorGoals": 15,
+  "capsAsOf": "2026-10-22",
+  "firstSeniorCapYear": 1992,
+  "lastSeniorCapYear": 2004,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "westlake-village-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1976,
+    "endYear": 1988,
+    "basis": "documented",
+    "note": "AYSO from age 5 in Westlake Village; Westlake HS"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "AYSO (Westlake Village)",
+    "country": "United States",
+    "system": "AYSO",
+    "startYear": 1975,
+    "endYear": null,
+    "clubId": "westlake-ayso",
+    "cityId": "westlake-village-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Westlake High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 1985,
+    "endYear": 1988,
+    "clubId": "westlake-hs",
+    "cityId": "westlake-village-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "UCLA",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1988,
+    "endYear": 1991,
+    "collegeId": "ucla",
+    "cityId": "los-angeles-ca",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Coventry City",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1994,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1992,
+    "endYear": 2004,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "AYSO and Westlake High School product who walked on at UCLA.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Cobi Jones (revision 1381390832)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Cobi_Jones&oldid=1381390832",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.ayso.org/news/11-03-29/AYSO_Alum_Cobi_Jones_Elected_to_National_Soccer_Hall_of_Fame.aspx",
+    "publisher": "ayso.org",
+    "accessedDate": "2026-11-28",
+    "tier": 9
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.lambdachi.org/about.aspx?id=1486",
+    "publisher": "lambdachi.org",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "damarcus-beasley",
+  "name": "DaMarcus Beasley",
+  "nationalTeam": "USMNT",
+  "position": "Winger, left-wing back",
+  "positionGroup": "FW",
+  "birthDate": "1982-05-24",
+  "birthCityId": "fort-wayne-in",
+  "birthPlaceText": "Fort Wayne, Indiana, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 126,
+  "seniorGoals": 17,
+  "capsAsOf": "2026-11-18",
+  "firstSeniorCapYear": 2001,
+  "lastSeniorCapYear": 2017,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "fort-wayne-in",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1988,
+    "endYear": 2000,
+    "basis": "documented",
+    "note": "Fort Wayne, IN; U-17 Residency 1998–99"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "South Side High School (Fort Wayne)",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 1996,
+    "endYear": 1997,
+    "clubId": "south-side-hs-fw",
+    "cityId": "fort-wayne-in",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "National residency",
+    "name": "U.S. Soccer U-17 Residency (IMG Academy)",
+    "country": "United States",
+    "system": "U.S. Soccer U-17 Residency",
+    "startYear": 1998,
+    "endYear": 1999,
+    "clubId": "us-u17-residency",
+    "cityId": "bradenton-fl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "LA Galaxy",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1999,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2001,
+    "endYear": 2017,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Indiana high-school player who finished in the U-17 residency program before signing with MLS.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: DaMarcus Beasley (revision 1386454155)",
+    "url": "https://en.wikipedia.org/w/index.php?title=DaMarcus_Beasley&oldid=1386454155",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.indystar.com/story/sports/2013/12/17/the-best-hoosier-athlete-youve-never-heard-of/4071491/",
+    "publisher": "indystar.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.espn.com/soccer/news/2000/0206/340511.html",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.dailyecho.co.uk/news/5571343.Beasley_angered_by_MLS_decision/",
+    "publisher": "dailyecho.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://soccernet.espn.go.com/print?id=305420&type=story&cc=5901",
+    "publisher": "soccernet.espn.go.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://vault.sportsillustrated.cnn.com/vault/article/magazine/MAG1111451/index.htm",
+    "publisher": "vault.sportsillustrated.cnn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.soccertimes.com/americans/2006/apr21.htm",
+    "publisher": "soccertimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "tab-ramos",
+  "name": "Tab Ramos",
+  "nationalTeam": "USMNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1966-09-21",
+  "birthCityId": null,
+  "birthPlaceText": "Montevideo, Uruguay",
+  "birthCountry": "Uruguay",
+  "seniorCaps": 81,
+  "seniorGoals": 8,
+  "capsAsOf": "2026-11-07",
+  "firstSeniorCapYear": 1988,
+  "lastSeniorCapYear": 2000,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "kearny-nj",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "Uruguay",
+    "startYear": 1972,
+    "endYear": 1976,
+    "basis": "documented",
+    "note": "Montevideo (Union Vecinal youth club)"
+   },
+   {
+    "country": "United States",
+    "startYear": 1977,
+    "endYear": 1984,
+    "basis": "documented",
+    "note": "Immigrated at 11; Harrison/Kearny, NJ; St. Benedict's Prep; Thistle FC"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Union Vecinal youth club",
+    "country": "Uruguay",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "union-vecinal",
+    "city": "Montevideo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Thistle FC",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "thistle-fc",
+    "cityId": "kearny-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Saint Benedict's Preparatory School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "st-benedicts-prep",
+    "cityId": "newark-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "NC State University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1984,
+    "endYear": 1987,
+    "collegeId": "nc-state",
+    "cityId": "raleigh-nc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "New Jersey Eagles",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1988,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1988,
+    "endYear": 2000,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Born in Uruguay and played youth soccer in Montevideo until 11; spent the elite-development teenage years in New Jersey youth and high-school soccer before NC State.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Borderline case: weighted U.S. share 69% (threshold 67%). Move year computed as birth year + 11 from 'immigrated when he was 11'."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Tab Ramos (revision 1384240656)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Tab_Ramos&oldid=1384240656",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.ussoccer.com/stories/2014/03/17/13/37/tab-ramos-from-uruguay-to-spain-and-everywhere-in-between",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nytimes.com/1996/08/18/nyregion/doing-a-star-turn-for-the-home-team-at-last.html",
+    "publisher": "nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "thomas-dooley",
+  "name": "Thomas Dooley",
+  "nationalTeam": "USMNT",
+  "position": "Defensive midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1961-05-12",
+  "birthCityId": null,
+  "birthPlaceText": "Bechhofen, West Germany",
+  "birthCountry": "Germany",
+  "seniorCaps": 81,
+  "seniorGoals": 7,
+  "capsAsOf": "2026-11-23",
+  "firstSeniorCapYear": 1992,
+  "lastSeniorCapYear": 1999,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": {
+   "city": "Bechhofen",
+   "country": "Germany"
+  },
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "Germany",
+    "startYear": 1967,
+    "endYear": 1978,
+    "basis": "inferred",
+    "note": "Born in Bechhofen; first club TuS Eintracht Bechhofen (start year not stated)"
+   },
+   {
+    "country": "Germany",
+    "startYear": 1979,
+    "endYear": 1981,
+    "basis": "documented",
+    "note": "TuS Landstuhl 1979–81"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "TuS Eintracht 1912 Bechhofen",
+    "country": "Germany",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": 1979,
+    "clubId": "eintracht-bechhofen",
+    "city": "Bechhofen",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "TuS Landstuhl",
+    "country": "Germany",
+    "system": "Local/Regional",
+    "startYear": 1979,
+    "endYear": 1981,
+    "clubId": "tus-landstuhl",
+    "city": "Landstuhl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "FK Pirmasens",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1981,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1992,
+    "endYear": 1999,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Born and developed in West Germany; eligible for the U.S. through his father.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Some formative seasons are attributed by continuity (born in the U.S., all documented stops in the U.S., no residence abroad documented)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Thomas Dooley (revision 1387384730)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Thomas_Dooley&oldid=1387384730",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://americansoccernow.com/articles/thomas-dooley-takes-over-philippines-national-team",
+    "publisher": "americansoccernow.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "earnie-stewart",
+  "name": "Earnie Stewart",
+  "nationalTeam": "USMNT",
+  "position": "Forward, midfielder",
+  "positionGroup": "FW",
+  "birthDate": "1969-03-28",
+  "birthCityId": null,
+  "birthPlaceText": "Veghel, Netherlands",
+  "birthCountry": "Netherlands",
+  "seniorCaps": 101,
+  "seniorGoals": 17,
+  "capsAsOf": "2026-11-17",
+  "firstSeniorCapYear": 1990,
+  "lastSeniorCapYear": 2004,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": {
+   "city": "Uden",
+   "country": "Netherlands"
+  },
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "Netherlands",
+    "startYear": 1975,
+    "endYear": 1988,
+    "basis": "documented",
+    "note": "Grew up in Uden; UDI '19 1980–87; VVV-Venlo 1987–88"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "UDI '19",
+    "country": "Netherlands",
+    "system": "Local/Regional",
+    "startYear": 1980,
+    "endYear": 1987,
+    "clubId": "udi-19",
+    "city": "Uden",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "VVV-Venlo academy",
+    "country": "Netherlands",
+    "system": "Foreign Academy",
+    "startYear": 1987,
+    "endYear": 1988,
+    "clubId": "vvv-venlo",
+    "city": "Venlo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "VVV-Venlo",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 1988,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 1990,
+    "endYear": 2004,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Raised and developed in the Netherlands; eligible through his U.S. Air Force father.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Earnie Stewart (revision 1386249814)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Earnie_Stewart&oldid=1386249814",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   }
+  ]
+ },
+ {
+  "id": "folarin-balogun",
+  "name": "Folarin Balogun",
+  "nationalTeam": "USMNT",
+  "position": "Striker",
+  "positionGroup": "FW",
+  "birthDate": "2001-07-03",
+  "birthCityId": null,
+  "birthPlaceText": "Brooklyn, New York, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 33,
+  "seniorGoals": 13,
+  "capsAsOf": "2026-11-26",
+  "firstSeniorCapYear": 2023,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": {
+   "city": "London",
+   "country": "England"
+  },
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "England",
+    "startYear": 2007,
+    "endYear": 2020,
+    "basis": "documented",
+    "note": "Grew up in London; Arsenal academy 2008–20"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Aldersbrook",
+    "country": "England",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "aldersbrook",
+    "city": "London",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Arsenal academy",
+    "country": "England",
+    "system": "Foreign Academy",
+    "startYear": 2008,
+    "endYear": 2020,
+    "clubId": "arsenal",
+    "city": "London",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Arsenal",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2020,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2023,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Born in New York during a family trip but raised in London from two months old; Arsenal academy product.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Folarin Balogun (revision 1388174700)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Folarin_Balogun&oldid=1388174700",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://ussoccer.com/players/b/folarin-balogun",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.asmonaco.com/en/need-to-know-folarin-balogun/",
+    "publisher": "asmonaco.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.telegraph.co.uk/football/2026/06/13/usmnt-vs-paraguay-world-cup-2026-live-score-latest-updates/",
+    "publisher": "telegraph.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://metro.co.uk/2020/10/30/mikel-arteta-sends-message-to-arsenal-contract-rebel-folarin-balogun-13505305/",
+    "publisher": "metro.co.uk",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/soccer/arsenal/story/3605487/us-under-18s-call-up-promising-arsenal-prospect-folarin-balogun",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/soccer/story/_/id/38640119/folarin-balogun-usmnt-monaco-arsenal-reims",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "ricardo-pepi",
+  "name": "Ricardo Pepi",
+  "nationalTeam": "USMNT",
+  "position": "Striker",
+  "positionGroup": "FW",
+  "birthDate": "2003-01-09",
+  "birthCityId": "el-paso-tx",
+  "birthPlaceText": "El Paso, Texas, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 42,
+  "seniorGoals": 13,
+  "capsAsOf": "2026-11-18",
+  "firstSeniorCapYear": 2021,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "san-elizario-tx",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2009,
+    "endYear": 2019,
+    "basis": "documented",
+    "note": "Raised in San Elizario, TX; El Paso youth soccer; FC Dallas academy 2016–19"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "El Paso youth club (coached by his father; later FC Dallas-affiliated)",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": 2016,
+    "clubId": "pepi-el-paso-club",
+    "cityId": "el-paso-tx",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "FC Dallas Academy",
+    "country": "United States",
+    "system": "Professional Academy",
+    "startYear": 2016,
+    "endYear": 2019,
+    "clubId": "fc-dallas-academy",
+    "cityId": "frisco-tx",
+    "alsoSystems": [
+     "U.S. Soccer Development Academy"
+    ],
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "FC Dallas",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2019,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2021,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "El Paso-area youth soccer, then FC Dallas's academy from 13 (Development Academy era).",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Ricardo Pepi (revision 1386341103)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Ricardo_Pepi&oldid=1386341103",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.elpasotimes.com/story/sports/soccer/2019/06/21/fc-dallas-el-paso-16-year-old-ricardo-pepi/1529936001/",
+    "publisher": "elpasotimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.90min.com/posts/ricardo-pepi-international-allegiance-usmnt-mexico",
+    "publisher": "90min.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.dallasnews.com/sports/fc-dallas/2021/08/25/how-ricardo-pepi-went-from-fc-dallas-teenage-sensation-to-mls-all-star/",
+    "publisher": "dallasnews.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.dallasnews.com/sports/fc-dallas/2018/12/07/fc-dallas-signs-ricardo-pepi-to-usl-team/",
+    "publisher": "dallasnews.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "brenden-aaronson",
+  "name": "Brenden Aaronson",
+  "nationalTeam": "USMNT",
+  "position": "Attacking midfielder, winger",
+  "positionGroup": "MF",
+  "birthDate": "2000-10-22",
+  "birthCityId": "medford-nj",
+  "birthPlaceText": "Medford, New Jersey, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 59,
+  "seniorGoals": 9,
+  "capsAsOf": "2026-11-21",
+  "firstSeniorCapYear": 2020,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "medford-nj",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2006,
+    "endYear": 2018,
+    "basis": "documented",
+    "note": "Raised in Medford, NJ; YSC Academy / Philadelphia Union"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "High school",
+    "name": "Shawnee High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": 2015,
+    "endYear": 2016,
+    "clubId": "shawnee-hs",
+    "cityId": "medford-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Philadelphia Union Academy (YSC Academy)",
+    "country": "United States",
+    "system": "Professional Academy",
+    "startYear": 2016,
+    "endYear": 2018,
+    "clubId": "union-academy",
+    "cityId": "wayne-pa",
+    "alsoSystems": [
+     "U.S. Soccer Development Academy"
+    ],
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Bethlehem Steel",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2017,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2020,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "South Jersey product of the Philadelphia Union academy; committed to Indiana but signed professionally instead.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Brenden Aaronson (revision 1386948219)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Brenden_Aaronson&oldid=1386948219",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.brotherlygame.com/2017/11/20/16671290/brenden-aaronson-philadelphia-union-indiana-university",
+    "publisher": "brotherlygame.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.inquirer.com/philly/sports/soccer/brenden-aaronson-soccer-prospect-philadelphia-union-bethlehem-steel-20180821.html",
+    "publisher": "inquirer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "walker-zimmerman",
+  "name": "Walker Zimmerman",
+  "nationalTeam": "USMNT",
+  "position": "Center-back",
+  "positionGroup": "DF",
+  "birthDate": "1993-05-19",
+  "birthCityId": "lawrenceville-ga",
+  "birthPlaceText": "Lawrenceville, Georgia, US",
+  "birthCountry": "United States",
+  "seniorCaps": 46,
+  "seniorGoals": 3,
+  "capsAsOf": "2026-11-13",
+  "firstSeniorCapYear": 2017,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "lilburn-ga",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1999,
+    "endYear": 2011,
+    "basis": "inferred",
+    "note": "Born in Lawrenceville, GA; all documented youth stops in Gwinnett County"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Gwinnett Soccer Association",
+    "country": "United States",
+    "system": "Unknown",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "gsa",
+    "cityId": "lilburn-ga",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Brookwood High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "brookwood-hs",
+    "cityId": "snellville-ga",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Furman University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2011,
+    "endYear": 2012,
+    "collegeId": "furman",
+    "cityId": "greenville-sc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "FC Dallas",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2013,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2017,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Metro Atlanta youth club (GSA) and high-school product who played two seasons at Furman.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Hometown not documented in gathered sources; primary location set to his youth club (Gwinnett Soccer Association, Lilburn, GA).",
+   "Some formative seasons are attributed by continuity (born in the U.S., all documented stops in the U.S., no residence abroad documented)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Walker Zimmerman (revision 1385453967)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Walker_Zimmerman&oldid=1385453967",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.lafc.com/walker-zimmerman",
+    "publisher": "lafc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.lafc.com/post/2020/02/11/lafc-acquires-125-million-allocation-money-nashville-sc-exchange-walker-zimmerman",
+    "publisher": "lafc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.mlssoccer.com/video/2013/01/17/superdraft-13-fc-dallas-snag-walker-zimmerman-7th-pick",
+    "publisher": "mlssoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 4
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://walkerzimmerman.com/category/career/",
+    "publisher": "walkerzimmerman.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nashvillesc.com/news/nashville-soccer-club-extends-contracts-of-mls-best-xi-hany-mukhtar-and-walker-z",
+    "publisher": "nashvillesc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.nytimes.com/athletic/3281638/2022/04/29/walker-zimmerman-nashville-sc-contract/",
+    "publisher": "nytimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "tim-ream",
+  "name": "Tim Ream",
+  "nationalTeam": "USMNT",
+  "position": "Center-back, left-back",
+  "positionGroup": "DF",
+  "birthDate": "1987-10-05",
+  "birthCityId": "st-louis-mo",
+  "birthPlaceText": "St. Louis, Missouri, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 86,
+  "seniorGoals": 1,
+  "capsAsOf": "2026-11-26",
+  "firstSeniorCapYear": 2010,
+  "lastSeniorCapYear": 2026,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "st-louis-mo",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1993,
+    "endYear": 2005,
+    "basis": "documented",
+    "note": "Born in St. Louis; St. Dominic HS; St. Louis Scott Gallagher 2003–05"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "St. Louis Scott Gallagher",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2003,
+    "endYear": 2005,
+    "clubId": "slsg",
+    "cityId": "st-louis-mo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "St. Dominic High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 2005,
+    "clubId": "st-dominic-hs",
+    "cityId": "ofallon-mo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Saint Louis University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2006,
+    "endYear": 2009,
+    "collegeId": "saint-louis",
+    "cityId": "st-louis-mo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Chicago Fire Premier",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2008,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2010,
+    "endYear": 2026,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "St. Louis youth club (Scott Gallagher, pre-Development Academy) and Saint Louis University product.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Tim Ream (revision 1388003612)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Tim_Ream&oldid=1388003612",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.fulhamfc.com/player-profiles/tim-ream",
+    "publisher": "fulhamfc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.uslsoccer.com/teams/13381239/22315-13381307/10355035.html",
+    "publisher": "uslsoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 4
+   }
+  ]
+ },
+ {
+  "id": "josh-sargent",
+  "name": "Josh Sargent",
+  "nationalTeam": "USMNT",
+  "position": "Forward",
+  "positionGroup": "FW",
+  "birthDate": "2000-02-20",
+  "birthCityId": "ofallon-mo",
+  "birthPlaceText": "O'Fallon, Missouri, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 29,
+  "seniorGoals": 5,
+  "capsAsOf": "2026-11-20",
+  "firstSeniorCapYear": 2018,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "ofallon-mo",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2006,
+    "endYear": 2016,
+    "basis": "documented",
+    "note": "O'Fallon, MO; Scott Gallagher from age 8; U-17 residency"
+   },
+   {
+    "country": "Germany",
+    "startYear": 2017,
+    "endYear": 2018,
+    "basis": "documented",
+    "note": "Werder Bremen 2017–18"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "St. Louis Scott Gallagher",
+    "country": "United States",
+    "system": "U.S. Soccer Development Academy",
+    "startYear": 2008,
+    "endYear": 2016,
+    "clubId": "slsg",
+    "cityId": "st-louis-mo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "St. Dominic High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "st-dominic-hs",
+    "cityId": "ofallon-mo",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "National residency",
+    "name": "U.S. Soccer U-17 Residency (IMG Academy)",
+    "country": "United States",
+    "system": "U.S. Soccer U-17 Residency",
+    "startYear": 2016,
+    "endYear": 2017,
+    "clubId": "us-u17-residency",
+    "cityId": "bradenton-fl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Werder Bremen academy",
+    "country": "Germany",
+    "system": "Foreign Academy",
+    "startYear": 2017,
+    "endYear": 2018,
+    "clubId": "werder-bremen",
+    "city": "Bremen",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Werder Bremen II",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2018,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2018,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "St. Louis Scott Gallagher (Development Academy era) and U-17 residency product who moved to Werder Bremen at 17.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Josh Sargent (revision 1386816248)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Josh_Sargent&oldid=1386816248",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   }
+  ]
+ },
+ {
+  "id": "chris-richards",
+  "name": "Chris Richards",
+  "nationalTeam": "USMNT",
+  "position": "Center-back",
+  "positionGroup": "DF",
+  "birthDate": "2000-03-28",
+  "birthCityId": "birmingham-al",
+  "birthPlaceText": "Birmingham, Alabama, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 45,
+  "seniorGoals": 4,
+  "capsAsOf": "2026-11-18",
+  "firstSeniorCapYear": 2020,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "hoover-al",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2006,
+    "endYear": 2017,
+    "basis": "documented",
+    "note": "Raised in Hoover, AL (Hoover SC); Texans SC Houston 2016–17; FC Dallas 2017–19"
+   },
+   {
+    "country": "Germany",
+    "startYear": 2018,
+    "endYear": 2018,
+    "basis": "documented",
+    "note": "Bayern Munich academy (loan) from 2018"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Hoover SC",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": 2016,
+    "clubId": "hoover-sc",
+    "cityId": "hoover-al",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "Texans SC Houston",
+    "country": "United States",
+    "system": "U.S. Soccer Development Academy",
+    "startYear": 2016,
+    "endYear": 2017,
+    "clubId": "texans-sc-houston",
+    "cityId": "houston-tx",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "FC Dallas Academy",
+    "country": "United States",
+    "system": "Professional Academy",
+    "startYear": 2017,
+    "endYear": 2019,
+    "clubId": "fc-dallas-academy",
+    "cityId": "frisco-tx",
+    "alsoSystems": [
+     "U.S. Soccer Development Academy"
+    ],
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Bayern Munich academy",
+    "country": "Germany",
+    "system": "Foreign Academy",
+    "startYear": 2018,
+    "endYear": 2019,
+    "clubId": "bayern",
+    "city": "Munich",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Bayern Munich II",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2019,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2020,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Alabama youth soccer, Texas Development Academy clubs and FC Dallas before moving to Bayern Munich at 18.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Chris Richards (soccer) (revision 1386355288)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Chris_Richards_(soccer)&oldid=1386355288",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   }
+  ]
+ },
+ {
+  "id": "miles-robinson",
+  "name": "Miles Robinson",
+  "nationalTeam": "USMNT",
+  "position": "Center-back",
+  "positionGroup": "DF",
+  "birthDate": "1997-03-14",
+  "birthCityId": "arlington-ma",
+  "birthPlaceText": "Arlington, Massachusetts, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 42,
+  "seniorGoals": 3,
+  "capsAsOf": "2026-11-25",
+  "firstSeniorCapYear": 2019,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "arlington-ma",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2003,
+    "endYear": 2014,
+    "basis": "documented",
+    "note": "Raised in Arlington, MA; FC Boston Bolts 2010–14"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "FC Boston Bolts",
+    "country": "United States",
+    "system": "U.S. Soccer Development Academy",
+    "startYear": 2010,
+    "endYear": 2014,
+    "clubId": "boston-bolts",
+    "cityId": "newton-ma",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Syracuse University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2015,
+    "endYear": 2016,
+    "collegeId": "syracuse",
+    "cityId": "syracuse-ny",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "FC Boston",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2016,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2019,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Boston-area Development Academy (FC Boston Bolts) product who played two seasons at Syracuse.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Miles Robinson (soccer) (revision 1387856192)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Miles_Robinson_(soccer)&oldid=1387856192",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.dirtysouthsoccer.com/2017/1/9/14200114/2017-mls-superdraft-player-profile-miles-robinson",
+    "publisher": "dirtysouthsoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.boston.com/sports/soccer/2021/07/13/arlington-miles-robinson-usmnt-gold-cup-starter/",
+    "publisher": "boston.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://arlington.wickedlocal.com/article/20150129/SPORTS/150125993",
+    "publisher": "arlington.wickedlocal.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/blog/boston/high-school/post/_/id/35757/versatility-name-of-arlingtons-unbeaten-game",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.topdrawersoccer.com/club-soccer-articles/boys-commitments:-cuse-continues-to-build_aid32395",
+    "publisher": "topdrawersoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://cuse.com/sports/mens-soccer/stats/2015/hofstra/boxscore/7114",
+    "publisher": "cuse.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "zack-steffen",
+  "name": "Zack Steffen",
+  "nationalTeam": "USMNT",
+  "position": "Goalkeeper",
+  "positionGroup": "GK",
+  "birthDate": "1995-04-02",
+  "birthCityId": "coatesville-pa",
+  "birthPlaceText": "Coatesville, Pennsylvania, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 30,
+  "seniorGoals": 0,
+  "capsAsOf": "2026-11-26",
+  "firstSeniorCapYear": 2018,
+  "lastSeniorCapYear": 2025,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "coatesville-pa",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2001,
+    "endYear": 2013,
+    "basis": "documented",
+    "note": "Coatesville / Chester County, PA"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "West Chester United",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2000,
+    "endYear": 2008,
+    "clubId": "west-chester-united",
+    "cityId": "west-chester-pa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "FC DELCO",
+    "country": "United States",
+    "system": "U.S. Soccer Development Academy",
+    "startYear": 2008,
+    "endYear": 2013,
+    "clubId": "fc-delco",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Philadelphia Union Academy (YSC Academy)",
+    "country": "United States",
+    "system": "Professional Academy",
+    "startYear": 2012,
+    "endYear": 2012,
+    "clubId": "union-academy",
+    "cityId": "wayne-pa",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Maryland",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2013,
+    "endYear": 2014,
+    "collegeId": "maryland",
+    "cityId": "college-park-md",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "SC Freiburg II",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2015,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2018,
+    "endYear": 2025,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Chester County youth soccer and FC DELCO in the Development Academy, then two seasons at Maryland.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Zack Steffen (revision 1387943808)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Zack_Steffen&oldid=1387943808",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.ussoccer.com/stories/2018/07/12/09/32/20180716-feat-mnt-rising-emerging-faces-zack-steffen-columbus-crew-usmnt",
+    "publisher": "U.S. Soccer",
+    "accessedDate": "2026-11-28",
+    "tier": 1
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.epysa.org/events/christian_pulisic_daniel_lovitz_zack_steffen_called_into_usmnt_for_march_friendlies/",
+    "publisher": "epysa.org",
+    "accessedDate": "2026-11-28",
+    "tier": 9
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://features.dbknews.com/2014/10/31/keeping-it-cool/",
+    "publisher": "features.dbknews.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.brotherlygame.com/2018/11/27/18114044/chester-county-pa-zack-steffen-manchester-city",
+    "publisher": "brotherlygame.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://umterps.com/roster.aspx?rp_id=3095",
+    "publisher": "umterps.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.delcotimes.com/sports/former-union-academy-goalie-steffen-signs-with-columbus/article_1faccbbc-1680-544a-8acc-129ba4e82769.html",
+    "publisher": "delcotimes.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "alejandro-bedoya",
+  "name": "Alejandro Bedoya",
+  "nationalTeam": "USMNT",
+  "position": "Midfielder",
+  "positionGroup": "MF",
+  "birthDate": "1987-04-29",
+  "birthCityId": "englewood-nj",
+  "birthPlaceText": "Englewood, New Jersey, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 66,
+  "seniorGoals": 2,
+  "capsAsOf": "2026-11-21",
+  "firstSeniorCapYear": 2010,
+  "lastSeniorCapYear": 2017,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "weston-fl",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1993,
+    "endYear": 2005,
+    "basis": "documented",
+    "note": "Raised in Weston, FL"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Weston Fury (AYSO)",
+    "country": "United States",
+    "system": "AYSO",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "weston-fury",
+    "cityId": "weston-fl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Youth club",
+    "name": "FUTSOC",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": 2001,
+    "endYear": 2003,
+    "clubId": "futsoc",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "St. Thomas Aquinas High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": 2005,
+    "clubId": "st-thomas-aquinas-hs",
+    "cityId": "fort-lauderdale-fl",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Fairleigh Dickinson University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2005,
+    "endYear": 2006,
+    "collegeId": "fdu",
+    "cityId": "teaneck-nj",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "Boston College",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2007,
+    "endYear": 2008,
+    "collegeId": "boston-college",
+    "cityId": "newton-ma",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Örebro SK",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2009,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2010,
+    "endYear": 2017,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "South Florida AYSO, club and high-school product who played NCAA soccer at Fairleigh Dickinson and Boston College.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Alejandro Bedoya (revision 1386945646)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Alejandro_Bedoya&oldid=1386945646",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.sun-sentinel.com/sports/fl-xpm-2010-05-24-fl-soccer-alejandro-bedoya-0525-20100524-story.html",
+    "publisher": "sun-sentinel.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.sun-sentinel.com/sports/fl-alejandro-bedoya-us-soccer-1013-20141012-story.html",
+    "publisher": "sun-sentinel.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://americansoccernow.com/articles/alejandro-bedoya-believes-that-the-u-s-will-win",
+    "publisher": "americansoccernow.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "geoff-cameron",
+  "name": "Geoff Cameron",
+  "nationalTeam": "USMNT",
+  "position": "Centre-back",
+  "positionGroup": "DF",
+  "birthDate": "1985-07-11",
+  "birthCityId": "attleboro-ma",
+  "birthPlaceText": "Attleboro, Massachusetts, United States",
+  "birthCountry": "United States",
+  "seniorCaps": 55,
+  "seniorGoals": 4,
+  "capsAsOf": "2026-11-20",
+  "firstSeniorCapYear": 2010,
+  "lastSeniorCapYear": 2017,
+  "activeInternational": false,
+  "primaryDevelopmentCityId": "attleboro-ma",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 1991,
+    "endYear": 2003,
+    "basis": "documented",
+    "note": "Attleboro, MA: Bayside United, Attleboro HS"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Youth club",
+    "name": "Bayside United",
+    "country": "United States",
+    "system": "Local/Regional",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "bayside-united",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "High school",
+    "name": "Attleboro High School",
+    "country": "United States",
+    "system": "High School",
+    "startYear": null,
+    "endYear": null,
+    "clubId": "attleboro-hs",
+    "cityId": "attleboro-ma",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "West Virginia University",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2004,
+    "endYear": 2005,
+    "collegeId": "west-virginia",
+    "cityId": "morgantown-wv",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "College",
+    "name": "University of Rhode Island",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2006,
+    "endYear": 2007,
+    "collegeId": "rhode-island",
+    "cityId": "kingston-ri",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Rhode Island Stingrays",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2005,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2010,
+    "endYear": 2017,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": true,
+  "classificationNote": "Southeastern Massachusetts youth and high-school product who played at West Virginia and Rhode Island.",
+  "classificationOverride": null,
+  "confidence": "High",
+  "reviewFlags": [],
+  "sources": [
+   {
+    "title": "Wikipedia: Geoff Cameron (revision 1386701377)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Geoff_Cameron&oldid=1386701377",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.houstondynamo.com/players/geoff-cameron",
+    "publisher": "houstondynamo.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.stokecityfc.com/news/article/city-close-in-on-cameron-267841.aspx",
+    "publisher": "stokecityfc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.stokecityfc.com/news/article/geoff-cameron-permit-299776.aspx",
+    "publisher": "stokecityfc.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.mlssoccer.com/players/geoff-cameron",
+    "publisher": "mlssoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 4
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.soccerbyives.net/soccer_by_ives/2008/10/mls-announces-f.html",
+    "publisher": "soccerbyives.net",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.skysports.com/football/news/7980726/friendlies-round-up",
+    "publisher": "skysports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "malik-tillman",
+  "name": "Malik Tillman",
+  "nationalTeam": "USMNT",
+  "position": "Attacking midfielder",
+  "positionGroup": "MF",
+  "birthDate": "2002-05-28",
+  "birthCityId": null,
+  "birthPlaceText": "Nuremberg, Germany",
+  "birthCountry": "Germany",
+  "seniorCaps": 41,
+  "seniorGoals": 7,
+  "capsAsOf": "2026-11-26",
+  "firstSeniorCapYear": 2022,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": null,
+  "primaryDevelopmentForeign": {
+   "city": "Munich",
+   "country": "Germany"
+  },
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "Germany",
+    "startYear": 2015,
+    "endYear": 2020,
+    "basis": "documented",
+    "note": "Bayern Munich academy 2015–20"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Professional academy",
+    "name": "Greuther Fürth academy",
+    "country": "Germany",
+    "system": "Foreign Academy",
+    "startYear": null,
+    "endYear": 2015,
+    "clubId": "greuther-furth",
+    "city": "Fürth",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Bayern Munich academy",
+    "country": "Germany",
+    "system": "Foreign Academy",
+    "startYear": 2015,
+    "endYear": 2020,
+    "clubId": "bayern",
+    "city": "Munich",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "Bayern Munich II",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2020,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2022,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "Born in Nuremberg and developed in German academies (Greuther Fürth, Bayern Munich); played U.S. U-15 once but otherwise German youth national teams.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Seasons before 2015 not documented in gathered sources (Greuther Fürth start year not stated)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Malik Tillman (revision 1388006771)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Malik_Tillman&oldid=1388006771",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.dfb.de/datencenter/personen/malik-tillman/spieler",
+    "publisher": "dfb.de",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-youngster-malik-tillman-to-play-for-the-usa-20018",
+    "publisher": "bundesliga.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.bundesliga.com/en/bundesliga/news/joe-scally-and-malik-tillman-make-usmnt-debuts-in-morocco-friendly-20166",
+    "publisher": "bundesliga.com",
+    "accessedDate": "2026-11-28",
+    "tier": 2
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://sbisoccer.com/2022/05/bayern-munich-prospect-malik-tillman-to-play-for-the-usmnt",
+    "publisher": "sbisoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.espn.com/soccer/united-states-usa/story/4678369/bayern-munichs-malik-tillman-cleared-to-represent-usmnt-after-fifa-approves-switch-from-germany",
+    "publisher": "espn.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.foxsports.com/stories/soccer/usmnt-malik-tillman-gold-cup",
+    "publisher": "foxsports.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ },
+ {
+  "id": "haji-wright",
+  "name": "Haji Wright",
+  "nationalTeam": "USMNT",
+  "position": "Forward, winger",
+  "positionGroup": "FW",
+  "birthDate": "1998-03-27",
+  "birthCityId": "los-angeles-ca",
+  "birthPlaceText": "Los Angeles, California, U.S.",
+  "birthCountry": "United States",
+  "seniorCaps": 22,
+  "seniorGoals": 7,
+  "capsAsOf": "2026-11-14",
+  "firstSeniorCapYear": 2022,
+  "lastSeniorCapYear": null,
+  "activeInternational": true,
+  "primaryDevelopmentCityId": "los-angeles-ca",
+  "primaryDevelopmentForeign": null,
+  "primaryDevelopmentState": null,
+  "developmentPeriods": [
+   {
+    "country": "United States",
+    "startYear": 2004,
+    "endYear": 2011,
+    "basis": "inferred",
+    "note": "Born in Los Angeles; no residence abroad documented"
+   },
+   {
+    "country": "United States",
+    "startYear": 2012,
+    "endYear": 2015,
+    "basis": "documented",
+    "note": "LA Galaxy academy 2012–15"
+   },
+   {
+    "country": "Germany",
+    "startYear": 2016,
+    "endYear": 2016,
+    "basis": "documented",
+    "note": "Schalke 04 academy 2016–17"
+   }
+  ],
+  "timeline": [
+   {
+    "stage": "Professional academy",
+    "name": "LA Galaxy Academy",
+    "country": "United States",
+    "system": "Professional Academy",
+    "startYear": 2012,
+    "endYear": 2015,
+    "clubId": "la-galaxy-academy",
+    "cityId": "los-angeles-ca",
+    "alsoSystems": [
+     "U.S. Soccer Development Academy"
+    ],
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional academy",
+    "name": "Schalke 04 academy",
+    "country": "Germany",
+    "system": "Foreign Academy",
+    "startYear": 2016,
+    "endYear": 2017,
+    "clubId": "schalke",
+    "city": "Gelsenkirchen",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Professional",
+    "name": "New York Cosmos",
+    "country": "Unknown",
+    "system": "Other",
+    "startYear": 2015,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   },
+   {
+    "stage": "Senior national team",
+    "name": "USMNT",
+    "country": "United States",
+    "system": "Other",
+    "startYear": 2022,
+    "endYear": null,
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "collegePlayed": false,
+  "classificationNote": "LA Galaxy academy (Development Academy era) product who joined Schalke's academy at 18.",
+  "classificationOverride": null,
+  "confidence": "Medium",
+  "reviewFlags": [
+   "Some formative seasons are attributed by continuity (born in the U.S., all documented stops in the U.S., no residence abroad documented)."
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Haji Wright (revision 1385567666)",
+    "url": "https://en.wikipedia.org/w/index.php?title=Haji_Wright&oldid=1385567666",
+    "publisher": "Wikipedia (discovery source)",
+    "accessedDate": "2026-11-28",
+    "tier": 12
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.mlssoccer.com/news/article/2014/04/01/la-galaxys-haji-wright-leads-list-7-mls-academy-players-called-us-under-17-n",
+    "publisher": "mlssoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 4
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "https://www.fifa.com/u17worldcup/news/y=2015/m=2/news=the-wright-stuff-for-usa-2534249.html",
+    "publisher": "fifa.com",
+    "accessedDate": "2026-11-28",
+    "tier": 5
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://grantland.com/the-triangle/usmnt-u17-haji-wright-development/",
+    "publisher": "grantland.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   },
+   {
+    "title": "Reference cited by the Wikipedia article (not independently re-checked)",
+    "url": "http://www.topdrawersoccer.com/club-soccer-articles/haji-wright-on-the-precipice-of-europe_aid32303",
+    "publisher": "topdrawersoccer.com",
+    "accessedDate": "2026-11-28",
+    "tier": 10
+   }
+  ]
+ }
+]
